@@ -1,4 +1,4 @@
-# Divergence — 2026-11-28
+# Divergence — 2026-11-29
 
 Разница прироста оценок между странами — наблюдение, не доказательство свободного рынка или миграции спроса. Окна могут различаться, страны имеют разный размер. Rank — позиция в ответе iTunes API, не проверенная позиция на устройстве. Baseline одного запроса — не менее 7 дней назад.
 
@@ -28,16 +28,16 @@
 |---|---|---|---|---|
 | se | tal till text | 45 | **1** | [Tal till text: Transcribe](https://apps.apple.com/se/app/id1625460169) |
 | ae | عداد نقاط | 48 | **5** | [Scoring - Score Tracker](https://apps.apple.com/ae/app/id6753653295) |
+| tw | 有聲書播放器 | 48 | **7** | [Xtunes - 本機音樂與有聲書](https://apps.apple.com/tw/app/id6779102829) |
 | ca | offline phrasebook | 43 | **2** | [French Phrasebook Travel](https://apps.apple.com/ca/app/id6746711849) |
 | hk | 油耗記錄 | 42 | **3** | [汽車投屏 手機互聯 無線高畫質鏡射投影 車用大螢幕智慧助手](https://apps.apple.com/hk/app/id6751777754) |
 | sg | loan calculator | 44 | **6** | [Rupee Loan - Instant Cash Calc](https://apps.apple.com/sg/app/id6820120769) |
-| de | zeitstempel foto | 46 | **9** | [Timestamp Camera :AI Timestamp](https://apps.apple.com/de/app/id6742746964) |
-| au | lock screen widget | 43 | **6** | [iWidget For Lock Screen](https://apps.apple.com/au/app/id6444329942) |
+| jp | 園芸 カレンダー | 49 | **11** | [月相カレンダー・園芸・美容・健康 - MondPlan](https://apps.apple.com/jp/app/id6758746304) |
+| gb | rosary counter | 44 | **6** | [Rosary Craft](https://apps.apple.com/gb/app/id6755377152) |
+| gb | paint calculator | 41 | **3** | [Paint Calculator Master](https://apps.apple.com/gb/app/id6804448107) |
+| au | lock screen widget | 46 | **8** | [iWidget For Lock Screen](https://apps.apple.com/au/app/id6444329942) |
+| au | drywall calculator | 46 | **9** | [BoardCount - Drywall Estimator](https://apps.apple.com/au/app/id6762700012) |
 | at | tier impfpass | 46 | **9** | [Tiergesundheitspass PupPlan](https://apps.apple.com/at/app/id6770948237) |
-| us | crochet pattern app | 47 | **11** | [Loopi: Crochet & Knit Patterns](https://apps.apple.com/us/app/id6820043883) |
-| tw | 編織計數器 | 48 | **12** | [編織：棒針教學與圖解大全](https://apps.apple.com/tw/app/id6780920934) |
-| tw | 寶寶睡眠 | 39 | **3** | [寶寶睡眠 - 嬰兒白噪音與搖籃曲](https://apps.apple.com/tw/app/id6752818722) |
 | se | poängtavla | 49 | **13** | [Padel Score Tracker](https://apps.apple.com/se/app/id6788943822) |
-| jp | お経 アプリ | 49 | **13** | [社畜してやる！！【放置×シナリオ】](https://apps.apple.com/jp/app/id1022698950) |
 | ie | mileage log | 42 | **6** | [Log-Book](https://apps.apple.com/ie/app/id577559156) |
-| fr | carnet de santé animal | 45 | **9** | [Truffe, carnet de santé](https://apps.apple.com/fr/app/id6824493769) |
+| gb | local ai assistant | 40 | **4** | [Local AI Assistant: PocketMind](https://apps.apple.com/gb/app/id6781190371) |
