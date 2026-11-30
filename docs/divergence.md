@@ -29,6 +29,7 @@
 | se | tal till text | 45 | **1** | [Tal till text: Transcribe](https://apps.apple.com/se/app/id1625460169) |
 | ae | عداد نقاط | 48 | **5** | [Scoring - Score Tracker](https://apps.apple.com/ae/app/id6753653295) |
 | ca | baby sleep tracker | 44 | **4** | [Cradle - Baby Tracker](https://apps.apple.com/ca/app/id6764861171) |
+| at | tier impfpass | 45 | **5** | [Whispet - Tiergesundheit](https://apps.apple.com/at/app/id6760017949) |
 | hk | 油耗記錄 | 42 | **3** | [汽車投屏 手機互聯 無線高畫質鏡射投影 車用大螢幕智慧助手](https://apps.apple.com/hk/app/id6751777754) |
 | de | kabelquerschnitt berechnen | 41 | **2** | [Elektrorechner: Spannungsfall](https://apps.apple.com/de/app/id6835843929) |
 | sg | loan calculator | 44 | **6** | [Rupee Loan - Instant Cash Calc](https://apps.apple.com/sg/app/id6820120769) |
@@ -36,8 +37,7 @@
 | ca | loan calculator | 45 | **7** | [Loan Calculator Plus](https://apps.apple.com/ca/app/id6760457944) |
 | au | drywall calculator | 46 | **8** | [BoardCount - Drywall Estimator](https://apps.apple.com/au/app/id6762700012) |
 | au | lock screen widget | 45 | **8** | [iWidget For Lock Screen](https://apps.apple.com/au/app/id6444329942) |
-| at | tier impfpass | 46 | **9** | [Tiergesundheitspass PupPlan](https://apps.apple.com/at/app/id6770948237) |
 | tw | 有聲書播放器 | 44 | **8** | [Xtunes - 本機音樂與有聲書](https://apps.apple.com/tw/app/id6779102829) |
 | se | poängtavla | 49 | **13** | [Padel Score Tracker](https://apps.apple.com/se/app/id6788943822) |
 | ie | mileage log | 42 | **6** | [Log-Book](https://apps.apple.com/ie/app/id577559156) |
-| fr | carnet de santé animal | 45 | **9** | [Truffe, carnet de santé](https://apps.apple.com/fr/app/id6824493769) |
+| de | zeitstempel foto | 46 | **10** | [Timestamp Camera :AI Timestamp](https://apps.apple.com/de/app/id6742746964) |
