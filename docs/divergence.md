@@ -26,18 +26,18 @@
 
 | Гео | Запрос | Было | Стало | Приложение |
 |---|---|---|---|---|
-| se | tal till text | 45 | **1** | [Tal till text: Transcribe](https://apps.apple.com/se/app/id1625460169) |
+| sg | crochet pattern app | 50 | **6** | [Loopi: Crochet & Knit Patterns](https://apps.apple.com/sg/app/id6820043883) |
 | gb | piano tuner | 50 | **7** | [Stretch: Piano Tuner](https://apps.apple.com/gb/app/id6748265383) |
 | ae | عداد نقاط | 48 | **5** | [Scoring - Score Tracker](https://apps.apple.com/ae/app/id6753653295) |
 | jp | 潮汐 釣り | 46 | **4** | [カゼシオ - 潮見表・タイドグラフ・潮汐・釣り天気](https://apps.apple.com/jp/app/id6797932336) |
+| ie | couples devotional | 44 | **2** | [Godly: Couples & Relationship](https://apps.apple.com/ie/app/id6757818162) |
 | ca | scroll quran | 46 | **4** | [Scroll Quran: Read & Listen](https://apps.apple.com/ca/app/id6838050399) |
 | ca | baby sleep tracker | 43 | **2** | [Cradle - Baby Tracker](https://apps.apple.com/ca/app/id6764861171) |
 | au | photo date stamp | 45 | **4** | [Auto Time Stamp Photo](https://apps.apple.com/au/app/id1599860275) |
+| sg | local ai assistant | 45 | **5** | [Local AI Assistant: PocketMind](https://apps.apple.com/sg/app/id6781190371) |
 | at | tier impfpass | 45 | **5** | [Whispet - Tiergesundheit](https://apps.apple.com/at/app/id6760017949) |
 | tw | 有聲書播放器 | 49 | **10** | [Xtunes - 本機音樂與有聲書](https://apps.apple.com/tw/app/id6779102829) |
+| se | ai förbättra bilder | 42 | **3** | [UnBlur AI: Förbättra Bild](https://apps.apple.com/se/app/id6753188184) |
 | hk | 油耗記錄 | 42 | **3** | [汽車投屏 手機互聯 無線高畫質鏡射投影 車用大螢幕智慧助手](https://apps.apple.com/hk/app/id6751777754) |
 | us | crochet pattern app | 42 | **4** | [Loopi: Crochet & Knit Patterns](https://apps.apple.com/us/app/id6820043883) |
-| sg | loan calculator | 44 | **6** | [Rupee Loan - Instant Cash Calc](https://apps.apple.com/sg/app/id6820120769) |
-| gb | cat feeding reminder | 47 | **9** | [Happy Cat: Cat Care Tracker](https://apps.apple.com/gb/app/id6738929330) |
-| ca | loan calculator | 45 | **7** | [Loan Calculator Plus](https://apps.apple.com/ca/app/id6760457944) |
-| au | cat feeding reminder | 45 | **8** | [CatsMe: Cat Pain & Health AI](https://apps.apple.com/au/app/id6478842291) |
+| sg | car expenses tracker | 46 | **8** | [mileage tracker : car expenses](https://apps.apple.com/sg/app/id1667087622) |
