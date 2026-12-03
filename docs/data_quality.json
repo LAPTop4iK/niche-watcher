@@ -1,15 +1,15 @@
 {
-  "computed_at": "2026-12-03T08:14:58.762701+00:00",
+  "computed_at": "2026-12-03T10:31:03.785673+00:00",
   "scope": "Current keyword-search memberships; counts before the optional title filter",
   "unit": "app×storefront, not independent users",
-  "search_records": 72306,
-  "search_unique_apps": 26470,
+  "search_records": 72457,
+  "search_unique_apps": 26561,
   "queries": {
     "ok": 1997,
     "fresh_ok": 1997,
     "limit_known": 1997,
-    "at_limit": 169,
-    "likely_truncated": 1717,
+    "at_limit": 176,
+    "likely_truncated": 1720,
     "expected": 1997,
     "missing": 0,
     "error": 0,
@@ -18,18 +18,18 @@
   },
   "freshness_days": 14,
   "review_coverage": {
-    "metadata_fresh": 8980,
-    "rss_missing": 6423,
-    "rss_usable": 2499,
+    "metadata_fresh": 8961,
+    "rss_missing": 6408,
+    "rss_usable": 2489,
     "rss_recent_capped": 23,
-    "rss_with_review_versions": 2499,
-    "rss_with_review_ids": 2499,
-    "rss_stale": 47,
+    "rss_with_review_versions": 2489,
+    "rss_with_review_ids": 2489,
+    "rss_stale": 53,
     "rss_empty_unconfirmed": 3,
     "rss_empty": 8,
-    "eligible": 8980,
+    "eligible": 8961,
     "metadata_not_fresh": 0,
-    "rss_not_usable": 6481,
+    "rss_not_usable": 6472,
     "rss_error": 0,
     "rss_unknown": 0
   },
@@ -44,26 +44,26 @@
     "method": "Replay of the demand_check guard on stored live RSS answers; the stop itself is only logged"
   },
   "collection": {
-    "search_records": 72306,
-    "below_500_ratings": 63326,
+    "search_records": 72457,
+    "below_500_ratings": 63496,
     "strata": {
-      "500+|<12mo|free": 7770,
-      "50-499|<12mo|free": 5962,
-      "0-49|<12mo|free": 41216,
+      "500+|<12mo|free": 7755,
+      "50-499|<12mo|free": 5952,
+      "0-49|<12mo|free": 41433,
       "50-499|<12mo|paid": 220,
-      "0-49|<12mo|paid": 2176,
+      "0-49|<12mo|paid": 2185,
       "500+|<12mo|paid": 158,
-      "0-49|18mo+|free": 8761,
-      "50-499|18mo+|free": 1300,
-      "500+|18mo+|free": 763,
-      "0-49|18mo+|paid": 904,
+      "0-49|18mo+|free": 8732,
+      "50-499|18mo+|free": 1302,
+      "500+|18mo+|free": 761,
+      "0-49|18mo+|paid": 902,
       "50-499|18mo+|paid": 128,
       "500+|18mo+|paid": 48,
       "50-499|12-18mo|paid": 16,
-      "0-49|12-18mo|paid": 181,
-      "0-49|12-18mo|free": 2124,
-      "500+|12-18mo|free": 228,
-      "50-499|12-18mo|free": 327,
+      "0-49|12-18mo|paid": 182,
+      "0-49|12-18mo|free": 2109,
+      "500+|12-18mo|free": 226,
+      "50-499|12-18mo|free": 324,
       "500+|12-18mo|paid": 6,
       "50-499|12-18mo|unknown": 1,
       "500+|<12mo|unknown": 7,
@@ -71,52 +71,52 @@
       "0-49|unknown|unknown": 6,
       "0-49|<12mo|unknown": 1
     },
-    "checked_at_least_once": 3429,
-    "rss_usable_now": 2951,
+    "checked_at_least_once": 3419,
+    "rss_usable_now": 2938,
     "history": {
-      "samples": 19314,
-      "apps": 4073,
+      "samples": 19343,
+      "apps": 4074,
       "first": "2026-10-31T19:03:59Z",
-      "last": "2026-12-03T08:12:34Z",
+      "last": "2026-12-03T10:28:42Z",
       "origins": {
         "frozen-study": 5,
         "legacy-cache": 2322,
-        "live-fetch": 16987
+        "live-fetch": 17016
       }
     },
     "raw_capture": "Opt-in local archive only; complete HTTP bodies are not persisted by CI",
     "note": "Exploration strata are not weighted estimates of the App Store population"
   },
-  "last_search_query_at": "2026-12-03T08:06:33Z",
+  "last_search_query_at": "2026-12-03T10:22:38Z",
   "recent_pain_timing": {
-    "total": 755,
-    "after_release": 221,
-    "only_before_release": 534,
+    "total": 751,
+    "after_release": 216,
+    "only_before_release": 535,
     "timing_unknown": 0,
-    "rss_before_release": 233,
-    "same_version_positive": 220,
+    "rss_before_release": 241,
+    "same_version_positive": 215,
     "version_unknown": 0
   },
   "alive_paths": {
-    "rss": 254,
     "rss+velocity": 146,
-    "velocity": 82
+    "rss": 254,
+    "velocity": 85
   },
   "queue_funnel": {
     "stale": {
-      "records": 1357,
-      "apps": 980
+      "records": 1356,
+      "apps": 978
     },
     "search": {
-      "records": 811,
-      "apps": 583
+      "records": 809,
+      "apps": 580
     },
     "alive": {
-      "records": 230,
-      "apps": 196
+      "records": 232,
+      "apps": 195
     },
     "top10": {
-      "records": 85,
+      "records": 87,
       "apps": 70
     },
     "title_match": {
@@ -125,7 +125,7 @@
     }
   },
   "cross_geo_review_ids": {
-    "apps_comparable": 393,
+    "apps_comparable": 391,
     "shared_ids": 0,
     "note": "Only collected review IDs; repeated countries do not establish independent people or demand"
   },

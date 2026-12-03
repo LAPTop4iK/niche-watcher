@@ -27,17 +27,17 @@
 | Гео | Запрос | Было | Стало | Приложение |
 |---|---|---|---|---|
 | sg | crochet pattern app | 50 | **6** | [Loopi: Crochet & Knit Patterns](https://apps.apple.com/sg/app/id6820043883) |
-| ae | عداد نقاط | 48 | **5** | [Scoring - Score Tracker](https://apps.apple.com/ae/app/id6753653295) |
+| hk | 寵物健康紀錄 | 50 | **6** | [寵物健康紀錄・毛孩護照：Cat-a-log](https://apps.apple.com/hk/app/id6792299436) |
+| ae | قائمة السفر | 48 | **5** | [Travel Packing List - PackMate](https://apps.apple.com/ae/app/id6554002570) |
 | ie | couples devotional | 44 | **2** | [Godly: Couples & Relationship](https://apps.apple.com/ie/app/id6757818162) |
 | gb | piano tuner | 50 | **8** | [Stretch: Piano Tuner](https://apps.apple.com/gb/app/id6748265383) |
 | jp | 潮汐 釣り | 46 | **5** | [カゼシオ - 潮見表・タイドグラフ・潮汐・釣り天気](https://apps.apple.com/jp/app/id6797932336) |
+| hk | 寵物健康紀錄 | 48 | **7** | [寵物小本 - 寵物健康紀錄與提醒通知](https://apps.apple.com/hk/app/id6825619717) |
 | ca | baby sleep tracker | 43 | **2** | [Cradle - Baby Tracker](https://apps.apple.com/ca/app/id6764861171) |
 | au | photo date stamp | 45 | **4** | [Auto Time Stamp Photo](https://apps.apple.com/au/app/id1599860275) |
 | sg | local ai assistant | 45 | **5** | [Local AI Assistant: PocketMind](https://apps.apple.com/sg/app/id6781190371) |
 | at | tier impfpass | 45 | **5** | [Whispet - Tiergesundheit](https://apps.apple.com/at/app/id6760017949) |
 | se | ai förbättra bilder | 42 | **3** | [UnBlur AI: Förbättra Bild](https://apps.apple.com/se/app/id6753188184) |
-| hk | 油耗記錄 | 42 | **3** | [汽車投屏 手機互聯 無線高畫質鏡射投影 車用大螢幕智慧助手](https://apps.apple.com/hk/app/id6751777754) |
 | us | crochet pattern app | 42 | **4** | [Loopi: Crochet & Knit Patterns](https://apps.apple.com/us/app/id6820043883) |
 | tw | 園藝日記 | 40 | **2** | [植物照顧-澆水日記·多肉盆栽室內綠植花卉園藝養護管理助手](https://apps.apple.com/tw/app/id6772137644) |
 | sg | car expenses tracker | 46 | **8** | [mileage tracker : car expenses](https://apps.apple.com/sg/app/id1667087622) |
-| de | zeitstempel foto | 48 | **10** | [Timestamp Camera :AI Timestamp](https://apps.apple.com/de/app/id6742746964) |

@@ -9,12 +9,13 @@
 | music_practice | us | 164 | 16 | 12 | 0 | 4 | 0 | 0 |
 | diy_home | us | 253 | 30 | 10 | 5 | 13 | 2 | 2 |
 | finance_tools | us | 310 | 16 | 10 | 1 | 5 | 0 | 0 |
-| religious | sa | 301 | 16 | 7 | 5 | 4 | 0 | 3 |
 | music_practice | jp | 173 | 16 | 7 | 3 | 6 | 0 | 6 |
+| religious | sa | 306 | 17 | 6 | 5 | 4 | 2 | 4 |
 | photo_video_utils | us | 231 | 16 | 6 | 2 | 8 | 0 | 3 |
 | auto | us | 311 | 15 | 5 | 3 | 7 | 0 | 1 |
 | driving_ed | us | 224 | 12 | 5 | 3 | 4 | 0 | 0 |
 | logistics_freight | us | 235 | 11 | 5 | 1 | 4 | 1 | 0 |
+| religious | ae | 301 | 11 | 5 | 1 | 4 | 1 | 0 |
 | construction | us | 247 | 12 | 4 | 2 | 5 | 1 | 0 |
 | diy_home | gb | 270 | 15 | 4 | 2 | 9 | 0 | 1 |
 | widgets_watch | gb | 201 | 14 | 4 | 2 | 8 | 0 | 1 |
@@ -22,7 +23,6 @@
 | travel_utils | us | 237 | 9 | 4 | 1 | 4 | 0 | 0 |
 | books_media | ru | 72 | 20 | 3 | 3 | 14 | 0 | 1 |
 | garden | us | 213 | 13 | 3 | 2 | 7 | 1 | 1 |
-| religious | ae | 302 | 11 | 3 | 2 | 6 | 0 | 0 |
 | ai_identifiers | us | 310 | 7 | 3 | 1 | 3 | 0 | 1 |
 | cooking | us | 279 | 8 | 3 | 1 | 4 | 0 | 0 |
 | hunting_fishing | us | 150 | 8 | 3 | 1 | 4 | 0 | 0 |
@@ -42,13 +42,12 @@
 | books_media | us | 127 | 3 | 2 | 1 | 0 | 0 | 0 |
 | finance_tools | gb | 318 | 5 | 2 | 1 | 2 | 0 | 0 |
 | finance_tools | ru | 68 | 4 | 2 | 1 | 1 | 0 | 0 |
-| ai_identifiers | hk | 93 | 4 | 2 | 0 | 2 | 0 | 0 |
+| ai_identifiers | hk | 95 | 4 | 2 | 0 | 2 | 0 | 0 |
 | auto | jp | 179 | 2 | 2 | 0 | 0 | 0 | 3 |
 | aviation_marine | fr | 75 | 2 | 2 | 0 | 0 | 0 | 0 |
 | aviation_marine | nz | 243 | 2 | 2 | 0 | 0 | 0 | 0 |
 | boardgames | jp | 95 | 3 | 2 | 0 | 1 | 0 | 0 |
 | construction | ru | 86 | 2 | 2 | 0 | 0 | 0 | 0 |
-| driving_ed | sa | 75 | 5 | 2 | 0 | 3 | 0 | 3 |
 | finance_tools | fr | 141 | 4 | 2 | 0 | 2 | 0 | 0 |
 | finance_tools | tw | 135 | 4 | 2 | 0 | 2 | 0 | 2 |
 | hunting_fishing | au | 163 | 3 | 2 | 0 | 1 | 0 | 0 |
@@ -66,6 +65,7 @@
 | cooking | tw | 60 | 2 | 1 | 1 | 0 | 0 | 0 |
 | diy_home | de | 74 | 3 | 1 | 1 | 1 | 0 | 0 |
 | driving_ed | fr | 78 | 5 | 1 | 1 | 3 | 0 | 0 |
+| finance_tools | ae | 190 | 2 | 1 | 1 | 0 | 0 | 0 |
 | finance_tools | au | 326 | 3 | 1 | 1 | 1 | 0 | 1 |
 | hunting_fishing | gb | 163 | 3 | 1 | 1 | 1 | 0 | 0 |
 | hunting_fishing | nz | 145 | 2 | 1 | 1 | 0 | 0 | 0 |
@@ -73,7 +73,7 @@
 | widgets_watch | ca | 202 | 13 | 1 | 1 | 11 | 0 | 3 |
 | ai_identifiers | tw | 89 | 3 | 1 | 0 | 2 | 0 | 0 |
 | ai_tools | gb | 252 | 2 | 1 | 0 | 1 | 0 | 2 |
-| ai_tools | hk | 80 | 1 | 1 | 0 | 0 | 0 | 1 |
+| ai_tools | hk | 85 | 1 | 1 | 0 | 0 | 0 | 1 |
 | ai_tools | jp | 89 | 1 | 1 | 0 | 0 | 0 | 1 |
 | ai_tools | ru | 78 | 1 | 1 | 0 | 0 | 0 | 0 |
 | ai_tools | sg | 238 | 1 | 1 | 0 | 0 | 0 | 1 |
@@ -90,8 +90,10 @@
 | driving_ed | at | 67 | 1 | 1 | 0 | 0 | 0 | 1 |
 | driving_ed | de | 73 | 2 | 1 | 0 | 1 | 0 | 1 |
 | driving_ed | ie | 167 | 1 | 1 | 0 | 0 | 0 | 0 |
-| driving_ed | il | 63 | 5 | 1 | 0 | 4 | 0 | 1 |
-| finance_tools | sa | 184 | 7 | 1 | 0 | 6 | 0 | 1 |
+| driving_ed | il | 66 | 4 | 1 | 0 | 3 | 0 | 1 |
+| driving_ed | sa | 79 | 4 | 1 | 0 | 3 | 0 | 3 |
+| finance_tools | hk | 131 | 1 | 1 | 0 | 0 | 0 | 0 |
+| finance_tools | sa | 184 | 9 | 1 | 0 | 7 | 1 | 1 |
 | fitness_calc | fr | 93 | 2 | 1 | 0 | 1 | 0 | 0 |
 | fitness_calc | kr | 93 | 1 | 1 | 0 | 0 | 0 | 1 |
 | garden | ca | 214 | 4 | 1 | 0 | 3 | 0 | 0 |
@@ -102,5 +104,3 @@
 | logistics_freight | jp | 60 | 1 | 1 | 0 | 0 | 0 | 0 |
 | logistics_freight | no | 97 | 1 | 1 | 0 | 0 | 0 | 1 |
 | music_practice | at | 122 | 1 | 1 | 0 | 0 | 0 | 0 |
-| music_practice | gb | 164 | 4 | 1 | 0 | 3 | 0 | 1 |
-| music_practice | se | 126 | 3 | 1 | 0 | 2 | 0 | 0 |
