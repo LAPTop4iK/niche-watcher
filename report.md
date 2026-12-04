@@ -1,6 +1,6 @@
 # Кандидаты для исследования
 
-Метод activity-v5. Дата 2026-12-04T08:37:24+00:00. Всего 1412 app×country. Это не список прибыльных ниш.
+Метод activity-v5. Дата 2026-12-04T09:09:19+00:00. Всего 1412 app×country. Это не список прибыльных ниш.
 
 Два направления: версии ≥18 мес и версии <18 мес, где на текущем выпуске ≥3 разных отзыва 1–2★, их доля выше базы категории×страны и повторяется тема. Это ещё не подтверждённая боль: отзывы нужно прочитать. Порядок: сигнал, лучшая позиция в поиске, превышение базы. Это не рейтинг заработка. R90 — нижняя граница выборки RSS. Платежи неизвестны.
 
@@ -260,7 +260,7 @@
 | [Ежедневник, Планер дел・ListBox](https://apps.apple.com/ru/app/id854413387) | ru | Версия ≥18 мес | ALIVE | 47 | напоминание пить воду | 8293 | free | 27 | 0 | 2024-09-28 |
 | [Compass∞](https://apps.apple.com/us/app/id1174136875) | us | Версия ≥18 мес | ALIVE | 49 | qibla compass | 5098 | free | 3 | 0 | 2020-01-25 |
 | [臺中市立圖書館](https://apps.apple.com/tw/app/id1177809547) | tw | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 707 | free | 13 | 10 | 2026-10-28 |
-| [Paidy (あと払いペイディ)-後払いアプリ](https://apps.apple.com/jp/app/id1220373112) | jp | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 182806 | free | 233 | 156 | 2026-11-13 |
+| [Paidy (あと払いペイディ)-後払いアプリ](https://apps.apple.com/jp/app/id1220373112) | jp | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 182806 | free | 232 | 155 | 2026-11-13 |
 | [LINE](https://apps.apple.com/us/app/id443904275) | us | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 18713 | free | 211 | 193 | 2026-11-25 |
 | [LEO Wörterbuch](https://apps.apple.com/de/app/id396838427) | de | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 2414 | free | 20 | 15 | 2026-07-29 |
 | [富邦證券「富邦e點通」](https://apps.apple.com/tw/app/id363720354) | tw | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 1861 | free | 13 | 9 | 2026-10-12 |
@@ -288,7 +288,7 @@
 | [近所の出会い秘密の出会い 即会い 出会い探しはリアトーク](https://apps.apple.com/jp/app/id1246056249) | jp | Версия ≥18 мес | ALIVE | — | — | 74285 | free | 175 | 51 | 2025-03-31 |
 | [Контакт - клиент для ВК](https://apps.apple.com/ru/app/id1090754155) | ru | Версия ≥18 мес | ALIVE | — | — | 7326 | — | 119 | 90 | 2021-09-13 |
 | [FanFiction.Net](https://apps.apple.com/us/app/id1192753879) | us | Версия ≥18 мес | ALIVE | — | — | 1014 | free | 91 | 63 | 2024-09-11 |
-| [Study Bunny: Focus Timer](https://apps.apple.com/gb/app/id1478345385) | gb | Версия ≥18 мес | ALIVE | — | — | 15962 | free | 81 | 21 | 2024-12-16 |
+| [Study Bunny: Focus Timer](https://apps.apple.com/gb/app/id1478345385) | gb | Версия ≥18 мес | ALIVE | — | — | 15962 | free | 80 | 21 | 2024-12-16 |
 | [ソラリ - 青空文庫から本の世界へ](https://apps.apple.com/jp/app/id1207167864) | jp | Версия ≥18 мес | ALIVE | — | — | 18393 | free | 69 | 1 | 2024-10-05 |
 | [Friendships Pro](https://apps.apple.com/tw/app/id1589787910) | tw | Версия ≥18 мес | ALIVE | — | — | 3898 | free | 68 | 20 | 2023-12-30 |
 | [My Love - Relationship Counter](https://apps.apple.com/au/app/id409609608) | au | Версия ≥18 мес | ALIVE | — | — | 18000 | free | 58 | 4 | 2023-05-08 |
@@ -423,7 +423,6 @@
 | [Funny emoji - custom my emojis](https://apps.apple.com/ru/app/id1546703508) | ru | Версия ≥18 мес | ALIVE | — | — | 1828 | — | 2 | 2 | 2025-04-10 |
 | [TikSave - Save TikTok Video](https://apps.apple.com/gb/app/id1548135477) | gb | Версия ≥18 мес | ALIVE | — | — | 5046 | free | 2 | 2 | 2024-02-19 |
 | [ChatSpace - Chat, Talk & Fun](https://apps.apple.com/gb/app/id6443834097) | gb | Версия ≥18 мес | ALIVE | — | — | 728 | free | 2 | 2 | 2024-12-16 |
-| [Office Word: Schreibprogramm](https://apps.apple.com/de/app/id6444708069) | de | Версия ≥18 мес | ALIVE | — | — | 757 | free | 2 | 1 | 2024-08-15 |
 | [Opus Bilprovning](https://apps.apple.com/se/app/id889050808) | se | Версия ≥18 мес | ALIVE | — | — | 4075 | free | 1 | 1 | 2024-05-07 |
 | [雲章書法字典](https://apps.apple.com/tw/app/id992025786) | tw | Версия ≥18 мес | ALIVE | — | — | 3108 | free | 1 | 1 | 2022-08-11 |
 | [Bullet Journal Companion](https://apps.apple.com/us/app/id1201419241) | us | Версия ≥18 мес | ALIVE | — | — | 2014 | 4.99 USD | 1 | 1 | 2023-11-01 |
@@ -656,6 +655,7 @@
 | [ФССП России: проверка и оплата](https://apps.apple.com/ru/app/id1467899675) | ru | Версия ≥18 мес | WEAK | — | — | 1049 | — | 1 | 1 | 2023-11-09 |
 | [toki - 你畫我猜桌遊一起玩吧](https://apps.apple.com/tw/app/id1484932363) | tw | Версия ≥18 мес | WEAK | — | — | 4643 | free | 1 | 1 | 2022-12-27 |
 | [Prep Goethe - Deutsch Lernen](https://apps.apple.com/de/app/id1572225086) | de | Версия ≥18 мес | WEAK | — | — | 549 | free | 1 | 1 | 2021-12-12 |
+| [Office Word: Schreibprogramm](https://apps.apple.com/de/app/id6444708069) | de | Версия ≥18 мес | WEAK | — | — | 757 | free | 1 | 1 | 2024-08-15 |
 | [Автокликер для Игр・Приложений](https://apps.apple.com/ru/app/id6503213464) | ru | Версия ≥18 мес | WEAK | — | — | 2365 | — | 1 | 1 | 2025-04-01 |
 | [Kot - Narzędzie Sieciowe](https://apps.apple.com/ru/app/id6738271363) | ru | Версия ≥18 мес | WEAK | — | — | 7651 | — | 1 | 1 | 2025-02-21 |
 | [P.M. Planetarium - von P.M.](https://apps.apple.com/ch/app/id284980812) | ch | Версия ≥18 мес | WEAK | — | — | 730 | 3.0 CHF | 1 | 0 | 2020-08-09 |
