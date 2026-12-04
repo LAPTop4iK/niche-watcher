@@ -1,33 +1,34 @@
 {
   "method": "activity-v5",
-  "candidate_storefronts": 1356,
+  "candidate_storefronts": 1376,
   "counts": {
-    "NO_RECENT_EVIDENCE": 673,
-    "WEAK": 180,
-    "ALIVE": 485,
-    "UNKNOWN": 18
+    "NO_RECENT_EVIDENCE": 655,
+    "WEAK": 170,
+    "ALIVE": 475,
+    "UNKNOWN": 76
   },
   "transitions": {
-    "NO_RECENT_EVIDENCE → NO_RECENT_EVIDENCE": 649,
-    "WEAK → WEAK": 164,
-    "ALIVE → ALIVE": 463,
-    "MISSING → UNKNOWN": 8,
-    "WEAK → NO_RECENT_EVIDENCE": 12,
-    "ALIVE → NO_RECENT_EVIDENCE": 12,
-    "ALIVE → WEAK": 16,
-    "WEAK → ALIVE": 12,
-    "NO_RECENT_EVIDENCE → ALIVE": 9,
-    "UNKNOWN → UNKNOWN": 5,
-    "NO_RECENT_EVIDENCE → UNKNOWN": 2,
-    "WEAK → UNKNOWN": 3,
+    "NO_RECENT_EVIDENCE → NO_RECENT_EVIDENCE": 629,
+    "WEAK → WEAK": 151,
+    "ALIVE → ALIVE": 441,
+    "MISSING → UNKNOWN": 53,
+    "ALIVE → NO_RECENT_EVIDENCE": 13,
+    "ALIVE → WEAK": 19,
+    "NO_RECENT_EVIDENCE → ALIVE": 18,
+    "WEAK → NO_RECENT_EVIDENCE": 13,
+    "WEAK → ALIVE": 15,
+    "NO_RECENT_EVIDENCE → UNKNOWN": 9,
+    "WEAK → UNKNOWN": 7,
+    "ALIVE → UNKNOWN": 1,
+    "UNKNOWN → UNKNOWN": 6,
     "MISSING → ALIVE": 1
   },
-  "apps": 70847,
-  "snapshots": 1665792,
+  "apps": 73458,
+  "snapshots": 1723031,
   "coverage": [
     {
       "country": "ae",
-      "apps": 12053
+      "apps": 12553
     },
     {
       "country": "at",
@@ -35,7 +36,7 @@
     },
     {
       "country": "au",
-      "apps": 15205
+      "apps": 15772
     },
     {
       "country": "ca",
@@ -43,15 +44,15 @@
     },
     {
       "country": "ch",
-      "apps": 9627
+      "apps": 10266
     },
     {
       "country": "de",
-      "apps": 11015
+      "apps": 11559
     },
     {
       "country": "dk",
-      "apps": 10575
+      "apps": 11085
     },
     {
       "country": "fi",
@@ -63,7 +64,7 @@
     },
     {
       "country": "gb",
-      "apps": 15547
+      "apps": 16109
     },
     {
       "country": "hk",
@@ -79,7 +80,7 @@
     },
     {
       "country": "jp",
-      "apps": 11326
+      "apps": 11791
     },
     {
       "country": "kr",
@@ -91,7 +92,7 @@
     },
     {
       "country": "no",
-      "apps": 10824
+      "apps": 11301
     },
     {
       "country": "nz",
@@ -103,11 +104,11 @@
     },
     {
       "country": "sa",
-      "apps": 11869
+      "apps": 12304
     },
     {
       "country": "se",
-      "apps": 10995
+      "apps": 11514
     },
     {
       "country": "sg",
@@ -115,37 +116,37 @@
     },
     {
       "country": "tw",
-      "apps": 11769
+      "apps": 12196
     },
     {
       "country": "us",
-      "apps": 15381
+      "apps": 15894
     }
   ],
   "history": {
     "first": "2026-10-30T16:40:07Z",
-    "last": "2026-12-03T10:22:38Z"
+    "last": "2026-12-04T08:36:26Z"
   },
-  "histories_7d": 131093,
-  "adjacent_counter_drops": 16372,
+  "histories_7d": 134785,
+  "adjacent_counter_drops": 17101,
   "research_lanes": {
-    "recent_pain": 51,
-    "stale": 1356
+    "recent_pain": 36,
+    "stale": 1376
   },
   "recent_version_review_coverage": {
     "search": {
-      "eligible": 8094,
-      "rss_usable": 1687,
-      "any_complaint": 751,
+      "eligible": 8093,
+      "rss_usable": 1682,
+      "any_complaint": 738,
       "complaint_records": 6,
-      "lost_to_stale_rss": 14
+      "lost_to_stale_rss": 19
     },
     "charts": {
-      "eligible": 18906,
-      "rss_usable": 760,
-      "any_complaint": 539,
-      "complaint_records": 48,
-      "lost_to_stale_rss": 166
+      "eligible": 18704,
+      "rss_usable": 731,
+      "any_complaint": 519,
+      "complaint_records": 33,
+      "lost_to_stale_rss": 184
     },
     "links": {
       "eligible": 110,
@@ -155,19 +156,19 @@
       "lost_to_stale_rss": 3
     },
     "all": {
-      "eligible": 25079,
-      "rss_usable": 2089,
-      "any_complaint": 1064,
-      "complaint_records": 51,
-      "lost_to_stale_rss": 178
+      "eligible": 24897,
+      "rss_usable": 2059,
+      "any_complaint": 1031,
+      "complaint_records": 36,
+      "lost_to_stale_rss": 199
     },
     "pain_timing": {
-      "total": 751,
-      "after_release": 216,
-      "only_before_release": 535,
+      "total": 738,
+      "after_release": 208,
+      "only_before_release": 530,
       "timing_unknown": 0,
-      "rss_before_release": 241,
-      "same_version_positive": 215,
+      "rss_before_release": 254,
+      "same_version_positive": 207,
       "version_unknown": 0
     }
   }
