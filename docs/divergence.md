@@ -20,7 +20,7 @@
 | +260331 | +20186 | us→au | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
 | +212011 | +164 | us→gb | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
 | +212011 | +5995 | us→au | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
-| +185748 | +10691 | us→au | [WhatsApp](https://apps.apple.com/us/app/whatsapp/id310633997?uo=4) | chart:social networking |
+| +185748 | +11030 | us→au | [WhatsApp](https://apps.apple.com/us/app/whatsapp/id310633997?uo=4) | chart:social networking |
 
 ## Rank-дельты (ворвались в топ-20 выдачи)
 
@@ -28,16 +28,16 @@
 |---|---|---|---|---|
 | sg | crochet pattern app | 50 | **6** | [Loopi: Crochet & Knit Patterns](https://apps.apple.com/sg/app/id6820043883) |
 | hk | 寵物健康紀錄 | 50 | **6** | [寵物健康紀錄・毛孩護照：Cat-a-log](https://apps.apple.com/hk/app/id6792299436) |
+| ca | baby sleep tracker | 46 | **2** | [Cradle - Baby Tracker](https://apps.apple.com/ca/app/id6764861171) |
+| jp | 潮汐 釣り | 46 | **3** | [カゼシオ - 潮見表・タイドグラフ・潮汐・釣り天気](https://apps.apple.com/jp/app/id6797932336) |
 | ae | قائمة السفر | 48 | **5** | [Travel Packing List - PackMate](https://apps.apple.com/ae/app/id6554002570) |
 | ie | couples devotional | 44 | **2** | [Godly: Couples & Relationship](https://apps.apple.com/ie/app/id6757818162) |
-| gb | piano tuner | 50 | **8** | [Stretch: Piano Tuner](https://apps.apple.com/gb/app/id6748265383) |
-| jp | 潮汐 釣り | 46 | **5** | [カゼシオ - 潮見表・タイドグラフ・潮汐・釣り天気](https://apps.apple.com/jp/app/id6797932336) |
+| au | stamp identifier | 47 | **5** | [Stamp Identifier & Value Check](https://apps.apple.com/au/app/id6741297165) |
 | hk | 寵物健康紀錄 | 48 | **7** | [寵物小本 - 寵物健康紀錄與提醒通知](https://apps.apple.com/hk/app/id6825619717) |
-| ca | baby sleep tracker | 43 | **2** | [Cradle - Baby Tracker](https://apps.apple.com/ca/app/id6764861171) |
-| au | photo date stamp | 45 | **4** | [Auto Time Stamp Photo](https://apps.apple.com/au/app/id1599860275) |
 | sg | local ai assistant | 45 | **5** | [Local AI Assistant: PocketMind](https://apps.apple.com/sg/app/id6781190371) |
 | at | tier impfpass | 45 | **5** | [Whispet - Tiergesundheit](https://apps.apple.com/at/app/id6760017949) |
+| tw | 閱讀紀錄 | 49 | **10** | [片刻讀：EPUB、TXT、PDF閱讀器](https://apps.apple.com/tw/app/id6796561925) |
+| tw | 園藝日記 | 41 | **2** | [植物照顧-澆水日記·多肉盆栽室內綠植花卉園藝養護管理助手](https://apps.apple.com/tw/app/id6772137644) |
 | se | ai förbättra bilder | 42 | **3** | [UnBlur AI: Förbättra Bild](https://apps.apple.com/se/app/id6753188184) |
+| au | transcribe voice memo | 49 | **10** | [Transcribe - Speech to Text](https://apps.apple.com/au/app/id1241342461) |
 | us | crochet pattern app | 42 | **4** | [Loopi: Crochet & Knit Patterns](https://apps.apple.com/us/app/id6820043883) |
-| tw | 園藝日記 | 40 | **2** | [植物照顧-澆水日記·多肉盆栽室內綠植花卉園藝養護管理助手](https://apps.apple.com/tw/app/id6772137644) |
-| sg | car expenses tracker | 46 | **8** | [mileage tracker : car expenses](https://apps.apple.com/sg/app/id1667087622) |
