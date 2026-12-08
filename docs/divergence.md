@@ -1,4 +1,4 @@
-# Divergence — 2026-12-07
+# Divergence — 2026-12-08
 
 Разница прироста оценок между странами — наблюдение, не доказательство свободного рынка или миграции спроса. Окна могут различаться, страны имеют разный размер. Rank — позиция в ответе iTunes API, не проверенная позиция на устройстве. Baseline одного запроса — не менее 7 дней назад.
 
@@ -10,11 +10,11 @@
 | +632694 | +58672 | us→gb | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
 | +546225 | +88278 | us→gb | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
 | +458521 | +21061 | us→au | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
-| +454772 | +21063 | us→au | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
 | +441743 | +35685 | us→au | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
 | +458521 | +52745 | us→gb | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
-| +454772 | +59787 | us→gb | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
+| +418562 | +19384 | us→au | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
 | +441743 | +75570 | us→gb | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
+| +418562 | +55023 | us→gb | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
 | +260331 | +0 | us→gb | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
 | +260331 | +20186 | us→au | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
 | +212011 | +164 | us→gb | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
@@ -38,6 +38,6 @@
 | at | tier impfpass | 45 | **5** | [Whispet - Tiergesundheit](https://apps.apple.com/at/app/id6760017949) |
 | se | ai förbättra bilder | 42 | **3** | [UnBlur AI: Förbättra Bild](https://apps.apple.com/se/app/id6753188184) |
 | sg | car expenses tracker | 46 | **8** | [mileage tracker : car expenses](https://apps.apple.com/sg/app/id1667087622) |
-| gb | pet health tracker | 47 | **9** | [Pet Care & Animal Tracker](https://apps.apple.com/gb/app/id6737822424) |
 | sg | barometer fishing | 44 | **7** | [BiteCast: Fishing Forecast Map](https://apps.apple.com/sg/app/id6786085922) |
 | no | poengtavle | 46 | **9** | [Score Tap: Baseball Scoreboard](https://apps.apple.com/no/app/id524873412) |
+| no | poengtavle | 45 | **8** | [Volleyball Score Keeper: Spike](https://apps.apple.com/no/app/id6791771540) |

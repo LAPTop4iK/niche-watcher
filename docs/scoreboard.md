@@ -1,54 +1,54 @@
-# Очередь исследования — 2026-12-07
+# Очередь исследования — 2026-12-08
 
 Порядок по числу кандидатов со свежей активностью, затем слабых сигналов. Это не вероятность успеха и не рейтинг доходности. n — приложения в выдаче, а не случайная выборка рынка. Старые данные и ошибки наблюдений сохранены как неизвестные. «Новые в базе» не считаются новыми конкурентами. Страны не сравниваются по выдуманному LTV.
 
 | Категория | Гео | n | Старые версии ≥500 оценок | Активность | Слабый сигнал | Нет свежих сигналов | Неизвестно | Рейтинг <4 при ≥1000 оценок |
 |---|---|---|---|---|---|---|---|---|
-| religious | us | 518 | 34 | 17 | 3 | 14 | 0 | 1 |
-| widgets_watch | us | 193 | 28 | 12 | 9 | 7 | 0 | 1 |
-| diy_home | us | 242 | 28 | 12 | 3 | 13 | 0 | 2 |
-| finance_tools | us | 310 | 22 | 12 | 2 | 8 | 0 | 0 |
+| religious | us | 517 | 33 | 15 | 3 | 15 | 0 | 1 |
+| finance_tools | us | 310 | 21 | 12 | 2 | 7 | 0 | 0 |
 | music_practice | us | 162 | 16 | 12 | 0 | 4 | 0 | 0 |
+| widgets_watch | us | 194 | 28 | 11 | 10 | 7 | 0 | 1 |
+| diy_home | us | 242 | 28 | 11 | 3 | 14 | 0 | 2 |
 | photo_video_utils | us | 235 | 19 | 10 | 1 | 8 | 0 | 4 |
 | religious | sa | 306 | 17 | 9 | 5 | 3 | 0 | 4 |
-| auto | us | 310 | 16 | 7 | 3 | 6 | 0 | 1 |
-| driving_ed | us | 195 | 13 | 7 | 3 | 3 | 0 | 0 |
-| logistics_freight | us | 231 | 11 | 7 | 0 | 4 | 0 | 0 |
-| music_practice | jp | 169 | 14 | 6 | 3 | 5 | 0 | 6 |
-| construction | us | 245 | 12 | 6 | 1 | 5 | 0 | 0 |
+| auto | us | 308 | 16 | 7 | 3 | 6 | 0 | 1 |
+| logistics_freight | us | 234 | 11 | 7 | 0 | 4 | 0 | 0 |
+| construction | us | 243 | 12 | 6 | 1 | 5 | 0 | 0 |
 | religious | ae | 301 | 11 | 6 | 1 | 4 | 0 | 0 |
 | garden | us | 214 | 12 | 6 | 0 | 6 | 0 | 1 |
 | trades_pro | us | 267 | 13 | 6 | 0 | 7 | 0 | 0 |
-| travel_utils | us | 237 | 9 | 5 | 1 | 3 | 0 | 0 |
+| music_practice | jp | 169 | 14 | 5 | 4 | 5 | 0 | 6 |
+| driving_ed | us | 194 | 10 | 5 | 3 | 2 | 0 | 0 |
+| travel_utils | us | 236 | 9 | 5 | 1 | 3 | 0 | 0 |
 | parenting | us | 180 | 10 | 4 | 2 | 4 | 0 | 0 |
-| diy_home | gb | 272 | 15 | 4 | 1 | 10 | 0 | 2 |
 | ai_identifiers | us | 310 | 8 | 4 | 0 | 4 | 0 | 1 |
-| pet_care | us | 209 | 9 | 4 | 0 | 5 | 0 | 0 |
+| pet_care | us | 208 | 9 | 4 | 0 | 5 | 0 | 0 |
 | boardgames | us | 144 | 8 | 3 | 3 | 2 | 0 | 1 |
 | books_media | ru | 73 | 21 | 3 | 3 | 14 | 1 | 1 |
+| diy_home | gb | 273 | 16 | 3 | 2 | 11 | 0 | 2 |
 | widgets_watch | gb | 195 | 14 | 3 | 2 | 9 | 0 | 1 |
 | fitness_calc | us | 172 | 16 | 3 | 1 | 12 | 0 | 0 |
-| hunting_fishing | us | 150 | 9 | 3 | 1 | 5 | 0 | 0 |
-| music_practice | de | 108 | 9 | 3 | 1 | 5 | 0 | 1 |
+| music_practice | de | 110 | 9 | 3 | 1 | 5 | 0 | 1 |
 | aviation_marine | us | 243 | 7 | 3 | 0 | 4 | 0 | 2 |
 | finance_tools | ru | 70 | 4 | 3 | 0 | 1 | 0 | 0 |
-| finance_tools | tw | 138 | 4 | 3 | 0 | 1 | 0 | 4 |
 | hunting_fishing | gb | 164 | 5 | 3 | 0 | 2 | 0 | 0 |
 | diy_home | ru | 98 | 13 | 2 | 3 | 8 | 0 | 2 |
-| needlework | us | 207 | 7 | 2 | 3 | 2 | 0 | 0 |
-| books_media | us | 126 | 3 | 2 | 1 | 0 | 0 | 0 |
-| finance_tools | gb | 312 | 7 | 2 | 1 | 4 | 0 | 0 |
+| needlework | us | 208 | 7 | 2 | 3 | 2 | 0 | 0 |
+| finance_tools | gb | 312 | 7 | 2 | 2 | 3 | 0 | 0 |
+| books_media | us | 125 | 3 | 2 | 1 | 0 | 0 | 0 |
+| hunting_fishing | us | 151 | 9 | 2 | 1 | 6 | 0 | 0 |
 | religious | au | 523 | 3 | 2 | 1 | 0 | 0 | 1 |
 | widgets_watch | jp | 91 | 6 | 2 | 1 | 3 | 0 | 0 |
 | ai_identifiers | hk | 95 | 4 | 2 | 0 | 2 | 0 | 0 |
-| auto | ca | 297 | 5 | 2 | 0 | 2 | 1 | 1 |
+| auto | ca | 300 | 5 | 2 | 0 | 2 | 1 | 1 |
 | auto | jp | 179 | 2 | 2 | 0 | 0 | 0 | 3 |
 | auto | tw | 134 | 2 | 2 | 0 | 0 | 0 | 1 |
 | aviation_marine | fr | 75 | 2 | 2 | 0 | 0 | 0 | 0 |
 | aviation_marine | nz | 243 | 2 | 2 | 0 | 0 | 0 | 0 |
 | boardgames | jp | 96 | 3 | 2 | 0 | 1 | 0 | 1 |
-| cooking | us | 277 | 5 | 2 | 0 | 3 | 0 | 0 |
+| cooking | us | 276 | 4 | 2 | 0 | 2 | 0 | 0 |
 | finance_tools | fr | 141 | 4 | 2 | 0 | 2 | 0 | 0 |
+| finance_tools | tw | 138 | 4 | 2 | 0 | 2 | 0 | 4 |
 | fitness_calc | jp | 139 | 4 | 2 | 0 | 2 | 0 | 0 |
 | fitness_calc | ru | 50 | 6 | 2 | 0 | 4 | 0 | 0 |
 | hunting_fishing | au | 157 | 3 | 2 | 0 | 1 | 0 | 0 |
@@ -59,15 +59,15 @@
 | widgets_watch | au | 204 | 10 | 2 | 0 | 8 | 0 | 0 |
 | finance_tools | ca | 316 | 5 | 1 | 3 | 1 | 0 | 0 |
 | music_practice | ca | 163 | 7 | 1 | 2 | 4 | 0 | 2 |
-| ai_tools | us | 244 | 7 | 1 | 1 | 5 | 0 | 2 |
 | auto | nl | 122 | 2 | 1 | 1 | 0 | 0 | 3 |
-| aviation_marine | au | 255 | 6 | 1 | 1 | 4 | 0 | 0 |
+| aviation_marine | au | 253 | 6 | 1 | 1 | 4 | 0 | 0 |
 | aviation_marine | gb | 250 | 3 | 1 | 1 | 1 | 0 | 0 |
 | cooking | tw | 61 | 2 | 1 | 1 | 0 | 0 | 0 |
 | diy_home | de | 74 | 3 | 1 | 1 | 1 | 0 | 0 |
 | driving_ed | fr | 78 | 5 | 1 | 1 | 3 | 0 | 0 |
 | finance_tools | ae | 190 | 2 | 1 | 1 | 0 | 0 | 0 |
 | hunting_fishing | nz | 145 | 2 | 1 | 1 | 0 | 0 | 0 |
+| pet_care | ca | 214 | 3 | 1 | 1 | 1 | 0 | 0 |
 | widgets_watch | ca | 200 | 11 | 1 | 1 | 9 | 0 | 3 |
 | ai_identifiers | tw | 92 | 3 | 1 | 0 | 2 | 0 | 0 |
 | ai_tools | gb | 255 | 2 | 1 | 0 | 1 | 0 | 2 |
@@ -75,15 +75,13 @@
 | ai_tools | jp | 91 | 1 | 1 | 0 | 0 | 0 | 1 |
 | ai_tools | ru | 87 | 1 | 1 | 0 | 0 | 0 | 1 |
 | ai_tools | sg | 238 | 1 | 1 | 0 | 0 | 0 | 1 |
-| ai_tools | tw | 92 | 1 | 1 | 0 | 0 | 0 | 1 |
 | auto | fr | 134 | 4 | 1 | 0 | 2 | 1 | 0 |
 | aviation_marine | ca | 245 | 2 | 1 | 0 | 1 | 0 | 0 |
 | aviation_marine | jp | 76 | 2 | 1 | 0 | 1 | 0 | 0 |
 | aviation_marine | tw | 86 | 1 | 1 | 0 | 0 | 0 | 3 |
-| boardgames | ca | 143 | 2 | 1 | 0 | 1 | 0 | 0 |
 | books_media | se | 55 | 1 | 1 | 0 | 0 | 0 | 1 |
 | construction | ru | 86 | 3 | 1 | 0 | 2 | 0 | 0 |
-| cooking | gb | 286 | 1 | 1 | 0 | 0 | 0 | 0 |
+| cooking | gb | 287 | 1 | 1 | 0 | 0 | 0 | 0 |
 | diy_home | jp | 111 | 2 | 1 | 0 | 1 | 0 | 1 |
 | driving_ed | at | 67 | 1 | 1 | 0 | 0 | 0 | 1 |
 | driving_ed | de | 70 | 2 | 1 | 0 | 1 | 0 | 1 |
@@ -104,3 +102,5 @@
 | logistics_freight | no | 97 | 1 | 1 | 0 | 0 | 0 | 1 |
 | music_practice | at | 122 | 1 | 1 | 0 | 0 | 0 | 0 |
 | music_practice | gb | 163 | 4 | 1 | 0 | 3 | 0 | 1 |
+| music_practice | se | 126 | 3 | 1 | 0 | 2 | 0 | 0 |
+| needlework | de | 103 | 1 | 1 | 0 | 0 | 0 | 0 |
