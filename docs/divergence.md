@@ -30,14 +30,14 @@
 | sg | crochet pattern app | 50 | **6** | [Loopi: Crochet & Knit Patterns](https://apps.apple.com/sg/app/id6820043883) |
 | hk | 寵物健康紀錄 | 50 | **6** | [寵物健康紀錄・毛孩護照：Cat-a-log](https://apps.apple.com/hk/app/id6792299436) |
 | au | photo date stamp | 47 | **3** | [Auto Time Stamp Photo](https://apps.apple.com/au/app/id1599860275) |
+| ch | tier impfpass | 48 | **5** | [MeinTier - Alles für dein Tier](https://apps.apple.com/ch/app/id6783693263) |
 | ae | قائمة السفر | 48 | **5** | [Travel Packing List - PackMate](https://apps.apple.com/ae/app/id6554002570) |
 | ie | couples devotional | 44 | **2** | [Godly: Couples & Relationship](https://apps.apple.com/ie/app/id6757818162) |
 | hk | 寵物健康紀錄 | 48 | **7** | [寵物小本 - 寵物健康紀錄與提醒通知](https://apps.apple.com/hk/app/id6825619717) |
 | ca | knitting pattern | 44 | **3** | [Knithub: Knitting Charts](https://apps.apple.com/ca/app/id6800909898) |
 | sg | local ai assistant | 45 | **5** | [Local AI Assistant: PocketMind](https://apps.apple.com/sg/app/id6781190371) |
-| at | tier impfpass | 45 | **5** | [Whispet - Tiergesundheit](https://apps.apple.com/at/app/id6760017949) |
+| at | spielstand zähler | 42 | **2** | [Scoreboard: Punkte Zählen](https://apps.apple.com/at/app/id6755425997) |
 | se | ai förbättra bilder | 42 | **3** | [UnBlur AI: Förbättra Bild](https://apps.apple.com/se/app/id6753188184) |
 | sg | car expenses tracker | 46 | **8** | [mileage tracker : car expenses](https://apps.apple.com/sg/app/id1667087622) |
+| fi | sähkö laskuri | 47 | **9** | [Burnout: Quit Smoking & Vaping](https://apps.apple.com/fi/app/id6802659535) |
 | sg | barometer fishing | 44 | **7** | [BiteCast: Fishing Forecast Map](https://apps.apple.com/sg/app/id6786085922) |
-| no | poengtavle | 46 | **9** | [Score Tap: Baseball Scoreboard](https://apps.apple.com/no/app/id524873412) |
-| no | poengtavle | 45 | **8** | [Volleyball Score Keeper: Spike](https://apps.apple.com/no/app/id6791771540) |

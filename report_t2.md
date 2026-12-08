@@ -1,4 +1,4 @@
-# Niche Decay Scan — 2026-12-07
+# Niche Decay Scan — 2026-12-08
 
 Зомби: версия старше 18 мес И оценок >= 500.
 Velocity — прирост оценок за 30 дней (нужны 2+ прогона с интервалом >= 7 дней).
@@ -10,126 +10,87 @@ Velocity — прирост оценок за 30 дней (нужны 2+ про�
 | Приложение | Разработчик | Гео | Оценок | Рейтинг | Версия от | Без обновл. | Vel/30д | Посл. отзыв |
 |---|---|---|---|---|---|---|---|---|
 
-| [Water Time Tracker Reminder](https://apps.apple.com/ru/app/water-time-tracker-reminder/id1208916325?uo=4) | Roman Nikolaev (1) | ru |  38369 | 4.8 | 2024-09-04 | 27 мес | +0 | 2026-12-06T04:54:03+00:00 (R60 ≥ 15, выборка RSS) |
-| [Слушай аудиокниги.](https://apps.apple.com/ru/app/%D1%81%D0%BB%D1%83%D1%88%D0%B0%D0%B9-%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/id1053906305?uo=4) | POSITEH LLC (1) | ru |  25839 | 4.8 | 2024-04-26 | 31 мес | +0 | 2026-04-22T18:46:58+00:00 (R60 ≥ 0, выборка RSS) |
-| [KyBook 2 Читалка для книг](https://apps.apple.com/ru/app/kybook-2-%D1%87%D0%B8%D1%82%D0%B0%D0%BB%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BD%D0%B8%D0%B3/id1018584176?uo=4) | Konstantin Bukreev (3) | ru |  18691 | 4.7 | 2018-12-18 | 96 мес | +0 | 2026-11-26T04:55:53+00:00 (R60 ≥ 1, выборка RSS) |
-| [Ежедневник Твое Время заметки](https://apps.apple.com/ru/app/%D0%B5%D0%B6%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA-%D1%82%D0%B2%D0%BE%D0%B5-%D0%B2%D1%80%D0%B5%D0%BC%D1%8F-%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8/id958956475?uo=4) | Konstantin Baryshev (2) | ru |  16276 | 4.8 | 2022-08-10 | 52 мес | +0 | 2026-11-29T05:27:44+00:00 (R60 ≥ 5, выборка RSS) |
-| [Намаз в дом — namazvdom.com](https://apps.apple.com/ru/app/%D0%BD%D0%B0%D0%BC%D0%B0%D0%B7-%D0%B2-%D0%B4%D0%BE%D0%BC-namazvdom-com/id1081876482?uo=4) | Anvarbek Baimurzaev (1) | ru |  16108 | 4.9 | 2024-03-21 | 33 мес | +0 | 2026-11-28T10:17:32+00:00 (R60 ≥ 4, выборка RSS) |
-| [Пианино - Песни без лимита](https://apps.apple.com/ru/app/%D0%BF%D0%B8%D0%B0%D0%BD%D0%B8%D0%BD%D0%BE-%D0%BF%D0%B5%D1%81%D0%BD%D0%B8-%D0%B1%D0%B5%D0%B7-%D0%BB%D0%B8%D0%BC%D0%B8%D1%82%D0%B0/id890740165?uo=4) | Yokee Music LTD (2) | ru |  15919 | 4.7 | 2024-07-22 | 29 мес | +0 | - |
-| [ПДД 2020 Билеты, Экзамен ГИБДД](https://apps.apple.com/ru/app/%D0%BF%D0%B4%D0%B4-2020-%D0%B1%D0%B8%D0%BB%D0%B5%D1%82%D1%8B-%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD-%D0%B3%D0%B8%D0%B1%D0%B4%D0%B4/id1445198573?uo=4) | Mutludev L.L.C-FZ (1) | ru |  13924 | 4.8 | 2020-05-21 | 79 мес | +0 | 2026-07-24T13:41:24+00:00 (R60 ≥ 0, выборка RSS) |
-| [Звуки Слов - слушай аудиокниги](https://apps.apple.com/ru/app/%D0%B7%D0%B2%D1%83%D0%BA%D0%B8-%D1%81%D0%BB%D0%BE%D0%B2-%D1%81%D0%BB%D1%83%D1%88%D0%B0%D0%B9-%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/id1061992624?uo=4) | Zhivaya Biblioteka OOO (2) | ru |  13065 | 4.5 | 2020-11-06 | 73 мес | +0 | 2026-05-10T16:40:32+00:00 (R60 ≥ 0, выборка RSS) |
-| [Учет калорий и воды](https://apps.apple.com/ru/app/%D1%83%D1%87%D0%B5%D1%82-%D0%BA%D0%B0%D0%BB%D0%BE%D1%80%D0%B8%D0%B9-%D0%B8-%D0%B2%D0%BE%D0%B4%D1%8B/id1383374984?uo=4) | Oleg Ponomarev (1) | ru |  12916 | 4.9 | 2018-09-25 | 98 мес | +0 | 2026-11-15T07:27:52+00:00 (R60 ≥ 1, выборка RSS) |
-| [Антирадар Стрелка](https://apps.apple.com/ru/app/%D0%B0%D0%BD%D1%82%D0%B8%D1%80%D0%B0%D0%B4%D0%B0%D1%80-%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0%B0/id606147643?uo=4) | Vitaly Shmuradko (1) | ru |  12846 | 4.7 | 2022-10-03 | 50 мес | +0 | 2026-11-01T14:54:21+00:00 (R60 ≥ 1, выборка RSS) |
-| [Аудиокниги - Без Интернета](https://apps.apple.com/ru/app/%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D0%B1%D0%B5%D0%B7-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82%D0%B0/id1440270233?uo=4) | AB PABLISHING TREID, O (1) | ru |  11951 | 4.7 | 2024-01-17 | 35 мес | +0 | 2026-04-19T05:35:27+00:00 (R60 ≥ 0, выборка RSS) |
-| [체중 감량 집에서 운동](https://apps.apple.com/kr/app/%EC%B2%B4%EC%A4%91-%EA%B0%90%EB%9F%89-%EC%A7%91%EC%97%90%EC%84%9C-%EC%9A%B4%EB%8F%99/id1215301573?uo=4) | MONTIBUS LTD (1) | kr |  10830 | 4.3 | 2024-02-14 | 34 мес | n/a | 2024-01-29T10:35:08+00:00 (R60 ≥ 0, выборка RSS) |
-| [Аудиокниги и Книги Онлайн](https://apps.apple.com/ru/app/%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D0%B8-%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/id431517703?uo=4) | Daidzhest Media, OOO (1) | ru |   9887 | 4.5 | 2024-01-18 | 35 мес | +0 | - |
-| [순산해요](https://apps.apple.com/kr/app/%EC%88%9C%EC%82%B0%ED%95%B4%EC%9A%94/id1056415219?uo=4) | AHN YOONJI (2) | kr |   9455 | 4.9 | 2025-04-05 | 20 мес | +92 | - |
-| [Creepy Neighbor: Детектор Лжи](https://apps.apple.com/ru/app/creepy-neighbor-%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%82%D0%BE%D1%80-%D0%BB%D0%B6%D0%B8/id1212159586?uo=4) | Denis Batishchev (4) | ru |   9011 | 4.5 | 2024-11-05 | 25 мес | +205 | - |
-| [Открой одно фото плюс](https://apps.apple.com/ru/app/%D0%BE%D1%82%D0%BA%D1%80%D0%BE%D0%B9-%D0%BE%D0%B4%D0%BD%D0%BE-%D1%84%D0%BE%D1%82%D0%BE-%D0%BF%D0%BB%D1%8E%D1%81/id626030085?uo=4) | Maribou Inc. (5) | ru |   8406 | 4.7 | 2021-06-25 | 65 мес | +0 | - |
-| [KyBook 3 Читалка для книг](https://apps.apple.com/ru/app/kybook-3-%D1%87%D0%B8%D1%82%D0%B0%D0%BB%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BD%D0%B8%D0%B3/id1348198785?uo=4) | Konstantin Bukreev (3) | ru |   8168 | 4.7 | 2019-02-23 | 93 мес | +32 | - |
-| [Дневник Малыша: сон ребенка](https://apps.apple.com/ru/app/%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA-%D0%BC%D0%B0%D0%BB%D1%8B%D1%88%D0%B0-%D1%81%D0%BE%D0%BD-%D1%80%D0%B5%D0%B1%D0%B5%D0%BD%D0%BA%D0%B0/id985523028?uo=4) | Pavel Krivushenkov (1) | ru |   8137 | 4.9 | 2023-01-26 | 46 мес | +0 | - |
-| [iPad 용 계산기](https://apps.apple.com/kr/app/ipad-%EC%9A%A9-%EA%B3%84%EC%82%B0%EA%B8%B0/id443932954?uo=4) | 7th Gear (3) | kr |   7955 | 4.6 | 2020-12-09 | 72 мес | +0 | - |
-| [PhotoMix: коллаж репост сетка](https://apps.apple.com/ru/app/photomix-%D0%BA%D0%BE%D0%BB%D0%BB%D0%B0%D0%B6-%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82-%D1%81%D0%B5%D1%82%D0%BA%D0%B0/id1055010795?uo=4) | Vadim Gladkikh (2) | ru |   7837 | 4.8 | 2024-07-16 | 29 мес | +0 | - |
-| [Smart Driver - Антирадар ГИБДД](https://apps.apple.com/ru/app/smart-driver-%D0%B0%D0%BD%D1%82%D0%B8%D1%80%D0%B0%D0%B4%D0%B0%D1%80-%D0%B3%D0%B8%D0%B1%D0%B4%D0%B4/id866980876?uo=4) | Reactive Phone Ltd. (3) | ru |   6815 | 4.4 | 2024-02-14 | 34 мес | +0 | - |
-| [Книги Онлайн Читать и Скачать](https://apps.apple.com/ru/app/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C-%D0%B8-%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C/id1361617771?uo=4) | OOO "Creative Job" (1) | ru |   6803 | 4.6 | 2024-01-23 | 34 мес | +0 | - |
-| [Православная Библия + Молитвослов](https://apps.apple.com/ru/app/%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D1%8F-%D0%BC%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%BE%D1%81%D0%BB%D0%BE%D0%B2/id690412477?uo=4) | ARTFOND, TOV (1) | ru |   6793 | 4.8 | 2015-02-04 | 142 мес | +51 | - |
-| [Ретро Камера: Фильтры для Фото](https://apps.apple.com/ru/app/%D1%80%D0%B5%D1%82%D1%80%D0%BE-%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D0%B0-%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D1%8B-%D0%B4%D0%BB%D1%8F-%D1%84%D0%BE%D1%82%D0%BE/id298796414?uo=4) | BrainCake Inc. (1) | ru |   6780 | 4.7 | 2022-02-01 | 58 мес | +0 | - |
-| [KyBook - EPub,FB2,PDF,DjVu Читалка](https://apps.apple.com/ru/app/kybook-epub-fb2-pdf-djvu-%D1%87%D0%B8%D1%82%D0%B0%D0%BB%D0%BA%D0%B0/id673027171?uo=4) | Konstantin Bukreev (3) | ru |   6739 | 4.6 | 2016-06-03 | 126 мес | +0 | - |
-| [Калькулятор++](https://apps.apple.com/ru/app/%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80/id443932954?uo=4) | 7th Gear (3) | ru |   6639 | 4.7 | 2020-12-09 | 72 мес | +0 | - |
-| [VENTOY - 벤토이 가계부](https://apps.apple.com/kr/app/ventoy-%EB%B2%A4%ED%86%A0%EC%9D%B4-%EA%B0%80%EA%B3%84%EB%B6%80/id1059378863?uo=4) | jiwon seo (1) | kr |   6311 | 4.8 | 2018-01-07 | 107 мес | +0 | - |
-| [ИПОТЕКА: расчет платежа](https://apps.apple.com/ru/app/%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%BA%D0%B0-%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D0%BF%D0%BB%D0%B0%D1%82%D0%B5%D0%B6%D0%B0/id1288072079?uo=4) | IT-Effect Limited Liab (1) | ru |   6035 | 4.7 | 2023-08-29 | 39 мес | +32 | - |
-| [Вода и напоминание пить воду](https://apps.apple.com/ru/app/%D0%B2%D0%BE%D0%B4%D0%B0-%D0%B8-%D0%BD%D0%B0%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B8%D1%82%D1%8C-%D0%B2%D0%BE%D0%B4%D1%83/id1417038587?uo=4) | Wachanga LTD (5) | ru |   5140 | 4.8 | 2022-05-22 | 55 мес | +0 | - |
-| [Brick Builder: Spiral Roll](https://apps.apple.com/ru/app/brick-builder-spiral-roll/id1516222637?uo=4) | TapNation (1) | ru |   4733 | 4.6 | 2025-01-14 | 23 мес | +0 | - |
-| [Темы: Скины, Виджеты Иконки 15](https://apps.apple.com/ru/app/%D1%82%D0%B5%D0%BC%D1%8B-%D1%81%D0%BA%D0%B8%D0%BD%D1%8B-%D0%B2%D0%B8%D0%B4%D0%B6%D0%B5%D1%82%D1%8B-%D0%B8%D0%BA%D0%BE%D0%BD%D0%BA%D0%B8-15/id1533047121?uo=4) | Cardiio, Inc. (1) | ru |   4519 | 4.2 | 2022-09-09 | 51 мес | +0 | - |
-| [Психология и тренинги - Книги](https://apps.apple.com/ru/app/%D0%BF%D1%81%D0%B8%D1%85%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F-%D0%B8-%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D0%B8-%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/id499200558?uo=4) | LOUDBUK, OOO (2) | ru |   4463 | 4.5 | 2025-02-24 | 21 мес | +0 | - |
-| [Прогноз клева - ТипТоп Рыбалка](https://apps.apple.com/ru/app/%D0%BF%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7-%D0%BA%D0%BB%D0%B5%D0%B2%D0%B0-%D1%82%D0%B8%D0%BF%D1%82%D0%BE%D0%BF-%D1%80%D1%8B%D0%B1%D0%B0%D0%BB%D0%BA%D0%B0/id1436864578?uo=4) | Konstantin Breysler (2) | ru |   4307 | 4.8 | 2023-02-18 | 46 мес | +19 | - |
-| [Скорочтение IQ: ePub,fb2,DjVu](https://apps.apple.com/ru/app/%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D0%B5-iq-epub-fb2-djvu/id829759808?uo=4) | Dmitry Zaika (1) | ru |   4233 | 4.8 | 2024-09-11 | 27 мес | +0 | - |
-| [Имена для ребенка русские](https://apps.apple.com/ru/app/%D0%B8%D0%BC%D0%B5%D0%BD%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B5%D0%B1%D0%B5%D0%BD%D0%BA%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5/id1371573370?uo=4) | Wachanga LTD (5) | ru |   3774 | 4.7 | 2022-03-19 | 57 мес | +0 | - |
-| [메트로놈 - 연습 리듬, 박자 및 템포](https://apps.apple.com/kr/app/%EB%A9%94%ED%8A%B8%EB%A1%9C%EB%86%88-%EC%97%B0%EC%8A%B5-%EB%A6%AC%EB%93%AC-%EB%B0%95%EC%9E%90-%EB%B0%8F-%ED%85%9C%ED%8F%AC/id559798172?uo=4) | Gismart Ltd (2) | kr |   3694 | 4.2 | 2024-06-26 | 29 мес | +0 | - |
-| [Piano Academy by Yokee Music](https://apps.apple.com/ru/app/piano-academy-by-yokee-music/id1390574671?uo=4) | Yokee Music LTD (2) | ru |   3201 | 4.8 | 2024-07-30 | 28 мес | +0 | - |
-| [Книга вслух. Аудиокниги](https://apps.apple.com/ru/app/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0-%D0%B2%D1%81%D0%BB%D1%83%D1%85-%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/id449818886?uo=4) | Everbook,OOO (2) | ru |   3024 | 4.5 | 2023-03-01 | 45 мес | +0 | - |
-| [멍멍! 초성퀴즈 : 강아지 키우기](https://apps.apple.com/kr/app/%EB%A9%8D%EB%A9%8D-%EC%B4%88%EC%84%B1%ED%80%B4%EC%A6%88-%EA%B0%95%EC%95%84%EC%A7%80-%ED%82%A4%EC%9A%B0%EA%B8%B0/id1462724936?uo=4) | BUZZ POWDER INC. (1) | kr |   2962 | 4.3 | 2023-02-09 | 46 мес | n/a | - |
-| [Аудиокниги Слушай в Loudbook](https://apps.apple.com/ru/app/%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D1%81%D0%BB%D1%83%D1%88%D0%B0%D0%B9-%D0%B2-loudbook/id454170409?uo=4) | LOUDBUK, OOO (2) | ru |   2745 | 4.4 | 2021-03-26 | 68 мес | +0 | - |
-| [iBouquiniste](https://apps.apple.com/ru/app/ibouquiniste/id527050465?uo=4) | Andrey Snetkov (2) | ru |   2670 | 4.7 | 2022-08-22 | 52 мес | +0 | - |
-| [Темы Айфон・Иконки Виджеты Обои](https://apps.apple.com/ru/app/%D1%82%D0%B5%D0%BC%D1%8B-%D0%B0%D0%B9%D1%84%D0%BE%D0%BD-%D0%B8%D0%BA%D0%BE%D0%BD%D0%BA%D0%B8-%D0%B2%D0%B8%D0%B4%D0%B6%D0%B5%D1%82%D1%8B-%D0%BE%D0%B1%D0%BE%D0%B8/id1631090445?uo=4) | Artur Kolesnykov (3) | ru |   2442 | 4.6 | 2024-01-11 | 35 мес | +22 | - |
-| [Вода напоминание пить воду](https://apps.apple.com/ru/app/%D0%B2%D0%BE%D0%B4%D0%B0-%D0%BD%D0%B0%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B8%D1%82%D1%8C-%D0%B2%D0%BE%D0%B4%D1%83/id1239191110?uo=4) | Olga Voronova (1) | ru |   2348 | 4.7 | 2021-04-13 | 68 мес | +0 | - |
-| [PEP: Грядка — водный баланс](https://apps.apple.com/ru/app/pep-%D0%B3%D1%80%D1%8F%D0%B4%D0%BA%D0%B0-%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9-%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81/id1095274114?uo=4) | CHERNYE MEDVEDI, OOO (2) | ru |   2257 | 4.8 | 2018-09-01 | 99 мес | n/a | - |
-| [Совместимый калькулятор любви](https://apps.apple.com/ru/app/%D1%81%D0%BE%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D1%8B%D0%B9-%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80-%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8/id1120278276?uo=4) | Mireia Lluch Ortola (1) | ru |   2092 | 4.5 | 2023-09-18 | 39 мес | +19 | - |
-| [강아지 카페 타이쿤 - 음료를 만들고 카페를 운영!](https://apps.apple.com/kr/app/%EA%B0%95%EC%95%84%EC%A7%80-%EC%B9%B4%ED%8E%98-%ED%83%80%EC%9D%B4%EC%BF%A4-%EC%9D%8C%EB%A3%8C%EB%A5%BC-%EB%A7%8C%EB%93%A4%EA%B3%A0-%EC%B9%B4%ED%8E%98%EB%A5%BC-%EC%9A%B4%EC%98%81/id1574143572?uo=4) | NADDIC GAMES Co Ltd. (1) | kr |   2035 | 4.8 | 2025-05-20 | 19 мес | +0 | - |
-| [Антирадар от камеры ГИБДД 2019](https://apps.apple.com/ru/app/%D0%B0%D0%BD%D1%82%D0%B8%D1%80%D0%B0%D0%B4%D0%B0%D1%80-%D0%BE%D1%82-%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D1%8B-%D0%B3%D0%B8%D0%B1%D0%B4%D0%B4-2019/id1466464973?uo=4) | Nikolay Zakharov (1) | ru |   2008 | 4.5 | 2019-07-03 | 89 мес | +0 | - |
-| [Погода: Россия](https://apps.apple.com/ru/app/%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0-%D1%80%D0%BE%D1%81%D1%81%D0%B8%D1%8F/id1158929797?uo=4) | Lucian Baciu (1) | ru |   1979 | 4.7 | 2023-08-30 | 39 мес | +5 | - |
-| [детектор металла и магнита](https://apps.apple.com/ru/app/%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%82%D0%BE%D1%80-%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B0-%D0%B8-%D0%BC%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%B0/id409682366?uo=4) | Giorgia De Giorgi (1) | ru |   1920 | 4.1 | 2024-07-31 | 28 мес | +0 | - |
-| [Дневник малыша: мама и ребенок](https://apps.apple.com/ru/app/%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA-%D0%BC%D0%B0%D0%BB%D1%8B%D1%88%D0%B0-%D0%BC%D0%B0%D0%BC%D0%B0-%D0%B8-%D1%80%D0%B5%D0%B1%D0%B5%D0%BD%D0%BE%D0%BA/id1449743680?uo=4) | Konstantin Chuprik (1) | ru |   1872 | 4.8 | 2019-06-19 | 90 мес | +0 | - |
-| [Фото-Фраза](https://apps.apple.com/ru/app/%D1%84%D0%BE%D1%82%D0%BE-%D1%84%D1%80%D0%B0%D0%B7%D0%B0/id654768679?uo=4) | Maribou Inc. (5) | ru |   1669 | 4.8 | 2024-08-01 | 28 мес | +0 | - |
-| [Лучшие аудиокниги — золотая коллек](https://apps.apple.com/ru/app/%D0%BB%D1%83%D1%87%D1%88%D0%B8%D0%B5-%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F-%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D1%81%D0%BB%D1%83%D1%88%D0%B0%D0%B9-%D0%B8-%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%B9/id449587852?uo=4) | European Business Chal (5) | ru |   1537 | 4.9 | 2016-06-15 | 126 мес | n/a | - |
-| [Угадай Фото! ~ Игра в слова](https://apps.apple.com/ru/app/%D1%83%D0%B3%D0%B0%D0%B4%D0%B0%D0%B9-%D1%84%D0%BE%D1%82%D0%BE-%D0%B8%D0%B3%D1%80%D0%B0-%D0%B2-%D1%81%D0%BB%D0%BE%D0%B2%D0%B0/id970155050?uo=4) | Adriana-Maria Halmagea (1) | ru |   1472 | 4.3 | 2017-01-09 | 119 мес | +0 | - |
-| [2 фото 1 слово: угадай слово](https://apps.apple.com/ru/app/2-%D1%84%D0%BE%D1%82%D0%BE-1-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE-%D1%83%D0%B3%D0%B0%D0%B4%D0%B0%D0%B9-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE/id633278399?uo=4) | Maribou Inc. (5) | ru |   1461 | 4.8 | 2014-10-01 | 146 мес | +0 | - |
-| [Elementaree: продукты, рецепты](https://apps.apple.com/ru/app/elementaree-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D1%8B-%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82%D1%8B/id1480217900?uo=4) | ELEMENTARI-RESERCH, OO (1) | ru |   1454 | 4.0 | 2022-06-29 | 53 мес | +0 | - |
-| [Машина без труда (Idle Car)](https://apps.apple.com/ru/app/%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0-%D0%B1%D0%B5%D0%B7-%D1%82%D1%80%D1%83%D0%B4%D0%B0-idle-car/id1467495112?uo=4) | Lion Studios LLC (1) | ru |   1408 | 4.5 | 2023-01-18 | 47 мес | +0 | - |
-| [Baby's day](https://apps.apple.com/kr/app/babys-day/id999252221?uo=4) | jeongil Park (1) | kr |   1341 | 4.8 | 2025-04-13 | 20 мес | +0 | - |
-| [Drums: игры ударной установкой](https://apps.apple.com/ru/app/drums-%D0%B8%D0%B3%D1%80%D1%8B-%D1%83%D0%B4%D0%B0%D1%80%D0%BD%D0%BE%D0%B9-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%BE%D0%B9/id1381436705?uo=4) | MWM (3) | ru |   1270 | 4.1 | 2024-02-20 | 34 мес | n/a | - |
-| [tiReader: читалка для книг](https://apps.apple.com/ru/app/tireader-%D1%87%D0%B8%D1%82%D0%B0%D0%BB%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BD%D0%B8%D0%B3/id1276508285?uo=4) | Stanislav Polishchuk (1) | ru |   1237 | 4.7 | 2020-11-11 | 73 мес | +0 | - |
-| [MagicWidgets - Фото Виджеты](https://apps.apple.com/ru/app/magicwidgets-%D1%84%D0%BE%D1%82%D0%BE-%D0%B2%D0%B8%D0%B4%D0%B6%D0%B5%D1%82%D1%8B/id1533414094?uo=4) | DXPLORER TECHNOLOGY LI (3) | ru |   1224 | 4.4 | 2024-09-25 | 26 мес | +0 | - |
-| [Рецепты для детей: еда малышам](https://apps.apple.com/ru/app/%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82%D1%8B-%D0%B4%D0%BB%D1%8F-%D0%B4%D0%B5%D1%82%D0%B5%D0%B9-%D0%B5%D0%B4%D0%B0-%D0%BC%D0%B0%D0%BB%D1%8B%D1%88%D0%B0%D0%BC/id1171368248?uo=4) | Valentin Buyanov (1) | ru |   1202 | 4.8 | 2025-04-10 | 20 мес | +0 | - |
-| [Depth Wallpaper & Live Effect](https://apps.apple.com/ru/app/depth-wallpaper-live-effect/id1265751053?uo=4) | Europos IT, UAB (1) | ru |   1137 | 4.3 | 2023-08-31 | 39 мес | +0 | - |
-| [Черные плитки 3](https://apps.apple.com/ru/app/%D1%87%D0%B5%D1%80%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BB%D0%B8%D1%82%D0%BA%D0%B8-3/id1149663635?uo=4) | Zhuhai Haole Technolog (2) | ru |   1132 | 3.8 | 2022-06-30 | 53 мес | +0 | - |
-| [iBouquiniste Lite](https://apps.apple.com/ru/app/ibouquiniste-lite/id533413623?uo=4) | Andrey Snetkov (2) | ru |   1104 | 4.3 | 2022-08-23 | 51 мес | +0 | - |
-| [Аудиокниги - Слушай Книги](https://apps.apple.com/ru/app/%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D1%81%D0%BB%D1%83%D1%88%D0%B0%D0%B9-%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/id1601840731?uo=4) | Alexey Artamoshin (1) | ru |   1092 | 4.7 | 2024-02-07 | 34 мес | +0 | - |
-| [Циферблаты](https://apps.apple.com/ru/app/%D1%86%D0%B8%D1%84%D0%B5%D1%80%D0%B1%D0%BB%D0%B0%D1%82%D1%8B/id1502819074?uo=4) | Wisdomlogix Solutions  (1) | ru |   1072 | 4.7 | 2024-02-16 | 34 мес | +0 | - |
-| [Бизнес литература. Скачать книги и](https://apps.apple.com/ru/app/%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D0%B8-%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/id499197805?uo=4) | Dmitry Pimkin (1) | ru |   1034 | 4.5 | 2016-04-25 | 127 мес | +0 | - |
-| [셀핏 - 운동기록, 운동일지](https://apps.apple.com/kr/app/%EC%85%80%ED%95%8F-%EC%9A%B4%EB%8F%99%EA%B8%B0%EB%A1%9D-%EC%9A%B4%EB%8F%99%EC%9D%BC%EC%A7%80/id1532158186?uo=4) | SANG HYUK NAM (1) | kr |   1028 | 4.6 | 2024-03-18 | 33 мес | +0 | - |
-| [Жития православных святых](https://apps.apple.com/ru/app/%D0%B6%D0%B8%D1%82%D0%B8%D1%8F-%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D1%85-%D1%81%D0%B2%D1%8F%D1%82%D1%8B%D1%85/id1210018959?uo=4) | Andrey Fetisov (4) | ru |   1003 | 4.9 | 2019-02-26 | 93 мес | +0 | - |
-| [Мозаика: Угадай слово по фото!](https://apps.apple.com/ru/app/%D0%BC%D0%BE%D0%B7%D0%B0%D0%B8%D0%BA%D0%B0-%D1%83%D0%B3%D0%B0%D0%B4%D0%B0%D0%B9-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE-%D0%BF%D0%BE-%D1%84%D0%BE%D1%82%D0%BE/id666457730?uo=4) | Maribou Inc. (5) | ru |    941 | 4.6 | 2014-10-15 | 146 мес | +0 | - |
-| [블러드 헌터: 도깨비전](https://apps.apple.com/kr/app/%EB%B8%94%EB%9F%AC%EB%93%9C-%ED%97%8C%ED%84%B0-%EB%8F%84%EA%B9%A8%EB%B9%84%EC%A0%84/id6449565255?uo=4) | HONGKONG FAME CHAMPION (1) | kr |    941 | 4.2 | 2024-09-26 | 26 мес | n/a | - |
-| [Лунный посевной календарь](https://apps.apple.com/ru/app/%D0%BB%D1%83%D0%BD%D0%BD%D1%8B%D0%B9-%D0%BF%D0%BE%D1%81%D0%B5%D0%B2%D0%BD%D0%BE%D0%B9-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C/id996500688?uo=4) | Vadim Presniak (1) | ru |    934 | 4.5 | 2021-11-06 | 61 мес | +0 | - |
-| [1 Фото: Что за зверь?](https://apps.apple.com/ru/app/1-%D1%84%D0%BE%D1%82%D0%BE-%D1%87%D1%82%D0%BE-%D0%B7%D0%B0-%D0%B7%D0%B2%D0%B5%D1%80%D1%8C/id803364308?uo=4) | Maribou Inc. (5) | ru |    926 | 4.7 | 2014-10-05 | 146 мес | +0 | - |
-| [BigVoicy - Текст в речь](https://apps.apple.com/ru/app/bigvoicy-%D1%82%D0%B5%D0%BA%D1%81%D1%82-%D0%B2-%D1%80%D0%B5%D1%87%D1%8C/id1547082859?uo=4) | Nikita Khromov (1) | ru |    855 | 4.3 | 2023-12-22 | 36 мес | +0 | - |
-| [Детектор Лжи по Отпечатку](https://apps.apple.com/ru/app/%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%82%D0%BE%D1%80-%D0%BB%D0%B6%D0%B8-%D0%BF%D0%BE-%D0%BE%D1%82%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%BA%D1%83/id1219798065?uo=4) | Denis Batishchev (4) | ru |    816 | 3.4 | 2024-03-12 | 33 мес | +0 | - |
-| [Dog Hotel  играть с собаками](https://apps.apple.com/ru/app/dog-hotel-%D0%B8%D0%B3%D1%80%D0%B0%D1%82%D1%8C-%D1%81-%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B0%D0%BC%D0%B8/id930075795?uo=4) | Trophy Games Developme (1) | ru |    769 | 4.4 | 2024-09-17 | 27 мес | +0 | - |
-| [Guitar Tuner - GuitarTunio](https://apps.apple.com/ru/app/guitar-tuner-guitartunio/id1448661287?uo=4) | APPS NEMO COMPANY LIMI (2) | ru |    758 | 4.7 | 2023-01-16 | 47 мес | +0 | - |
-| [Книги хиты: популярное всегда](https://apps.apple.com/ru/app/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D1%85%D0%B8%D1%82%D1%8B-%D0%BF%D0%BE%D0%BF%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%BE%D0%B5-%D0%B2%D1%81%D0%B5%D0%B3%D0%B4%D0%B0/id1146410603?uo=4) | Universal Book Technol (4) | ru |    752 | 2.4 | 2018-11-14 | 97 мес | +0 | - |
-| [ИМТ калькулятор](https://apps.apple.com/ru/app/%D0%B8%D0%BC%D1%82-%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80/id653425957?uo=4) | VisualHype GmbH (1) | ru |    735 | 4.7 | 2023-05-29 | 42 мес | +0 | - |
-| [Православный церковный календарь 2](https://apps.apple.com/ru/app/%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9-%D1%86%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D0%BD%D1%8B%D0%B9-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C-2017-2021/id1228829028?uo=4) | Andrey Fetisov (4) | ru |    733 | 4.8 | 2017-06-02 | 114 мес | +0 | - |
-| [삼시묵상](https://apps.apple.com/kr/app/%EC%82%BC%EC%8B%9C%EB%AC%B5%EC%83%81/id1533036054?uo=4) | GILNAM PARK (1) | kr |    729 | 4.9 | 2023-08-14 | 40 мес | +0 | - |
-| [Грудное вскармливание Дневник](https://apps.apple.com/ru/app/%D0%B3%D1%80%D1%83%D0%B4%D0%BD%D0%BE%D0%B5-%D0%B2%D1%81%D0%BA%D0%B0%D1%80%D0%BC%D0%BB%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA/id838762361?uo=4) | VISPER ARTS OOO (2) | ru |    661 | 4.8 | 2024-11-18 | 25 мес | +0 | - |
-| [Бискотто: мобильный](https://apps.apple.com/ru/app/%D0%B1%D0%B8%D1%81%D0%BA%D0%BE%D1%82%D1%82%D0%BE-%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9/id1473129094?uo=4) | Tatiana Oblakova (1) | ru |    648 | 4.4 | 2019-09-22 | 87 мес | +0 | - |
-| [Циферблаты и обои для часов](https://apps.apple.com/ru/app/%D1%86%D0%B8%D1%84%D0%B5%D1%80%D0%B1%D0%BB%D0%B0%D1%82%D1%8B-%D0%B8-%D0%BE%D0%B1%D0%BE%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%87%D0%B0%D1%81%D0%BE%D0%B2/id1482971107?uo=4) | Stanislav Klimenko (1) | ru |    648 | 4.7 | 2023-11-20 | 37 мес | +0 | - |
-| [Вода: Напоминание. Трекер Воды](https://apps.apple.com/ru/app/%D0%B2%D0%BE%D0%B4%D0%B0-%D0%BD%D0%B0%D0%BF%D0%BE%D0%BC%D0%B8%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80-%D0%B2%D0%BE%D0%B4%D1%8B/id1116918691?uo=4) | Denis Prokopchuk (2) | ru |    643 | 4.4 | 2020-05-13 | 79 мес | +0 | - |
-| [Бизнес книги](https://apps.apple.com/ru/app/%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/id1144074644?uo=4) | Universal Book Technol (4) | ru |    635 | 4.9 | 2017-09-20 | 111 мес | +0 | - |
-| [Кулинарная викторина. Еда мира](https://apps.apple.com/ru/app/%D0%BA%D1%83%D0%BB%D0%B8%D0%BD%D0%B0%D1%80%D0%BD%D0%B0%D1%8F-%D0%B2%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D0%BD%D0%B0-%D0%B5%D0%B4%D0%B0-%D0%BC%D0%B8%D1%80%D0%B0/id843737549?uo=4) | Aliaksandr Shakur (1) | ru |    611 | 4.8 | 2020-08-15 | 76 мес | +0 | - |
-| [멤버십 : 홈화면 위젯](https://apps.apple.com/kr/app/%EB%A9%A4%EB%B2%84%EC%8B%AD-%ED%99%88%ED%99%94%EB%A9%B4-%EC%9C%84%EC%A0%AF/id1528124789?uo=4) | JongRak Moon (3) | kr |    572 | 4.8 | 2023-09-25 | 38 мес | +0 | - |
-| [Телесуфлер: суфлер для видео](https://apps.apple.com/ru/app/%D1%82%D0%B5%D0%BB%D0%B5%D1%81%D1%83%D1%84%D0%BB%D0%B5%D1%80-%D1%81%D1%83%D1%84%D0%BB%D0%B5%D1%80-%D0%B4%D0%BB%D1%8F-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE/id1581622140?uo=4) | Alina Babitskaya (1) | ru |    560 | 4.1 | 2023-03-08 | 45 мес | +0 | - |
-| [История кафе 2](https://apps.apple.com/ru/app/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%BA%D0%B0%D1%84%D0%B5-2/id814656403?uo=4) | Storm8 Studios LLC (1) | ru |    558 | 4.2 | 2018-02-08 | 106 мес | +0 | - |
-| [Виджеты и иконки. Виджет 14](https://apps.apple.com/ru/app/%D0%B2%D0%B8%D0%B4%D0%B6%D0%B5%D1%82%D1%8B-%D0%B8-%D0%B8%D0%BA%D0%BE%D0%BD%D0%BA%D0%B8-%D0%B2%D0%B8%D0%B4%D0%B6%D0%B5%D1%82-14/id1533388692?uo=4) | Alexandr Shustov (1) | ru |    552 | 4.0 | 2021-01-19 | 71 мес | +0 | - |
-| [Суфлер с видео: Teletoto](https://apps.apple.com/ru/app/%D1%81%D1%83%D1%84%D0%BB%D0%B5%D1%80-%D1%81-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-teletoto/id1564639428?uo=4) | ANDRII ZDOR (1) | ru |    549 | 4.3 | 2025-02-27 | 21 мес | +0 | - |
-| [Аудиокниги слушать - Booklis](https://apps.apple.com/ru/app/%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D1%81%D0%BB%D1%83%D1%88%D0%B0%D1%82%D1%8C-booklis/id1476385798?uo=4) | Yauheni Kuchuk (1) | ru |    522 | 4.5 | 2023-01-08 | 47 мес | +0 | - |
-| [Детектор лжи - игра-сканер](https://apps.apple.com/ru/app/%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%82%D0%BE%D1%80-%D0%BB%D0%B6%D0%B8-%D0%B8%D0%B3%D1%80%D0%B0-%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80/id1606733866?uo=4) | Webrain OU (4) | ru |    506 | 4.4 | 2024-09-20 | 27 мес | +0 | - |
-| [Skyward](https://apps.apple.com/ru/app/skyward/id943273841?uo=4) | Ketchapp (1) | ru |    500 | 4.4 | 2015-08-21 | 136 мес | +0 | - |
+| [La Bible Louis Segond + Audio](https://apps.apple.com/fr/app/la-bible-louis-segond-audio/id974966252?uo=4) | Oleg Shukalovich (4) | fr |  11897 | 4.7 | 2023-05-16 | 43 мес | +106 | 2026-11-16T05:45:51+00:00 (R60 ≥ 1, выборка RSS) |
+| [marée.info](https://apps.apple.com/fr/app/mar%C3%A9e-info/id642338158?uo=4) | EURL BOLO Informatique (2) | fr |  11130 | 4.7 | 2024-12-02 | 24 мес | +0 | 2026-12-05T07:44:41+00:00 (R60 ≥ 8, выборка RSS) |
+| [Carnet de Bébé + suivi sommeil](https://apps.apple.com/fr/app/carnet-de-b%C3%A9b%C3%A9-suivi-sommeil/id985523028?uo=4) | Pavel Krivushenkov (1) | fr |   8821 | 4.8 | 2023-01-26 | 46 мес | +0 | 2026-05-28T16:19:09+00:00 (R60 ≥ 0, выборка RSS) |
+| [Code de la Route 2024.](https://apps.apple.com/fr/app/code-de-la-route-2024/id1292311461?uo=4) | Anuman (1) | fr |   8119 | 4.5 | 2023-11-27 | 36 мес | +0 | 2026-10-11T21:37:51+00:00 (R60 ≥ 1, выборка RSS) |
+| [Muslim Muna: Azkar Coran Salat](https://apps.apple.com/fr/app/muslim-muna-azkar-coran-salat/id1486560555?uo=4) | Sahiba Gulati (1) | fr |   4464 | 4.7 | 2024-04-24 | 31 мес | +26 | 2026-03-08T04:46:47+00:00 (R60 ≥ 0, выборка RSS) |
+| [Salon de soins pour chiot](https://apps.apple.com/fr/app/salon-de-soins-pour-chiot/id1453443419?uo=4) | Les Placements R.A. In (4) | fr |   4147 | 4.4 | 2021-06-16 | 66 мес | +0 | 2024-03-27T13:30:43+00:00 (R60 ≥ 0, выборка RSS) |
+| [F-Online](https://apps.apple.com/at/app/f-online/id1119605799?uo=4) | Wolfgang Gassler (1) | at |   3644 | 4.7 | 2021-01-20 | 71 мес | +26 | 2026-11-19T08:29:32+00:00 (R60 ≥ 1, выборка RSS) |
+| [Klavier - E Piano Spiele](https://apps.apple.com/ch/app/klavier-e-piano-spiele/id890740165?uo=4) | Yokee Music LTD (1) | ch |   3413 | 4.6 | 2024-07-22 | 29 мес | +0 | 2026-04-03T19:37:20+00:00 (R60 ≥ 0, выборка RSS) |
+| [Code de la route 2020!](https://apps.apple.com/fr/app/code-de-la-route-2020/id648812163?uo=4) | DFC Production (1) | fr |   3331 | 4.2 | 2019-09-26 | 86 мес | +0 | 2023-09-26T19:38:51+00:00 (R60 ≥ 0, выборка RSS) |
+| [Mon coach minceur et calories](https://apps.apple.com/fr/app/mon-coach-minceur-et-calories/id552341639?uo=4) | Mosaic S.r.l. (6) | fr |   3290 | 4.4 | 2024-01-16 | 35 мес | +0 | 2025-01-15T17:36:05+00:00 (R60 ≥ 0, выборка RSS) |
+| [Auto spelletjes auto-stunts](https://apps.apple.com/nl/app/auto-spelletjes-auto-stunts/id1529078373?uo=4) | BUBU SOFT SRL (1) | nl |   2914 | 4.4 | 2023-11-10 | 37 мес | +0 | 2026-07-24T12:52:13+00:00 (R60 ≥ 0, выборка RSS) |
+| [Métronome - Tempo et Rythme](https://apps.apple.com/fr/app/m%C3%A9tronome-tempo-et-rythme/id559798172?uo=4) | Gismart Ltd (6) | fr |   2613 | 4.0 | 2024-06-26 | 29 мес | +0 | 2026-10-18T00:30:26+00:00 (R60 ≥ 1, выборка RSS) |
+| [Dagelijks Woord — Bijbeltekst](https://apps.apple.com/nl/app/dagelijks-woord-bijbeltekst/id556326845?uo=4) | Stichting Dagelijks Wo (1) | nl |   2578 | 4.7 | 2022-04-06 | 56 мес | +0 | - |
+| [Méditation & Musique Relaxante](https://apps.apple.com/fr/app/m%C3%A9ditation-musique-relaxante/id448207365?uo=4) | BetterSleep Health, LL (3) | fr |   2553 | 4.6 | 2019-01-03 | 95 мес | +0 | - |
+| [Guitare: accords & tablatures](https://apps.apple.com/fr/app/guitare-accords-tablatures/id1365011081?uo=4) | MWM (6) | fr |   2464 | 4.2 | 2024-09-20 | 27 мес | +0 | - |
+| [Widgets Kit Thème icône Pack](https://apps.apple.com/fr/app/widgets-kit-th%C3%A8me-ic%C3%B4ne-pack/id1571099447?uo=4) | Hangzhou Qianyan Techn (1) | fr |   2381 | 4.6 | 2024-09-01 | 27 мес | +0 | - |
+| [Convertisseur Lite.](https://apps.apple.com/fr/app/convertisseur-lite/id611682160?uo=4) | DROXIC OOD (1) | fr |   2304 | 4.6 | 2019-10-08 | 86 мес | +0 | - |
+| [Gestion des dépenses](https://apps.apple.com/fr/app/gestion-des-d%C3%A9penses/id1204316311?uo=4) | Alin Sorin Cuc (1) | fr |   2288 | 4.4 | 2023-12-09 | 36 мес | +0 | - |
+| [Scores](https://apps.apple.com/fr/app/scores/id1198765923?uo=4) | Pierre Boudoin (1) | fr |   2034 | 4.6 | 2024-10-14 | 26 мес | +0 | - |
+| [Signalisation Routière – Quiz](https://apps.apple.com/fr/app/signalisation-routi%C3%A8re-quiz/id1495794314?uo=4) | Igor Shapkin (1) | fr |   1944 | 4.6 | 2024-06-09 | 30 мес | +19 | - |
+| [marée.info Essentiel](https://apps.apple.com/fr/app/mar%C3%A9e-info-essentiel/id965288981?uo=4) | EURL BOLO Informatique (2) | fr |   1859 | 4.7 | 2025-02-12 | 22 мес | +0 | - |
+| [* Calculatrice financière](https://apps.apple.com/fr/app/calculatrice-financi%C3%A8re/id1403190089?uo=4) | Rome Rock LLC (2) | fr |   1756 | 4.6 | 2024-08-05 | 28 мес | +19 | - |
+| [Compteur≜](https://apps.apple.com/fr/app/compteur/id1459852771?uo=4) | Unicom TOV (3) | fr |   1726 | 4.5 | 2024-12-19 | 24 мес | +0 | - |
+| [Klavier - E Piano Spiele](https://apps.apple.com/at/app/klavier-e-piano-spiele/id890740165?uo=4) | Yokee Music LTD (1) | at |   1574 | 4.6 | 2024-07-22 | 29 мес | +11 | - |
+| [Facture Pro](https://apps.apple.com/fr/app/facture-pro/id1348714072?uo=4) | Invoice Pro Ltd (1) | fr |   1441 | 4.7 | 2020-12-29 | 71 мес | +0 | - |
+| [Gboard: het Google-toetsenbord](https://apps.apple.com/nl/app/gboard-het-google-toetsenbord/id1091700242?uo=4) | Google LLC (10) ⚠️портфель | nl |   1392 | 3.9 | 2022-05-02 | 55 мес | +19 | - |
+| [Water Time - Boire de l`eau](https://apps.apple.com/fr/app/water-time-boire-de-l-eau/id1208916325?uo=4) | Roman Nikolaev (1) | fr |   1358 | 4.5 | 2024-09-04 | 27 мес | +0 | - |
+| [Accordeur de Guitare et Basse](https://apps.apple.com/fr/app/accordeur-de-guitare-et-basse/id662890455?uo=4) | Gismart Ltd (6) | fr |   1323 | 4.4 | 2024-08-15 | 28 мес | +0 | - |
+| [Super-lavage de voiture](https://apps.apple.com/fr/app/super-lavage-de-voiture/id869503798?uo=4) | Les Placements R.A. In (4) | fr |   1283 | 4.3 | 2022-04-08 | 56 мес | +0 | - |
+| [Family Zoo: The Story](https://apps.apple.com/fr/app/family-zoo-the-story/id1228655110?uo=4) | Plarium LLC (1) | fr |   1278 | 4.3 | 2021-12-29 | 59 мес | n/a | - |
+| [FastPass - QR Code Widget](https://apps.apple.com/fr/app/fastpass-qr-code-widget/id1577102516?uo=4) | Nicolas Dalbard (1) | fr |   1246 | 4.5 | 2022-01-04 | 59 мес | +0 | - |
+| [Devis facile!](https://apps.apple.com/fr/app/devis-facile/id1586993321?uo=4) | iInvoices s.r.o. (1) | fr |   1155 | 4.8 | 2023-05-03 | 43 мес | +23 | - |
+| [Carburant / Essence / Gazole](https://apps.apple.com/fr/app/carburant-essence-gazole/id1638372538?uo=4) | ROBS TECHNOLOGIES (1) | fr |   1136 | 4.5 | 2023-05-05 | 43 мес | +0 | - |
+| [Suomen linnut](https://apps.apple.com/fi/app/suomen-linnut/id1151714444?uo=4) | East Studios Oy (1) | fi |   1089 | 4.4 | 2021-03-04 | 69 мес | +0 | - |
+| [Quiz Code de la Route](https://apps.apple.com/fr/app/quiz-code-de-la-route/id1131181822?uo=4) | Iteration Mobile S.L (4) | fr |   1067 | 4.4 | 2025-05-26 | 18 мес | +0 | - |
+| [Kilometerteller + Lite](https://apps.apple.com/nl/app/kilometerteller-lite/id660890858?uo=4) | Zed Said Studio LLC (1) | nl |   1064 | 4.5 | 2021-12-17 | 60 мес | +0 | - |
+| [Stemapparaat - stem je gitaar](https://apps.apple.com/nl/app/stemapparaat-stem-je-gitaar/id662890455?uo=4) | Gismart Ltd (6) | nl |   1031 | 4.2 | 2024-08-15 | 28 мес | +0 | - |
+| [Borstvoeding Kolven Dagboek](https://apps.apple.com/nl/app/borstvoeding-kolven-dagboek/id838762361?uo=4) | VISPER ARTS OOO (3) | nl |    981 | 4.6 | 2024-11-18 | 25 мес | +11 | - |
+| [Le Particulier](https://apps.apple.com/fr/app/le-particulier/id531704208?uo=4) | Societe du Figaro (1) | fr |    974 | 4.6 | 2024-07-17 | 29 мес | +0 | - |
+| [Code de la Route 2019!](https://apps.apple.com/fr/app/code-de-la-route-2019/id1183880463?uo=4) | REDDOAK SRL SEMPLIFICA (1) | fr |    932 | 4.4 | 2019-03-28 | 92 мес | +0 | - |
+| [Metronoom - Ritme og Tempo](https://apps.apple.com/nl/app/metronoom-ritme-og-tempo/id559798172?uo=4) | Gismart Ltd (6) | nl |    876 | 3.9 | 2024-06-26 | 29 мес | +0 | - |
+| [ToolBox - Gereedschapskist](https://apps.apple.com/nl/app/toolbox-gereedschapskist/id933528345?uo=4) | SkyPaw Co., Limited (1) | nl |    869 | 4.3 | 2019-12-06 | 84 мес | +0 | - |
+| [Iedere dag met God](https://apps.apple.com/nl/app/iedere-dag-met-god/id1378316967?uo=4) | Stichting Johan Maasba (1) | nl |    841 | 4.8 | 2025-06-04 | 18 мес | +0 | - |
+| [Salon de relooking pour chiots](https://apps.apple.com/fr/app/salon-de-relooking-pour-chiots/id1124474577?uo=4) | Les Placements R.A. In (4) | fr |    797 | 4.4 | 2023-03-02 | 45 мес | +0 | - |
+| [Gartenplaner fürs Gemüsebeet](https://apps.apple.com/ch/app/gartenplaner-f%C3%BCrs-gem%C3%BCsebeet/id1329927332?uo=4) | Bento Software UG (haf (2) | ch |    755 | 4.4 | 2024-11-09 | 25 мес | n/a | - |
+| [MOON - Current Moon Phase](https://apps.apple.com/fr/app/moon-current-moon-phase/id660036257?uo=4) | MOON CALENDAR LTD (1) | fr |    738 | 4.7 | 2025-04-07 | 20 мес | +0 | - |
+| [Dirt Xtreme](https://apps.apple.com/fr/app/dirt-xtreme/id783588366?uo=4) | Deemedya Inc (1) | fr |    696 | 4.3 | 2018-06-01 | 102 мес | +0 | - |
+| [Jeu de lave-auto sport](https://apps.apple.com/fr/app/jeu-de-lave-auto-sport/id980058460?uo=4) | Les Placements R.A. In (4) | fr |    688 | 4.4 | 2021-04-26 | 67 мес | +0 | - |
+| [Metronom - Tempo Zähler](https://apps.apple.com/ch/app/metronom-tempo-z%C3%A4hler/id559798172?uo=4) | Gismart Ltd (6) | ch |    680 | 3.9 | 2024-06-26 | 29 мес | +0 | - |
+| [Packs d’icônes écran d'accueil](https://apps.apple.com/fr/app/packs-dic%C3%B4nes-%C3%A9cran-daccueil/id1533792234?uo=4) | Marcel Lereau (1) | fr |    631 | 4.0 | 2021-09-17 | 63 мес | +0 | - |
+| [Alarm Clock Sleep Sounds Plus](https://apps.apple.com/fr/app/alarm-clock-sleep-sounds-plus/id579625446?uo=4) | BetterSleep Health, LL (3) | fr |    625 | 4.3 | 2018-12-12 | 96 мес | +0 | - |
+| [Le Baby – Carnet du nourrisson](https://apps.apple.com/fr/app/le-baby-carnet-du-nourrisson/id1419753033?uo=4) | Thibaut Sailly (1) | fr |    613 | 4.8 | 2023-11-13 | 37 мес | +0 | - |
+| [Stillen App & Baby Tracker](https://apps.apple.com/ch/app/stillen-app-baby-tracker/id838762361?uo=4) | VISPER ARTS OOO (3) | ch |    603 | 4.7 | 2024-11-18 | 25 мес | +0 | - |
+| [Meine Bauarbeiter: Wimmelapp](https://apps.apple.com/ch/app/meine-bauarbeiter-wimmelapp/id987436926?uo=4) | wonderkind GmbH (1) | ch |    599 | 4.2 | 2022-04-27 | 55 мес | +0 | - |
+| [Accordeur de guitare Plus](https://apps.apple.com/fr/app/accordeur-de-guitare-plus/id1479575613?uo=4) | Mad Harmony Inc (2) | fr |    559 | 4.6 | 2023-10-17 | 38 мес | +0 | - |
+| [MagicWidgets - Widgets Photo](https://apps.apple.com/fr/app/magicwidgets-widgets-photo/id1533414094?uo=4) | DXPLORER TECHNOLOGY LI (3) | fr |    542 | 4.5 | 2024-09-25 | 26 мес | +0 | - |
 
 ## Watchlist (версия 9–18 мес, наблюдаю)
 
 | Приложение | Разработчик | Гео | Оценок | Рейтинг | Версия от | Без обновл. | Vel/30д | Посл. отзыв |
 |---|---|---|---|---|---|---|---|---|
-| [Экзамен ПДД: билеты ГИБДД 2026](https://apps.apple.com/ru/app/%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD-%D0%BF%D0%B4%D0%B4-%D0%B1%D0%B8%D0%BB%D0%B5%D1%82%D1%8B-%D0%B3%D0%B8%D0%B1%D0%B4%D0%B4-2026/id407204781?uo=4) | Reactive Phone Ltd. (3) | ru | 483645 | 4.9 | 2025-12-24 | 11 мес | +0 | - |
-| [виджеты & темы на айфон](https://apps.apple.com/ru/app/%D0%B2%D0%B8%D0%B4%D0%B6%D0%B5%D1%82%D1%8B-%D1%82%D0%B5%D0%BC%D1%8B-%D0%BD%D0%B0-%D0%B0%D0%B9%D1%84%D0%BE%D0%BD/id1538543750?uo=4) | Aesthetic Apps & Widge (2) | ru |  24568 | 4.4 | 2025-10-31 | 13 мес | +425 | - |
-| [ПДД 2026 Билеты и Экзамен](https://apps.apple.com/ru/app/%D0%BF%D0%B4%D0%B4-2026-%D0%B1%D0%B8%D0%BB%D0%B5%D1%82%D1%8B-%D0%B8-%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD/id1061991297?uo=4) | Andrey Fetisov (4) | ru |  23798 | 4.8 | 2025-12-26 | 11 мес | +0 | - |
-| [PicSee - Текст на фото](https://apps.apple.com/ru/app/picsee-%D1%82%D0%B5%D0%BA%D1%81%D1%82-%D0%BD%D0%B0-%D1%84%D0%BE%D1%82%D0%BE/id595086167?uo=4) | Xi'an Button Software  (1) | ru |  19573 | 4.7 | 2025-08-19 | 16 мес | +0 | - |
-| [Книги без Интернета 2026](https://apps.apple.com/ru/app/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D0%B1%D0%B5%D0%B7-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82%D0%B0-2026/id430330715?uo=4) | VIDEOMIR, OOO (1) | ru |  17849 | 4.4 | 2026-02-09 | 10 мес | +0 | - |
-| [Бюджет, Финансы, Учет расходов](https://apps.apple.com/ru/app/%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82-%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D1%8B-%D1%83%D1%87%D0%B5%D1%82-%D1%80%D0%B0%D1%81%D1%85%D0%BE%D0%B4%D0%BE%D0%B2/id1132977359?uo=4) | Aleksandr Survillo (1) | ru |   7765 | 4.9 | 2025-10-15 | 14 мес | n/a | - |
-| [TouchUp: удалить объект с фото](https://apps.apple.com/ru/app/touchup-%D1%83%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C-%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82-%D1%81-%D1%84%D0%BE%D1%82%D0%BE/id1465264335?uo=4) | FACE & BODY TUNE PHOTO (1) | ru |   6238 | 4.7 | 2026-01-28 | 10 мес | +54 | - |
-| [오늘의목표 - 목표 습관 루틴 챌린지 관리](https://apps.apple.com/kr/app/%EC%98%A4%EB%8A%98%EC%9D%98%EB%AA%A9%ED%91%9C-%EB%AA%A9%ED%91%9C-%EC%8A%B5%EA%B4%80-%EB%A3%A8%ED%8B%B4-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EA%B4%80%EB%A6%AC/id1542510906?uo=4) | Sangyun Cho (1) | kr |   5159 | 4.8 | 2025-11-26 | 12 мес | +0 | - |
-| [Счетчик схваток +](https://apps.apple.com/ru/app/%D1%81%D1%87%D0%B5%D1%82%D1%87%D0%B8%D0%BA-%D1%81%D1%85%D0%B2%D0%B0%D1%82%D0%BE%D0%BA/id1512114222?uo=4) | David Hendren (1) | ru |   4454 | 4.9 | 2026-02-21 | 10 мес | +19 | - |
-| [ПДД 2026: Билеты, экзамен в РФ](https://apps.apple.com/ru/app/%D0%BF%D0%B4%D0%B4-2026-%D0%B1%D0%B8%D0%BB%D0%B5%D1%82%D1%8B-%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD-%D0%B2-%D1%80%D1%84/id1566345115?uo=4) | Aleksandr Alekseev (1) | ru |   4232 | 4.8 | 2025-12-13 | 12 мес | +0 | - |
-| [Buddywatch - Watch Faces](https://apps.apple.com/kr/app/buddywatch-watch-faces/id1526992897?uo=4) | BUDDY SRLS (1) | kr |   3694 | 4.8 | 2025-10-16 | 14 мес | +0 | - |
-| [WeSave 가계부](https://apps.apple.com/kr/app/wesave-%EA%B0%80%EA%B3%84%EB%B6%80/id1447494776?uo=4) | Park Hankyu (3) | kr |   3187 | 4.7 | 2025-09-20 | 15 мес | +0 | - |
-| [Buddywatch - Watch Faces](https://apps.apple.com/ru/app/buddywatch-watch-faces/id1526992897?uo=4) | BUDDY SRLS (1) | ru |   2855 | 4.6 | 2025-10-16 | 14 мес | +0 | - |
-| [ПДД 2026 Билеты экзамен ГИБДД](https://apps.apple.com/ru/app/%D0%BF%D0%B4%D0%B4-2026-%D0%B1%D0%B8%D0%BB%D0%B5%D1%82%D1%8B-%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD-%D0%B3%D0%B8%D0%B1%D0%B4%D0%B4/id1382112177?uo=4) | Nikita Romanov (2) | ru |   2610 | 4.8 | 2025-10-22 | 14 мес | +0 | - |
-| [Пароль на приложения-Скрыть в](https://apps.apple.com/ru/app/%D0%BF%D0%B0%D1%80%D0%BE%D0%BB%D1%8C-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D0%BA%D1%80%D1%8B%D1%82%D1%8C-%D0%B2/id638301139?uo=4) | Universum Multimedia O (1) | ru |   2579 | 4.8 | 2025-07-19 | 17 мес | +0 | - |
-| [Книги Читай и Слушай Онлайн](https://apps.apple.com/ru/app/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8-%D1%87%D0%B8%D1%82%D0%B0%D0%B9-%D0%B8-%D1%81%D0%BB%D1%83%D1%88%D0%B0%D0%B9-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/id594490171?uo=4) | New Internet Technolog (1) | ru |   2499 | 4.5 | 2026-02-21 | 10 мес | +0 | - |
-| [Audipo ~배속 재생~](https://apps.apple.com/kr/app/audipo-%EB%B0%B0%EC%86%8D-%EC%9E%AC%EC%83%9D/id607971056?uo=4) | hidekazu seto (1) | kr |   2302 | 4.8 | 2025-12-10 | 12 мес | +0 | - |
-| [HalalGuide: Время Намаза Коран](https://apps.apple.com/ru/app/halalguide-%D0%B2%D1%80%D0%B5%D0%BC%D1%8F-%D0%BD%D0%B0%D0%BC%D0%B0%D0%B7%D0%B0-%D0%BA%D0%BE%D1%80%D0%B0%D0%BD/id533022452?uo=4) | HALALGUIDE LTD., CHK (1) | ru |   2185 | 4.8 | 2025-12-06 | 12 мес | +8 | - |
-| [Picture Mushroom - гриб](https://apps.apple.com/ru/app/picture-mushroom-%D0%B3%D1%80%D0%B8%D0%B1/id1474578078?uo=4) | Next Vision Limited (2) | ru |   1790 | 4.6 | 2025-10-29 | 13 мес | +0 | - |
-| [погода Живая-погода на экране](https://apps.apple.com/ru/app/%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0-%D0%B6%D0%B8%D0%B2%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0-%D0%BD%D0%B0-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B5/id1406209692?uo=4) | Zhi Sys Limited (1) | ru |   1630 | 4.5 | 2026-01-09 | 11 мес | +0 | - |
+| [Join Clash](https://apps.apple.com/fr/app/join-clash/id1499812410?uo=4) | Freeplay LLC (1) | fr |  25011 | 4.4 | 2025-12-02 | 12 мес | +0 | - |
+| [Trivia.io](https://apps.apple.com/fr/app/trivia-io/id1477636326?uo=4) | Kwalee Ltd (5) | fr |  11836 | 4.4 | 2025-11-26 | 12 мес | +0 | - |
+| [Compteur de pas et de calories](https://apps.apple.com/fr/app/compteur-de-pas-et-de-calories/id1286965867?uo=4) | Leap Health Fitness Li (1) | fr |   8617 | 4.9 | 2026-01-27 | 10 мес | +0 | - |
+| [Aesthetic: Icone & Widget](https://apps.apple.com/fr/app/aesthetic-icone-widget/id1538543750?uo=4) | Aesthetic Apps & Widge (2) | fr |   8274 | 4.4 | 2025-10-31 | 13 мес | +102 | - |
+| [Picture Mushroom - Champignon](https://apps.apple.com/fr/app/picture-mushroom-champignon/id1474578078?uo=4) | Next Vision Limited (3) | fr |   6458 | 4.6 | 2025-10-29 | 13 мес | +0 | - |
+| [İslam Vakti - Ezan Vakitleri](https://apps.apple.com/at/app/i-slam-vakti-ezan-vakitleri/id951344270?uo=4) | CODEIDA BILGISAYAR YAZ (1) | at |   6090 | 4.8 | 2026-02-26 | 9 мес | +57 | - |
+| [Bébé + | Suivi de croissance](https://apps.apple.com/fr/app/b%C3%A9b%C3%A9-suivi-de-croissance/id1093774002?uo=4) | Philips Digital UK Lim (2) | fr |   5979 | 4.6 | 2025-11-20 | 13 мес | +0 | - |
+| [Thomas en vriendjes: Rails](https://apps.apple.com/nl/app/thomas-en-vriendjes-rails/id1126382960?uo=4) | Budge Studios (1) | nl |   4260 | 4.4 | 2025-10-29 | 13 мес | +38 | - |
+| [PlantSnap Pro: Identify Plants](https://apps.apple.com/fr/app/plantsnap-pro-identify-plants/id1234702272?uo=4) | PlantSnap, Inc. (2) | fr |   4259 | 4.3 | 2026-01-19 | 11 мес | +0 | - |
+| [Off the Rails 3D](https://apps.apple.com/fr/app/off-the-rails-3d/id1488312219?uo=4) | Kwalee Ltd (5) | fr |   3932 | 4.2 | 2025-12-11 | 12 мес | +0 | - |
+| [Guitare Band - Jeux de musique](https://apps.apple.com/fr/app/guitare-band-jeux-de-musique/id426912243?uo=4) | Gismart Ltd (6) | fr |   3844 | 4.3 | 2025-12-17 | 12 мес | +0 | - |
+| [Scanneur Convertisseur PDF](https://apps.apple.com/fr/app/scanneur-convertisseur-pdf/id1495971405?uo=4) | JatApp LLC (1) | fr |   3676 | 4.5 | 2025-09-17 | 15 мес | +0 | - |
+| [Geld App - Bargeld Belohnungen](https://apps.apple.com/ch/app/geld-app-bargeld-belohnungen/id1133650146?uo=4) | Money Rewards Online L (1) | ch |   3286 | 4.8 | 2026-01-23 | 10 мес | n/a | - |
+| [Geld App - Bargeld Belohnungen](https://apps.apple.com/at/app/geld-app-bargeld-belohnungen/id1133650146?uo=4) | Money Rewards Online L (1) | at |   2625 | 4.8 | 2026-01-23 | 10 мес | n/a | - |
+| [Buddywatch - Watch Faces](https://apps.apple.com/fr/app/buddywatch-watch-faces/id1526992897?uo=4) | BUDDY SRLS (1) | fr |   2530 | 4.6 | 2025-10-16 | 14 мес | +0 | - |
+| [CBR Theorie Examen Oefenen](https://apps.apple.com/nl/app/cbr-theorie-examen-oefenen/id1317140584?uo=4) | Deep River Development (2) | nl |   2339 | 4.5 | 2025-12-16 | 12 мес | +0 | - |
+| [Picture Mushroom - Pilzsuche](https://apps.apple.com/ch/app/picture-mushroom-pilzsuche/id1474578078?uo=4) | Next Vision Limited (3) | ch |   2097 | 4.6 | 2025-10-29 | 13 мес | +0 | - |
+| [Baby + | Dein Baby-Tracker](https://apps.apple.com/ch/app/baby-dein-baby-tracker/id1093774002?uo=4) | Philips Digital UK Lim (2) | ch |   1878 | 4.6 | 2025-11-20 | 13 мес | +0 | - |
+| [Off the Rails 3D](https://apps.apple.com/nl/app/off-the-rails-3d/id1488312219?uo=4) | Kwalee Ltd (5) | nl |   1858 | 4.3 | 2025-12-11 | 12 мес | +0 | - |
+| [İslam Vakti - Ezan Vakitleri](https://apps.apple.com/ch/app/i-slam-vakti-ezan-vakitleri/id951344270?uo=4) | CODEIDA BILGISAYAR YAZ (1) | ch |   1696 | 4.7 | 2026-02-26 | 9 мес | +0 | - |
 
 ## Состав выдачи по категориям
 
@@ -138,75 +99,151 @@ fresh = версия младше 12 мес; new = впервые найденн
 
 | Категория | Гео | Видно | Fresh% | New | Зомби% | Топ-продавец |
 |---|---|---|---|---|---|---|
-| books_media | ru | 73 | 60% | 3 | 29% | European Business  (7%) |
-| diy_home | ru | 98 | 74% | 4 | 13% | KOOAPPS INC. (4%) |
-| fitness_calc | ru | 50 | 68% | 2 | 12% | Glindemann, Sennou (4%) |
-| photo_video_utils | ru | 97 | 75% | 4 | 11% | Maribou Inc. (5%) |
-| cooking | ru | 47 | 72% | 4 | 11% | Mihai Ghiserel (2%) |
-| widgets_watch | ru | 81 | 75% | 1 | 9% | Aesthetic Apps & W (2%) |
-| finance_tools | ru | 70 | 79% | 3 | 6% | Dmitry Tachkov (6%) |
-| parenting | ru | 83 | 83% | 4 | 5% | Aleksei Neiman (4%) |
-| religious | ru | 89 | 74% | 6 | 4% | Aleksandr Pavlov (9%) |
-| hunting_fishing | ru | 47 | 87% | 2 | 4% | Eldar Sadykhov (6%) |
-| construction | ru | 86 | 87% | 1 | 3% | Vladislav Zhirnov (6%) |
-| music_practice | ru | 77 | 81% | 1 | 3% | Pedro Daniel Macal (5%) |
-| driving_ed | ru | 43 | 74% | 3 | 2% | MIXAR SP Z O O (7%) |
-| pet_care | kr | 93 | 91% | 7 | 2% | Les Placements R.A (2%) |
-| fitness_calc | kr | 94 | 95% | 14 | 2% | Liviet (2%) |
-| trades_pro | kr | 52 | 88% | 2 | 2% | HD YAPIMCILIK VE T (4%) |
-| parenting | kr | 120 | 89% | 8 | 2% | Hanung Lee (2%) |
-| garden | ru | 61 | 87% | 2 | 2% | LEAN ASIA CO., LTD (3%) |
-| ai_tools | ru | 87 | 94% | 6 | 1% | Textintel FZE (2%) |
-| widgets_watch | kr | 89 | 82% | 0 | 1% | JongRak Moon (3%) |
-| pet_care | ru | 93 | 96% | 9 | 1% | Ferran Espuna (2%) |
-| travel_utils | kr | 96 | 89% | 6 | 1% | Park Hankyu (3%) |
-| music_practice | kr | 125 | 86% | 7 | 1% | Bijoy Thangaraj (2%) |
-| religious | kr | 131 | 91% | 17 | 1% | InHyuk Jung (2%) |
-| finance_tools | kr | 140 | 84% | 5 | 1% | Kei Suefuji (4%) |
-| construction | kr | 133 | 95% | 0 | 0% | Vladislav Zhirnov (5%) |
-| auto | kr | 150 | 93% | 6 | 0% | LEAN ASIA CO., LTD (3%) |
-| auto | ru | 44 | 84% | 0 | 0% | Ivan Obodianskyi (5%) |
-| needlework | kr | 119 | 98% | 4 | 0% | Diana Białogrzywa (4%) |
-| needlework | ru | 93 | 97% | 5 | 0% | Diana Białogrzywa (4%) |
-| hunting_fishing | kr | 117 | 93% | 5 | 0% | MY TOWN GAMES LTD (2%) |
-| garden | kr | 54 | 91% | 2 | 0% | Planta AB (2%) |
-| photo_video_utils | kr | 144 | 89% | 8 | 0% | Teleprompter Apps  (2%) |
-| cooking | kr | 33 | 100% | 0 | 0% | Phuc Pham (3%) |
-| diy_home | kr | 141 | 89% | 3 | 0% | Phuc Pham (3%) |
-| ai_tools | kr | 93 | 94% | 4 | 0% | SNOW Corporation (5%) |
-| driving_ed | kr | 86 | 78% | 4 | 0% | Play With Games Lt (13%) |
-| books_media | kr | 99 | 93% | 4 | 0% | Oleg Brailean (2%) |
-| boardgames | kr | 88 | 89% | 6 | 0% | Ankit Seth (2%) |
-| boardgames | ru | 17 | 100% | 3 | 0% | Kok Keong (6%) |
-| trades_pro | ru | 13 | 92% | 1 | 0% | V PUGAZHENTHI (8%) |
-| logistics_freight | kr | 57 | 63% | 0 | 0% | Five River Solutio (4%) |
-| logistics_freight | ru | 3 | 100% | 0 | 0% | DUMITRU BUMBU (33%) |
-| aviation_marine | kr | 79 | 92% | 2 | 0% | Seagull Lee (3%) |
-| aviation_marine | ru | 17 | 94% | 0 | 0% | Brainware LLC (12%) |
-| tax_regional | kr | 90 | 91% | 3 | 0% | Seulki Eom (3%) |
-| tax_regional | ru | 4 | 100% | 1 | 0% | Vladimir Baranov (25%) |
-| ai_identifiers | kr | 95 | 87% | 5 | 0% | Glority Global Gro (2%) |
-| ai_identifiers | ru | 86 | 81% | 1 | 0% | Aleksandr Bogolyub (8%) |
-| travel_utils | ru | 92 | 76% | 2 | 0% | Phuc Pham (3%) |
+| driving_ed | fr | 77 | 79% | 2 | 6% | Games2win India (4%) |
+| parenting | fr | 74 | 85% | 7 | 5% | Aleksei Neiman (3%) |
+| music_practice | nl | 66 | 85% | 1 | 5% | Gismart Ltd (5%) |
+| widgets_watch | fr | 91 | 78% | 0 | 4% | VSP TECHNOLOGIES L (2%) |
+| music_practice | fr | 102 | 74% | 4 | 4% | ManoMaya (4%) |
+| auto | fr | 136 | 80% | 4 | 3% | TOTAL MARKETING SE (3%) |
+| finance_tools | fr | 143 | 81% | 3 | 3% | giang pham (3%) |
+| aviation_marine | fr | 75 | 92% | 3 | 3% | METEO CONSULT (5%) |
+| hunting_fishing | fr | 76 | 93% | 3 | 3% | Eldar Sadykhov (3%) |
+| boardgames | fr | 89 | 96% | 6 | 2% | John Schapmann (4%) |
+| pet_care | fr | 92 | 90% | 1 | 2% | Dogo App GmbH (2%) |
+| religious | nl | 95 | 94% | 6 | 2% | Vereniging De Evan (3%) |
+| fitness_calc | fr | 97 | 82% | 3 | 2% | Mosaic S.r.l. (2%) |
+| religious | fr | 98 | 93% | 3 | 2% | Oleg Shukalovich (4%) |
+| music_practice | ch | 118 | 77% | 0 | 2% | Pedro Daniel Macal (5%) |
+| auto | nl | 131 | 91% | 3 | 2% | Apple Distribution (5%) |
+| driving_ed | at | 73 | 84% | 4 | 1% | BOS GmbH & Co KG (8%) |
+| tax_regional | ch | 74 | 89% | 2 | 1% | Buhl Data Service  (4%) |
+| garden | ch | 80 | 86% | 2 | 1% | AIBY Incorporated (2%) |
+| tax_regional | fr | 88 | 83% | 5 | 1% | tasser gyati (2%) |
+| diy_home | fr | 90 | 82% | 3 | 1% | Peter Breitling (2%) |
+| logistics_freight | nl | 90 | 72% | 1 | 1% | Zuuks Bilisim Hizm (2%) |
+| books_media | fi | 93 | 89% | 1 | 1% | 海燕 胡 (6%) |
+| travel_utils | fr | 96 | 92% | 3 | 1% | Orange dog d.o.o. (2%) |
+| music_practice | at | 116 | 75% | 1 | 1% | Gismart Ltd (4%) |
+| parenting | ch | 129 | 86% | 1 | 1% | TappyTaps s.r.o. (2%) |
+| parenting | nl | 132 | 86% | 7 | 1% | Wachanga LTD (2%) |
+| garden | fr | 136 | 90% | 7 | 1% | Glority Global Gro (1%) |
+| construction | ch | 79 | 97% | 0 | 0% | ZHENGQIAO JIANG (4%) |
+| construction | fi | 21 | 100% | 0 | 0% | Oleg Shapkin, IE (5%) |
+| construction | nl | 8 | 100% | 0 | 0% | Phan Nhat Đang (12%) |
+| construction | at | 77 | 99% | 0 | 0% | ZHENGQIAO JIANG (4%) |
+| construction | fr | 120 | 96% | 1 | 0% | Phuc Pham (4%) |
+| auto | ch | 129 | 87% | 2 | 0% | LEAN ASIA CO., LTD (2%) |
+| auto | fi | 78 | 96% | 1 | 0% | LEAN ASIA CO., LTD (6%) |
+| auto | at | 129 | 88% | 3 | 0% | Med Opt, OOO (2%) |
+| needlework | ch | 104 | 94% | 0 | 0% | AnnapurnApp Techno (3%) |
+| needlework | fi | 79 | 100% | 3 | 0% | Diana Białogrzywa (5%) |
+| needlework | nl | 63 | 95% | 1 | 0% | Sylvain Huon (2%) |
+| needlework | at | 103 | 93% | 0 | 0% | AnnapurnApp Techno (3%) |
+| needlework | fr | 83 | 94% | 0 | 0% | AnnapurnApp Techno (5%) |
+| hunting_fishing | ch | 122 | 87% | 0 | 0% | Outfit7 Limited (3%) |
+| hunting_fishing | fi | 58 | 83% | 0 | 0% | Sergey Vdovenko (3%) |
+| hunting_fishing | nl | 66 | 95% | 1 | 0% | Carp Media B.V. (5%) |
+| hunting_fishing | at | 116 | 88% | 0 | 0% | Outfit7 Limited (3%) |
+| music_practice | fi | 90 | 81% | 2 | 0% | Vladislav Sonkin (8%) |
+| religious | ch | 99 | 77% | 0 | 0% | Jose Ignacio Gonza (5%) |
+| religious | fi | 39 | 95% | 5 | 0% | Journo Inc. (3%) |
+| religious | at | 101 | 78% | 1 | 0% | Quanticapps Ltd (3%) |
+| finance_tools | ch | 178 | 84% | 1 | 0% | Phan Nhat Đang (2%) |
+| finance_tools | fi | 108 | 86% | 1 | 0% | FORESKO, TOO (3%) |
+| finance_tools | nl | 133 | 84% | 2 | 0% | Phan Nhat Đang (2%) |
+| finance_tools | at | 183 | 82% | 3 | 0% | Phan Nhat Đang (2%) |
+| garden | fi | 77 | 97% | 1 | 0% | LEAN ASIA CO., LTD (4%) |
+| garden | nl | 49 | 94% | 1 | 0% | LEAN ASIA CO., LTD (4%) |
+| garden | at | 79 | 84% | 1 | 0% | AIBY Incorporated (3%) |
+| parenting | fi | 78 | 88% | 2 | 0% | Aleksei Neiman (3%) |
+| parenting | at | 129 | 82% | 1 | 0% | Happy Touch Kids L (3%) |
+| photo_video_utils | ch | 133 | 86% | 3 | 0% | Teleprompter Apps  (4%) |
+| photo_video_utils | fi | 63 | 71% | 2 | 0% | Mireia Lluch Ortol (16%) |
+| photo_video_utils | nl | 71 | 89% | 2 | 0% | Lightray Innovatio (3%) |
+| photo_video_utils | at | 134 | 81% | 2 | 0% | Teleprompter Apps  (4%) |
+| photo_video_utils | fr | 95 | 86% | 2 | 0% | Alvaro Garcia Ojea (3%) |
+| cooking | ch | 91 | 98% | 4 | 0% | Phuc Pham (2%) |
+| cooking | fi | 28 | 96% | 2 | 0% | Linh Phan Nhat Kha (7%) |
+| cooking | nl | 51 | 98% | 3 | 0% | Linh Phan Nhat Kha (6%) |
+| cooking | at | 90 | 98% | 4 | 0% | Phuc Pham (2%) |
+| cooking | fr | 68 | 96% | 5 | 0% | Vladislav Zhirnov (3%) |
+| diy_home | ch | 80 | 86% | 0 | 0% | APPCELLENT YAZILIM (2%) |
+| diy_home | fi | 50 | 92% | 1 | 0% | Phuc Pham (6%) |
+| diy_home | nl | 68 | 91% | 1 | 0% | Phuc Pham (3%) |
+| diy_home | at | 77 | 87% | 0 | 0% | Andrei Nemtsou (3%) |
+| fitness_calc | ch | 95 | 79% | 3 | 0% | Mario Herzberg (2%) |
+| fitness_calc | fi | 58 | 93% | 5 | 0% | StepsApp GmbH (3%) |
+| fitness_calc | nl | 91 | 86% | 2 | 0% | StepsApp GmbH (2%) |
+| fitness_calc | at | 92 | 79% | 0 | 0% | Mario Herzberg (2%) |
+| ai_tools | ch | 94 | 94% | 1 | 0% | COOL SUMMER LIMITE (2%) |
+| ai_tools | fi | 65 | 91% | 4 | 0% | Textintel FZE (3%) |
+| ai_tools | nl | 96 | 91% | 2 | 0% | IBN Software GmbH (2%) |
+| ai_tools | at | 95 | 95% | 2 | 0% | COOL SUMMER LIMITE (2%) |
+| ai_tools | fr | 96 | 90% | 3 | 0% | ALON Software Limi (2%) |
+| widgets_watch | ch | 90 | 62% | 0 | 0% | Francis Bonnin (9%) |
+| widgets_watch | fi | 79 | 86% | 3 | 0% | Uladzislau Yanushk (3%) |
+| widgets_watch | nl | 61 | 84% | 0 | 0% | DXPLORER TECHNOLOG (3%) |
+| widgets_watch | at | 87 | 72% | 1 | 0% | Francis Bonnin (7%) |
+| driving_ed | ch | 75 | 85% | 1 | 0% | haenni mikhail ver (5%) |
+| driving_ed | fi | 64 | 88% | 1 | 0% | Mustafa utku BAYIK (9%) |
+| driving_ed | nl | 73 | 88% | 1 | 0% | Games2win India (4%) |
+| books_media | ch | 83 | 99% | 0 | 0% | Kimico Ltd (2%) |
+| books_media | nl | 88 | 93% | 7 | 0% | Flore Technologies (2%) |
+| books_media | at | 87 | 91% | 0 | 0% | Thalia Buecher Gmb (3%) |
+| books_media | fr | 96 | 91% | 1 | 0% | Oleg Brailean (2%) |
+| boardgames | ch | 74 | 96% | 2 | 0% | John Schapmann (4%) |
+| boardgames | fi | 68 | 96% | 2 | 0% | RSApps Nordics OU (3%) |
+| boardgames | nl | 87 | 86% | 5 | 0% | ANDREAROSARIO CENS (3%) |
+| boardgames | at | 72 | 94% | 4 | 0% | Alexandre Morcos (3%) |
+| trades_pro | ch | 30 | 90% | 1 | 0% | V PUGAZHENTHI (7%) |
+| trades_pro | fi | 90 | 96% | 5 | 0% | Egal Net di Ettore (2%) |
+| trades_pro | nl | 66 | 92% | 0 | 0% | V PUGAZHENTHI (6%) |
+| trades_pro | at | 39 | 92% | 1 | 0% | HD YAPIMCILIK VE T (8%) |
+| trades_pro | fr | 55 | 98% | 1 | 0% | HD YAPIMCILIK VE T (5%) |
+| logistics_freight | ch | 3 | 100% | 0 | 0% | Bahattin Duran (33%) |
+| logistics_freight | fi | 87 | 46% | 0 | 0% | Ali Hassan (5%) |
+| logistics_freight | at | 3 | 100% | 0 | 0% | Bahattin Duran (33%) |
+| logistics_freight | fr | 43 | 95% | 2 | 0% | Nanjing Yunxiaochu (7%) |
+| aviation_marine | ch | 81 | 84% | 1 | 0% | Windy Weather Worl (4%) |
+| aviation_marine | fi | 62 | 94% | 3 | 0% | Inhan Tehtaat Oy A (5%) |
+| aviation_marine | nl | 55 | 95% | 2 | 0% | Surfcheck BV (7%) |
+| aviation_marine | at | 83 | 80% | 0 | 0% | Windy Weather Worl (4%) |
+| tax_regional | fi | 49 | 94% | 3 | 0% | Google LLC (4%) |
+| tax_regional | nl | 71 | 93% | 3 | 0% | Belastingdienst (7%) |
+| tax_regional | at | 78 | 88% | 2 | 0% | Elst Consulting (6%) |
+| ai_identifiers | ch | 86 | 62% | 1 | 0% | Sunbird Images OHG (13%) |
+| ai_identifiers | fi | 64 | 78% | 1 | 0% | Uladzislau Yanushk (3%) |
+| ai_identifiers | nl | 89 | 83% | 0 | 0% | Glority Global Gro (2%) |
+| ai_identifiers | at | 83 | 71% | 2 | 0% | Sunbird Images OHG (10%) |
+| ai_identifiers | fr | 93 | 71% | 1 | 0% | Glority Global Gro (3%) |
+| pet_care | ch | 95 | 89% | 3 | 0% | Dogo App GmbH (2%) |
+| pet_care | fi | 82 | 87% | 2 | 0% | LEAN ASIA CO., LTD (4%) |
+| pet_care | nl | 93 | 96% | 2 | 0% | Dogo App GmbH (2%) |
+| pet_care | at | 91 | 90% | 1 | 0% | Dogo App GmbH (2%) |
+| travel_utils | ch | 91 | 82% | 0 | 0% | Ori App Studio Gmb (2%) |
+| travel_utils | fi | 63 | 97% | 4 | 0% | Phuc Pham (8%) |
+| travel_utils | nl | 76 | 97% | 1 | 0% | Microsoft Corporat (4%) |
+| travel_utils | at | 87 | 83% | 2 | 0% | Ori App Studio Gmb (2%) |
 
 ## Низкий исторический рейтинг: проверить свежие жалобы
 
 | Оценок | Рейтинг | Приложение | Гео | Версия от |
 |---|---|---|---|---|
-| 8,073 | 2.0 | [Wearfit Pro](https://apps.apple.com/ru/app/wearfit-pro/id1512947756?uo=4) | ru | 2026-12-02 |
-| 5,061 | 3.9 | [пианино плитки 2™ - игра](https://apps.apple.com/ru/app/%D0%BF%D0%B8%D0%B0%D0%BD%D0%B8%D0%BD%D0%BE-%D0%BF%D0%BB%D0%B8%D1%82%D0%BA%D0%B8-2-%D0%B8%D0%B3%D1%80%D0%B0/id1027688889?uo=4) | ru | 2026-11-27 |
-| 4,138 | 2.9 | [Поддержка Apple](https://apps.apple.com/ru/app/%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0-apple/id1130498044?uo=4) | ru | 2026-11-04 |
-| 2,354 | 3.4 | [Gismeteo lite](https://apps.apple.com/ru/app/gismeteo-lite/id419371996?uo=4) | ru | 2026-04-13 |
-| 1,584 | 3.5 | [Автошкола-Контроль](https://apps.apple.com/ru/app/%D0%B0%D0%B2%D1%82%D0%BE%D1%88%D0%BA%D0%BE%D0%BB%D0%B0-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C/id1236489558?uo=4) | ru | 2026-12-03 |
-| 1,530 | 3.7 | [Сортировка птиц по цветам](https://apps.apple.com/ru/app/%D1%81%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0-%D0%BF%D1%82%D0%B8%D1%86-%D0%BF%D0%BE-%D1%86%D0%B2%D0%B5%D1%82%D0%B0%D0%BC/id1615015886?uo=4) | ru | 2026-10-21 |
-| 1,485 | 3.8 | [팟빵](https://apps.apple.com/kr/app/%ED%8C%9F%EB%B9%B5/id612769954?uo=4) | kr | 2026-11-27 |
-| 1,381 | 2.9 | [FitPro](https://apps.apple.com/ru/app/fitpro/id1455617149?uo=4) | ru | 2026-10-20 |
-| 1,363 | 3.8 | [펫프렌즈 - 반려동물 1등 쇼핑몰](https://apps.apple.com/kr/app/%ED%8E%AB%ED%94%84%EB%A0%8C%EC%A6%88-%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC-1%EB%93%B1-%EC%87%BC%ED%95%91%EB%AA%B0/id1086466469?uo=4) | kr | 2026-09-30 |
-| 1,342 | 2.6 | [알라딘](https://apps.apple.com/kr/app/%EC%95%8C%EB%9D%BC%EB%94%98/id365898918?uo=4) | kr | 2026-09-08 |
-| 1,263 | 3.8 | [Сортировка Птиц 2 Цветная Игра](https://apps.apple.com/ru/app/%D1%81%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0-%D0%BF%D1%82%D0%B8%D1%86-2-%D1%86%D0%B2%D0%B5%D1%82%D0%BD%D0%B0%D1%8F-%D0%B8%D0%B3%D1%80%D0%B0/id6689494714?uo=4) | ru | 2026-11-09 |
-| 1,137 | 3.8 | [3D운전게임 : 대한민국 차량 시뮬레이션](https://apps.apple.com/kr/app/3d%EC%9A%B4%EC%A0%84%EA%B2%8C%EC%9E%84-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%EC%B0%A8%EB%9F%89-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98/id6446613237?uo=4) | kr | 2026-06-26 |
-| 1,088 | 3.5 | [FBReader: читалка fb2, ePub](https://apps.apple.com/ru/app/fbreader-%D1%87%D0%B8%D1%82%D0%B0%D0%BB%D0%BA%D0%B0-fb2-epub/id1067172178?uo=4) | ru | 2026-02-25 |
-| 1,006 | 1.8 | [한전ON](https://apps.apple.com/kr/app/%ED%95%9C%EC%A0%84on/id410187082?uo=4) | kr | 2026-10-20 |
+| 22,684 | 3.9 | [Mein Magenta (AT)](https://apps.apple.com/at/app/mein-magenta-at/id307259561?uo=4) | at | 2026-11-30 |
+| 7,487 | 3.8 | [Dictaphone Enregistreur Audio](https://apps.apple.com/fr/app/dictaphone-enregistreur-audio/id595361888?uo=4) | fr | 2026-11-18 |
+| 5,518 | 3.1 | [Impots.gouv](https://apps.apple.com/fr/app/impots-gouv/id505488770?uo=4) | fr | 2026-10-08 |
+| 4,960 | 2.7 | [UPS](https://apps.apple.com/fi/app/ups/id336377331?uo=4) | fi | 2026-11-09 |
+| 4,044 | 3.8 | [GarageBand](https://apps.apple.com/nl/app/garageband/id408709785?uo=4) | nl | 2026-10-22 |
+| 4,044 | 3.8 | [GarageBand](https://apps.apple.com/nl/app/garageband/id408709785?uo=4) | nl | 2026-10-22 |
+| 3,470 | 3.9 | [Talking Angela](https://apps.apple.com/ch/app/talking-angela/id554936514?uo=4) | ch | 2026-10-23 |
+| 3,233 | 3.9 | [Astrologie: Horoscope & Tarot](https://apps.apple.com/fr/app/astrologie-horoscope-tarot/id1448364002?uo=4) | fr | 2026-09-02 |
+| 3,089 | 1.6 | [eAusweise](https://apps.apple.com/at/app/eausweise/id1641458335?uo=4) | at | 2026-11-24 |
+| 2,948 | 3.2 | [Apple Store](https://apps.apple.com/nl/app/apple-store/id375380948?uo=4) | nl | 2026-11-17 |
+| 2,747 | 3.9 | [Google Translate](https://apps.apple.com/nl/app/google-translate/id414706506?uo=4) | nl | 2026-12-07 |
+| 2,747 | 3.9 | [Google Translate](https://apps.apple.com/nl/app/google-translate/id414706506?uo=4) | nl | 2026-12-07 |
+| 2,130 | 3.9 | [Mon Generali - Appli assurance](https://apps.apple.com/fr/app/mon-generali-appli-assurance/id360090100?uo=4) | fr | 2026-12-08 |
+| 1,656 | 3.9 | [PocketBook Reader: Buchleser](https://apps.apple.com/ch/app/pocketbook-reader-buchleser/id805488884?uo=4) | ch | 2026-11-17 |
+| 1,493 | 2.9 | [Mon compte formation](https://apps.apple.com/fr/app/mon-compte-formation/id1473279681?uo=4) | fr | 2026-12-03 |
 
 ## Легенда рисков
 
