@@ -1,4 +1,4 @@
-# Очередь исследования — 2026-12-09
+# Очередь исследования — 2026-12-10
 
 Порядок по числу кандидатов со свежей активностью, затем слабых сигналов. Это не вероятность успеха и не рейтинг доходности. n — приложения в выдаче, а не случайная выборка рынка. Старые данные и ошибки наблюдений сохранены как неизвестные. «Новые в базе» не считаются новыми конкурентами. Страны не сравниваются по выдуманному LTV.
 
@@ -35,16 +35,15 @@
 | needlework | us | 210 | 7 | 2 | 3 | 2 | 0 | 0 |
 | parenting | us | 184 | 7 | 2 | 2 | 3 | 0 | 0 |
 | widgets_watch | gb | 194 | 15 | 2 | 2 | 11 | 0 | 1 |
+| aviation_marine | nz | 243 | 3 | 2 | 1 | 0 | 0 | 0 |
 | books_media | us | 124 | 3 | 2 | 1 | 0 | 0 | 0 |
 | finance_tools | tw | 137 | 4 | 2 | 1 | 1 | 0 | 3 |
 | music_practice | de | 112 | 8 | 2 | 1 | 5 | 0 | 1 |
 | religious | au | 522 | 3 | 2 | 1 | 0 | 0 | 1 |
-| widgets_watch | jp | 93 | 7 | 2 | 1 | 4 | 0 | 0 |
 | ai_identifiers | hk | 95 | 4 | 2 | 0 | 2 | 0 | 0 |
 | auto | jp | 183 | 2 | 2 | 0 | 0 | 0 | 3 |
 | auto | tw | 134 | 2 | 2 | 0 | 0 | 0 | 1 |
 | aviation_marine | fr | 75 | 2 | 2 | 0 | 0 | 0 | 0 |
-| aviation_marine | nz | 243 | 2 | 2 | 0 | 0 | 0 | 0 |
 | boardgames | jp | 93 | 3 | 2 | 0 | 1 | 0 | 0 |
 | cooking | tw | 62 | 2 | 2 | 0 | 0 | 0 | 0 |
 | cooking | us | 280 | 5 | 2 | 0 | 3 | 0 | 0 |
@@ -59,6 +58,8 @@
 | religious | ru | 89 | 4 | 2 | 0 | 2 | 0 | 0 |
 | travel_utils | au | 238 | 2 | 2 | 0 | 0 | 0 | 0 |
 | widgets_watch | au | 205 | 11 | 2 | 0 | 9 | 0 | 0 |
+| widgets_watch | jp | 93 | 7 | 2 | 0 | 5 | 0 | 0 |
+| aviation_marine | se | 89 | 4 | 1 | 2 | 1 | 0 | 1 |
 | finance_tools | ca | 312 | 4 | 1 | 2 | 1 | 0 | 0 |
 | music_practice | ca | 163 | 7 | 1 | 2 | 4 | 0 | 2 |
 | parenting | fr | 117 | 4 | 1 | 2 | 1 | 0 | 0 |
@@ -68,39 +69,38 @@
 | diy_home | de | 76 | 3 | 1 | 1 | 1 | 0 | 0 |
 | driving_ed | fr | 77 | 5 | 1 | 1 | 3 | 0 | 0 |
 | finance_tools | ae | 190 | 2 | 1 | 1 | 0 | 0 | 0 |
-| hunting_fishing | nz | 145 | 2 | 1 | 1 | 0 | 0 | 0 |
+| hunting_fishing | nz | 153 | 2 | 1 | 1 | 0 | 0 | 0 |
 | widgets_watch | ca | 200 | 12 | 1 | 1 | 10 | 0 | 3 |
 | ai_identifiers | tw | 91 | 3 | 1 | 0 | 2 | 0 | 0 |
 | ai_tools | gb | 254 | 1 | 1 | 0 | 0 | 0 | 2 |
 | ai_tools | hk | 85 | 1 | 1 | 0 | 0 | 0 | 1 |
 | ai_tools | ru | 87 | 1 | 1 | 0 | 0 | 0 | 1 |
-| ai_tools | sg | 238 | 1 | 1 | 0 | 0 | 0 | 1 |
+| ai_tools | sg | 229 | 1 | 1 | 0 | 0 | 0 | 1 |
 | ai_tools | tw | 86 | 1 | 1 | 0 | 0 | 0 | 1 |
 | auto | ca | 302 | 5 | 1 | 0 | 3 | 1 | 1 |
 | aviation_marine | ca | 245 | 2 | 1 | 0 | 1 | 0 | 0 |
 | aviation_marine | jp | 75 | 2 | 1 | 0 | 1 | 0 | 0 |
 | aviation_marine | tw | 88 | 1 | 1 | 0 | 0 | 0 | 3 |
-| books_media | se | 55 | 1 | 1 | 0 | 0 | 0 | 1 |
+| books_media | se | 53 | 1 | 1 | 0 | 0 | 0 | 1 |
 | construction | ru | 86 | 3 | 1 | 0 | 2 | 0 | 0 |
 | diy_home | fr | 90 | 1 | 1 | 0 | 0 | 0 | 0 |
 | diy_home | jp | 113 | 2 | 1 | 0 | 1 | 0 | 1 |
 | driving_ed | at | 73 | 1 | 1 | 0 | 0 | 0 | 1 |
 | driving_ed | de | 71 | 2 | 1 | 0 | 1 | 0 | 1 |
-| driving_ed | ie | 167 | 1 | 1 | 0 | 0 | 0 | 0 |
+| driving_ed | ie | 182 | 1 | 1 | 0 | 0 | 0 | 0 |
 | driving_ed | il | 66 | 4 | 1 | 0 | 3 | 0 | 1 |
+| driving_ed | no | 63 | 2 | 1 | 0 | 1 | 0 | 0 |
 | driving_ed | sa | 79 | 4 | 1 | 0 | 3 | 0 | 3 |
 | finance_tools | au | 324 | 2 | 1 | 0 | 1 | 0 | 1 |
 | finance_tools | hk | 131 | 1 | 1 | 0 | 0 | 0 | 0 |
+| finance_tools | nz | 323 | 2 | 1 | 0 | 1 | 0 | 0 |
 | finance_tools | sa | 184 | 9 | 1 | 0 | 8 | 0 | 1 |
 | fitness_calc | fr | 97 | 2 | 1 | 0 | 1 | 0 | 0 |
 | fitness_calc | kr | 94 | 2 | 1 | 0 | 1 | 0 | 0 |
 | hunting_fishing | ca | 153 | 1 | 1 | 0 | 0 | 0 | 0 |
 | hunting_fishing | jp | 144 | 2 | 1 | 0 | 1 | 0 | 0 |
-| hunting_fishing | se | 111 | 3 | 1 | 0 | 2 | 0 | 0 |
+| hunting_fishing | se | 113 | 3 | 1 | 0 | 2 | 0 | 0 |
 | logistics_freight | jp | 61 | 1 | 1 | 0 | 0 | 0 | 0 |
-| logistics_freight | no | 97 | 1 | 1 | 0 | 0 | 0 | 1 |
+| logistics_freight | no | 93 | 1 | 1 | 0 | 0 | 0 | 1 |
 | music_practice | at | 116 | 1 | 1 | 0 | 0 | 0 | 0 |
 | music_practice | gb | 165 | 5 | 1 | 0 | 4 | 0 | 1 |
-| music_practice | se | 126 | 3 | 1 | 0 | 2 | 0 | 0 |
-| needlework | de | 104 | 1 | 1 | 0 | 0 | 0 | 0 |
-| parenting | hk | 80 | 1 | 1 | 0 | 0 | 0 | 0 |

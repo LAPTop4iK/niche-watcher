@@ -6,10 +6,11 @@
 
 | Категория | Запрос | Lang | Лидер | Оценок | Масштаб рынка лидера | Малый счётчик топ-10 (страна, оценок, масштаб) |
 |---|---|---|---|---:|---:|---|
-| diy_home | paint calculator | en | [Cut and Paint](https://apps.apple.com/us/app/id1498901771) [us] | 155,155 | 187058 | sg (0, 3124) |
-| auto | mileage log | en | [MileIQ: Mileage Tracker & Log](https://apps.apple.com/us/app/id578830929) [us] | 117,256 | 187058 | sg (41, 3124) |
-| diy_home | wallpaper calculator | en | [Anime Wallpaper - Live Engine](https://apps.apple.com/us/app/id1437287799) [us] | 84,178 | 187058 | sg (8, 3124), nz (76, 1559) |
-| fitness_calc | pace calculator | en | [Pacer Pedometer: Step Counter](https://apps.apple.com/gb/app/id600446812) [gb] | 57,698 | 28942 | sg (16, 3124), nz (29, 1559), ie (41, 659), ca (169, 14148) |
+| diy_home | paint calculator | en | [Cut and Paint](https://apps.apple.com/us/app/id1498901771) [us] | 155,155 | 187058 | sg (0, 3832) |
+| auto | mileage log | en | [MileIQ: Mileage Tracker & Log](https://apps.apple.com/us/app/id578830929) [us] | 117,256 | 187058 | sg (41, 3832) |
+| diy_home | wallpaper calculator | en | [Anime Wallpaper - Live Engine](https://apps.apple.com/us/app/id1437287799) [us] | 84,178 | 187058 | sg (7, 3832) |
+| fitness_calc | pace calculator | en | [Pacer Pedometer: Step Counter](https://apps.apple.com/gb/app/id600446812) [gb] | 57,698 | 28942 | nz (29, 1559), ie (41, 533), ca (169, 14148) |
 | logistics_freight | load board | en | [RXO Drive: Free Load Board](https://apps.apple.com/us/app/id1268107798) [us] | 18,238 | 187058 | au (15, 9731) |
-| religious | rosary counter | en | [Daily Holy Rosary Prayer App](https://apps.apple.com/us/app/id1085163534) [us] | 12,628 | 187058 | sg (33, 3124) |
-| trades_pro | electrical code calculator | en | [Electrical Code-A-Day](https://apps.apple.com/us/app/id934222651) [us] | 9,369 | 187058 | sg (2, 3124) |
+| religious | rosary counter | en | [Daily Holy Rosary Prayer App](https://apps.apple.com/us/app/id1085163534) [us] | 12,628 | 187058 | sg (33, 3832) |
+| pet_care | pet vaccination record | en | [VitusVet Pet Medical Records](https://apps.apple.com/us/app/id955252538) [us] | 10,778 | 187058 | sg (67, 3832) |
+| trades_pro | electrical code calculator | en | [Electrical Code-A-Day](https://apps.apple.com/us/app/id934222651) [us] | 9,369 | 187058 | sg (2, 3832) |

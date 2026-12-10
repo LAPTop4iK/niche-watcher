@@ -1,25 +1,27 @@
 # Кандидаты для исследования
 
-Метод activity-v5. Дата 2026-12-09T21:54:46+00:00. Всего 1442 app×country. Это не список прибыльных ниш.
+Метод activity-v5. Дата 2026-12-10T00:09:46+00:00. Всего 1443 app×country. Это не список прибыльных ниш.
 
 Два направления: версии ≥18 мес и версии <18 мес, где на текущем выпуске ≥3 разных отзыва 1–2★, их доля выше базы категории×страны и повторяется тема. Это ещё не подтверждённая боль: отзывы нужно прочитать. Порядок: сигнал, лучшая позиция в поиске, превышение базы. Это не рейтинг заработка. R90 — нижняя граница выборки RSS. Платежи неизвестны.
 
-Воронка старых версий: поиск 817 → активность 246 → топ-10 93 → запрос в названии 39 (34 приложений).
+Воронка старых версий: поиск 817 → активность 249 → топ-10 94 → запрос в названии 40 (35 приложений).
 
-Версии <18 мес: пригодный RSS 1865/24950 app×страна; есть 1–2★ у 1000, прошли условие 50; выпали из-за устаревшего RSS 423. Это охват проверок, а не частота проблем на рынке.
+Версии <18 мес: пригодный RSS 2190/24940 app×страна; есть 1–2★ у 1132, прошли условие 52; выпали из-за устаревшего RSS 309. Это охват проверок, а не частота проблем на рынке.
 
 | Приложение | Страна | Направление | Сигнал | Позиция | Запрос | Оценок | Цена загрузки | R90 ≥ | Свежие 1–2★ | Версия от |
 |---|---|---|---|---:|---|---:|---|---:|---:|---|
 | [美圖秀秀：AI 修圖美顏＆影片剪輯](https://apps.apple.com/tw/app/id416048305) | tw | Версия <18 мес + жалобы выше базы | ALIVE | 1 | AI修圖 | 192632 | free | 91 | 65 | 2026-11-18 |
 | [Währungsrechner - Wechselkurs](https://apps.apple.com/de/app/id1457309557) | de | Версия <18 мес + жалобы выше базы | ALIVE | 1 | reisegeld rechner | 27988 | free | 11 | 6 | 2026-10-19 |
-| [Driver Theory Test Ireland DTT](https://apps.apple.com/ie/app/id1032380181) | ie | Версия ≥18 мес | ALIVE | 1 | driving theory test | 11150 | free | 2 | 2 | 2025-05-26 |
+| [Skatteguiden](https://apps.apple.com/dk/app/id1521428782) | dk | Версия <18 мес + жалобы выше базы | ALIVE | 1 | skatteberegner | 18409 | free | 19 | 7 | 2026-06-11 |
+| [MetService Marine](https://apps.apple.com/nz/app/id783127076) | nz | Версия ≥18 мес | ALIVE | 1 | marine weather | 6751 | free | 2 | 1 | 2023-03-08 |
+| [Driver Theory Test Ireland DTT](https://apps.apple.com/ie/app/id1032380181) | ie | Версия ≥18 мес | ALIVE | 1 | driving theory test | 11159 | free | 2 | 2 | 2025-05-26 |
 | [marée.info](https://apps.apple.com/fr/app/id642338158) | fr | Версия ≥18 мес | ALIVE | 1 | horaires des marées | 11130 | free | 10 | 0 | 2024-12-02 |
 | [Concrete Calculator Plus](https://apps.apple.com/us/app/id1494386815) | us | Версия ≥18 мес | ALIVE | 1 | concrete calculator | 26775 | free | 7 | 0 | 2024-03-15 |
 | [ランナー電卓](https://apps.apple.com/jp/app/id420241404) | jp | Версия ≥18 мес | ALIVE | 1 | ペース 計算 | 1633 | free | 3 | 0 | 2017-04-11 |
 | [Dagelijks Woord — Bijbeltekst](https://apps.apple.com/nl/app/id556326845) | nl | Версия ≥18 мес | ALIVE | 1 | dagelijkse bijbeltekst | 2578 | free | 2 | 0 | 2022-04-06 |
-| [MetService Marine](https://apps.apple.com/nz/app/id783127076) | nz | Версия ≥18 мес | ALIVE | 1 | marine weather | 6730 | free | 1 | 0 | 2023-03-08 |
 | [ИПОТЕКА: расчет платежа](https://apps.apple.com/ru/app/id1288072079) | ru | Версия ≥18 мес | ALIVE | 1 | ипотека расчет | 6035 | free | 1 | 0 | 2023-08-29 |
 | [聰明貸款- 多元貸款試算](https://apps.apple.com/tw/app/id549385029) | tw | Версия ≥18 мес | ALIVE | 1 | 貸款計算 | 4507 | free | 0 | 0 | 2019-08-05 |
+| [Trafikkskilt Quiz Lite](https://apps.apple.com/no/app/id1228516008) | no | Версия ≥18 мес | ALIVE | 1 | trafikkskilt | 604 | free | 0 | 0 | 2023-08-26 |
 | [ElsterSecure](https://apps.apple.com/de/app/id1579060331) | de | Версия <18 мес + жалобы выше базы | ALIVE | 2 | elster | 62313 | free | 53 | 37 | 2026-08-06 |
 | [Meitu - 写真加工とAI加工カメラ](https://apps.apple.com/jp/app/id416048305) | jp | Версия <18 мес + жалобы выше базы | ALIVE | 2 | AI 写真 加工 | 34525 | free | 54 | 39 | 2026-11-18 |
 | [Locally AI by LM Studio](https://apps.apple.com/us/app/id6741426692) | us | Версия <18 мес + жалобы выше базы | ALIVE | 2 | local ai assistant | 2126 | free | 62 | 26 | 2026-11-04 |
@@ -82,7 +84,7 @@
 | [Hours Tracker: Time Calculator](https://apps.apple.com/us/app/id1468092377) | us | Версия ≥18 мес | ALIVE | 7 | hourly paycheck calculator | 85693 | free | 49 | 7 | 2024-09-02 |
 | [Bound - Audiobook Player](https://apps.apple.com/us/app/id1041727137) | us | Версия ≥18 мес | ALIVE | 7 | audiobook player | 2049 | 4.99 USD | 6 | 1 | 2025-02-25 |
 | [Bible Challenge Quiz](https://apps.apple.com/us/app/id1090724775) | us | Версия ≥18 мес | ALIVE | 7 | bible charades | 12924 | free | 3 | 1 | 2019-04-09 |
-| [Piano - Sånger och Noter](https://apps.apple.com/se/app/id890740165) | se | Версия ≥18 мес | ALIVE | 7 | ackord app | 5801 | free | 4 | 0 | 2024-07-22 |
+| [Piano - Sånger och Noter](https://apps.apple.com/se/app/id890740165) | se | Версия ≥18 мес | ALIVE | 7 | ackord app | 5803 | free | 4 | 0 | 2024-07-22 |
 | [Hunting Calendar, Solunar](https://apps.apple.com/us/app/id414675976) | us | Версия ≥18 мес | ALIVE | 7 | solunar | 6015 | free | 0 | 0 | 2024-01-03 |
 | [Tip Calculator % Tap Tip](https://apps.apple.com/us/app/id695431266) | us | Версия ≥18 мес | ALIVE | 7 | tip calculator | 2601 | free | 0 | 0 | 2025-05-22 |
 | [サーフィンや釣りにタイドと波情報 SurfTideΔ](https://apps.apple.com/jp/app/id1420388139) | jp | Версия ≥18 мес | ALIVE | 7 | 潮汐 釣り | 3165 | free | 0 | 0 | 2023-01-17 |
@@ -108,7 +110,7 @@
 | [KyBook 2 Читалка для книг](https://apps.apple.com/ru/app/id1018584176) | ru | Версия ≥18 мес | ALIVE | 9 | читалка книг | 18691 | free | 3 | 0 | 2018-12-18 |
 | [Hours Tracker: Time Calculator](https://apps.apple.com/gb/app/id1468092377) | gb | Версия ≥18 мес | ALIVE | 9 | hourly paycheck calculator | 6388 | free | 3 | 0 | 2024-09-02 |
 | [Interactive Rosary with audio](https://apps.apple.com/us/app/id1499112817) | us | Версия ≥18 мес | ALIVE | 9 | rosary counter | 4131 | free | 1 | 0 | 2023-09-09 |
-| [Tide Times New Zealand](https://apps.apple.com/nz/app/id1330419002) | nz | Версия ≥18 мес | ALIVE | 9 | tide chart | 2886 | free | 0 | 0 | 2025-04-25 |
+| [Tide Times New Zealand](https://apps.apple.com/nz/app/id1330419002) | nz | Версия ≥18 мес | ALIVE | 9 | tide chart | 2891 | free | 0 | 0 | 2025-04-25 |
 | [Convert Image To PDF tools](https://apps.apple.com/ae/app/id1527885081) | ae | Версия ≥18 мес | ALIVE | 9 | تحويل الوحدات | 824 | free | 0 | 0 | 2024-04-25 |
 | [Watch Faces Gallery +](https://apps.apple.com/au/app/id1535111069) | au | Версия ≥18 мес | ALIVE | 9 | watch face app | 909 | free | 0 | 0 | 2025-02-12 |
 | [Намаз в дом — namazvdom.com](https://apps.apple.com/ru/app/id1081876482) | ru | Версия ≥18 мес | ALIVE | 10 | время намаза | 16108 | free | 4 | 0 | 2024-03-21 |
@@ -118,10 +120,12 @@
 | [Klavier - E Piano Spiele](https://apps.apple.com/at/app/id890740165) | at | Версия ≥18 мес | ALIVE | 10 | akkorde app | 1574 | free | 1 | 0 | 2024-07-22 |
 | [Borstvoeding Kolven Dagboek](https://apps.apple.com/nl/app/id838762361) | nl | Версия ≥18 мес | ALIVE | 10 | borstvoeding log | 981 | free | 0 | 0 | 2024-11-18 |
 | [myLearners](https://apps.apple.com/au/app/id1436550381) | au | Версия <18 мес + жалобы выше базы | ALIVE | 11 | driving theory test | 1321 | free | 10 | 10 | 2026-09-03 |
+| [Elpy](https://apps.apple.com/se/app/id1503304218) | se | Версия <18 мес + жалобы выше базы | ALIVE | 11 | faktura app | 6871 | free | 9 | 5 | 2025-06-30 |
 | [Watch Faces Gallery +](https://apps.apple.com/us/app/id1535111069) | us | Версия ≥18 мес | ALIVE | 11 | watch face app | 21183 | free | 3 | 3 | 2025-02-12 |
 | [UK Salary Calculator 2024-2025](https://apps.apple.com/gb/app/id366872441) | gb | Версия ≥18 мес | ALIVE | 11 | hourly paycheck calculator | 3129 | free | 7 | 0 | 2024-04-14 |
 | [Guitar Tuner - GuitarTunio](https://apps.apple.com/us/app/id1448661287) | us | Версия ≥18 мес | ALIVE | 11 | guitar tuner | 4457 | free | 2 | 0 | 2023-01-16 |
 | [Hours Tracker: Time Calculator](https://apps.apple.com/au/app/id1468092377) | au | Версия ≥18 мес | ALIVE | 11 | hourly paycheck calculator | 5319 | free | 2 | 0 | 2024-09-02 |
+| [Hours Tracker: Time Calculator](https://apps.apple.com/nz/app/id1468092377) | nz | Версия ≥18 мес | ALIVE | 11 | hourly paycheck calculator | 965 | free | 0 | 0 | 2024-09-02 |
 | [القرآن الكريم كاملا دون انترنت](https://apps.apple.com/sa/app/id1164088669) | sa | Версия ≥18 мес | ALIVE | 12 | ختمة القرآن | 23350 | free | 96 | 68 | 2024-09-17 |
 | [القرآن الكريم كاملا دون انترنت](https://apps.apple.com/ae/app/id1164088669) | ae | Версия ≥18 мес | ALIVE | 12 | ختمة القرآن | 3717 | free | 9 | 7 | 2024-09-17 |
 | [Pulse - Metronome & Tap Tempo](https://apps.apple.com/us/app/id1097323003) | us | Версия ≥18 мес | ALIVE | 12 | metronome | 4590 | free | 4 | 1 | 2018-11-14 |
@@ -145,6 +149,7 @@
 | [Devis facile!](https://apps.apple.com/fr/app/id1586993321) | fr | Версия ≥18 мес | ALIVE | 16 | facture devis | 1155 | free | 0 | 0 | 2023-05-03 |
 | [オカモトセルフ](https://apps.apple.com/jp/app/id1584584831) | jp | Версия ≥18 мес | ALIVE | 17 | タイヤ サイズ | 1261 | free | 5 | 5 | 2021-09-10 |
 | [WowKit - Creative Widgets](https://apps.apple.com/us/app/id1618401777) | us | Версия ≥18 мес | ALIVE | 17 | lock screen widget | 1573 | free | 5 | 5 | 2024-04-29 |
+| [Make Money - Earn Money App](https://apps.apple.com/no/app/id1478553956) | no | Версия ≥18 мес | ALIVE | 17 | frakt | 668 | free | 2 | 1 | 2022-07-22 |
 | [Bible Hub](https://apps.apple.com/au/app/id1090228108) | au | Версия ≥18 мес | ALIVE | 17 | scroll the bible | 2619 | free | 1 | 0 | 2024-01-28 |
 | [KeyTuner - 楽器チューナー](https://apps.apple.com/jp/app/id1328712601) | jp | Версия ≥18 мес | ALIVE | 17 | チューナー ギター | 1889 | free | 1 | 0 | 2021-04-12 |
 | [My Love - Relationship Counter](https://apps.apple.com/no/app/id409609608) | no | Версия ≥18 мес | ALIVE | 18 | life counter | 5641 | free | 34 | 1 | 2023-05-08 |
@@ -177,7 +182,6 @@
 | [Instagram](https://apps.apple.com/tw/app/id389801252) | tw | Версия <18 мес + жалобы выше базы | ALIVE | 22 | tide chart | 1317630 | free | 250 | 169 | 2026-12-03 |
 | [My Love - Beziehungsrechner](https://apps.apple.com/ch/app/id409609608) | ch | Версия ≥18 мес | ALIVE | 22 | life counter | 27823 | free | 43 | 6 | 2023-05-08 |
 | [Amortization Loan Calculator](https://apps.apple.com/us/app/id1436857045) | us | Версия ≥18 мес | ALIVE | 22 | loan calculator | 1187 | free | 2 | 2 | 2023-02-02 |
-| [Make Money - Earn Money App](https://apps.apple.com/no/app/id1478553956) | no | Версия ≥18 мес | ALIVE | 22 | frakt | 667 | free | 2 | 1 | 2022-07-22 |
 | [iFraction Calculator](https://apps.apple.com/us/app/id1220830619) | us | Версия ≥18 мес | ALIVE | 22 | pallet calculator | 1737 | free | 2 | 0 | 2018-09-23 |
 | [Asphalt Calculator Plus](https://apps.apple.com/us/app/id6478167114) | us | Версия ≥18 мес | ALIVE | 22 | grass seed calculator | 864 | free | — | — | 2024-03-15 |
 | [Coloring book paint drawing](https://apps.apple.com/gb/app/id6618150239) | gb | Версия ≥18 мес | ALIVE | 23 | paint calculator | 4425 | free | 8 | 6 | 2025-02-19 |
@@ -215,7 +219,7 @@
 | [スロット FreeZe LIFE  〜ハーデス フリーズ〜 無料 パチスロ アプリ ゴッドな収支](https://apps.apple.com/jp/app/id1066179978) | jp | Версия ≥18 мес | ALIVE | 29 | ライフ カウンター | 5615 | free | 4 | 0 | 2016-10-08 |
 | [Encouraging Word](https://apps.apple.com/us/app/id1339362650) | us | Версия ≥18 мес | ALIVE | 29 | couples devotional | 3250 | free | 4 | 0 | 2019-07-12 |
 | [Word Alert](https://apps.apple.com/us/app/id416931540) | us | Версия ≥18 мес | ALIVE | 30 | daily bible verse | 35067 | free | 24 | 0 | 2021-01-25 |
-| [Winkit - AI Video Enhancer](https://apps.apple.com/sg/app/id6476969086) | sg | Версия ≥18 мес | ALIVE | 30 | ai photo enhancer | 2458 | free | 1 | 0 | 2025-01-13 |
+| [Winkit - AI Video Enhancer](https://apps.apple.com/sg/app/id6476969086) | sg | Версия ≥18 мес | ALIVE | 30 | ai photo enhancer | 2488 | free | 1 | 0 | 2025-01-13 |
 | [Muslim Muna: Azkar Coran Salat](https://apps.apple.com/fr/app/id1486560555) | fr | Версия ≥18 мес | ALIVE | 30 | prayer times | 4464 | free | 0 | 0 | 2024-04-24 |
 | [MyTheme - App Icons & Widgets](https://apps.apple.com/us/app/id6443498135) | us | Версия ≥18 мес | ALIVE | 31 | widget pack | 26736 | free | 5 | 3 | 2024-10-16 |
 | [قران كريم بدون انترنت](https://apps.apple.com/gb/app/id1361573359) | gb | Версия ≥18 мес | ALIVE | 31 | quran widget | 1809 | free | 0 | 0 | 2025-05-28 |
@@ -255,6 +259,7 @@
 | [Missouri DMV - MO Permit test](https://apps.apple.com/us/app/id1045840010) | us | Версия ≥18 мес | ALIVE | 40 | permit test | 581 | free | 4 | 1 | 2017-10-12 |
 | [Quran Al Kareem القرآن الكريم](https://apps.apple.com/gb/app/id639651082) | gb | Версия ≥18 мес | ALIVE | 40 | quran widget | 7555 | free | 4 | 0 | 2018-06-13 |
 | [Family Zoo: The Story](https://apps.apple.com/fr/app/id1228655110) | fr | Версия ≥18 мес | ALIVE | 40 | niveau à bulle | 1278 | free | 2 | 0 | 2021-12-29 |
+| [Vädret: Sverige](https://apps.apple.com/se/app/id1158929797) | se | Версия ≥18 мес | ALIVE | 40 | sjöväder | 2447 | free | 0 | 0 | 2023-08-30 |
 | [貨幣轉換器 即時匯率 貨幣換算 貨幣匯率](https://apps.apple.com/tw/app/id1457309557) | tw | Версия <18 мес + жалобы выше базы | ALIVE | 41 | 單位換算 | 67732 | free | 6 | 3 | 2026-10-19 |
 | [Gboard: het Google-toetsenbord](https://apps.apple.com/nl/app/id1091700242) | nl | Версия ≥18 мес | ALIVE | 41 | bandenmaat | 1392 | free | 7 | 3 | 2022-05-02 |
 | [バーコードスキャナ QRコードリーダー QRジェネレータ](https://apps.apple.com/jp/app/id1048473097) | jp | Версия ≥18 мес | ALIVE | 41 | コード 検索 | 8902 | free | 1 | 1 | 2023-02-13 |
@@ -264,7 +269,6 @@
 | [عدنان معلم القرآن](https://apps.apple.com/us/app/id565905501) | us | Версия ≥18 мес | ALIVE | 42 | quran widget | 3069 | free | 9 | 0 | 2024-08-15 |
 | [全能掃描翻譯-图片转文字提取翻译器](https://apps.apple.com/hk/app/id1362989622) | hk | Версия ≥18 мес | ALIVE | 42 | 語音轉文字 | 3138 | free | 2 | 0 | 2022-11-21 |
 | [Counter+.](https://apps.apple.com/us/app/id986800297) | us | Версия ≥18 мес | ALIVE | 42 | rosary counter | 1474 | free | 1 | 0 | 2024-12-28 |
-| [Monument Valley](https://apps.apple.com/se/app/id728293409) | se | Версия ≥18 мес | ALIVE | 42 | jakt tider | 526 | 49.0 SEK | 0 | 0 | 2025-05-08 |
 | [Погода: Россия](https://apps.apple.com/ru/app/id1158929797) | ru | Версия ≥18 мес | ALIVE | 42 | прогноз клева | 1979 | free | 0 | 0 | 2023-08-30 |
 | [Bible Hub](https://apps.apple.com/ca/app/id1090228108) | ca | Версия ≥18 мес | ALIVE | 43 | bible widget | 4140 | free | 3 | 0 | 2024-01-28 |
 | [* Calculatrice financière](https://apps.apple.com/fr/app/id1403190089) | fr | Версия ≥18 мес | ALIVE | 43 | calculateur prêt | 1756 | free | 0 | 0 | 2024-08-05 |
@@ -278,6 +282,7 @@
 | [Quran Tajweed Pro / مصحف تجويد](https://apps.apple.com/sa/app/id1024279836) | sa | Версия ≥18 мес | ALIVE | 48 | أذكار | 4261 | free | 4 | 1 | 2018-05-11 |
 | [Ohio BMV - OH Permit test ed](https://apps.apple.com/us/app/id1020794232) | us | Версия ≥18 мес | ALIVE | 48 | permit test | 590 | free | 2 | 1 | 2017-10-12 |
 | [The Island Castaway®](https://apps.apple.com/au/app/id767324855) | au | Версия ≥18 мес | ALIVE | 48 | dynamic island app | 1899 | free | 4 | 0 | 2021-10-03 |
+| [Monument Valley](https://apps.apple.com/se/app/id728293409) | se | Версия ≥18 мес | ALIVE | 48 | jakt tider | 529 | 49.0 SEK | 0 | 0 | 2025-05-08 |
 | [QRコードリーダー Basic](https://apps.apple.com/jp/app/id1185813152) | jp | Версия ≥18 мес | ALIVE | 49 | コード 検索 | 6026 | free | 2 | 0 | 2021-02-25 |
 | [Muslim Muna:Azkar, Prayer Time](https://apps.apple.com/gb/app/id1486560555) | gb | Версия ≥18 мес | ALIVE | 49 | prayer times | 1063 | free | 0 | 0 | 2024-04-24 |
 | [PayRange](https://apps.apple.com/us/app/id845555232) | us | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 221220 | free | 52 | 43 | 2026-03-07 |
@@ -291,8 +296,8 @@
 | [ToyWorth: Scan & Value Toys](https://apps.apple.com/us/app/id6783354435) | us | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 1890 | free | 31 | 19 | 2026-07-19 |
 | [SU-PAY-スーペイ（トライアルのスマホアプリ）](https://apps.apple.com/jp/app/id1618013075) | jp | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 3255 | free | 19 | 16 | 2026-10-07 |
 | [遠通電收ETC](https://apps.apple.com/tw/app/id525390505) | tw | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 5668 | free | 15 | 11 | 2026-10-07 |
-| [Timer Plus – Trainings-Timer](https://apps.apple.com/de/app/id1279716547) | de | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 19814 | free | 105 | 93 | 2026-10-29 |
 | [DailyPay On-Demand Pay](https://apps.apple.com/us/app/id1399085077) | us | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 525332 | free | 250 | 141 | 2026-10-20 |
+| [Timer Plus – Trainings-Timer](https://apps.apple.com/de/app/id1279716547) | de | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 19814 | free | 105 | 93 | 2026-10-29 |
 | [Subway Deutschland](https://apps.apple.com/de/app/id6479694657) | de | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 4886 | free | 79 | 76 | 2026-11-24 |
 | [dua.com: Albanische Dating-App](https://apps.apple.com/de/app/id1482271331) | de | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 4495 | free | 13 | 7 | 2026-11-14 |
 | [PK雙饗卡-必勝客x肯德基KFC 行動會員卡](https://apps.apple.com/tw/app/id1277406216) | tw | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 6658 | free | 75 | 62 | 2026-10-12 |
@@ -313,7 +318,7 @@
 | [My Love - Relationship Counter](https://apps.apple.com/gb/app/id409609608) | gb | Версия ≥18 мес | ALIVE | — | — | 106355 | free | 250 | 17 | 2023-05-08 |
 | [My Love - Relationship Counter](https://apps.apple.com/us/app/id409609608) | us | Версия ≥18 мес | ALIVE | — | — | 1111053 | free | 250 | 15 | 2023-05-08 |
 | [Musicana - Organizer & Player](https://apps.apple.com/us/app/id1434023161) | us | Версия ≥18 мес | ALIVE | — | — | 97082 | free | 250 | 47 | 2022-03-12 |
-| [近所の出会い秘密の出会い 即会い 出会い探しはリアトーク](https://apps.apple.com/jp/app/id1246056249) | jp | Версия ≥18 мес | ALIVE | — | — | 74285 | free | 176 | 47 | 2025-03-31 |
+| [近所の出会い秘密の出会い 即会い 出会い探しはリアトーク](https://apps.apple.com/jp/app/id1246056249) | jp | Версия ≥18 мес | ALIVE | — | — | 74285 | free | 175 | 47 | 2025-03-31 |
 | [Контакт - клиент для ВК](https://apps.apple.com/ru/app/id1090754155) | ru | Версия ≥18 мес | ALIVE | — | — | 7326 | — | 114 | 87 | 2021-09-13 |
 | [FanFiction.Net](https://apps.apple.com/us/app/id1192753879) | us | Версия ≥18 мес | ALIVE | — | — | 1014 | free | 95 | 64 | 2024-09-11 |
 | [Study Bunny: Focus Timer](https://apps.apple.com/gb/app/id1478345385) | gb | Версия ≥18 мес | ALIVE | — | — | 15962 | free | 81 | 21 | 2024-12-16 |
@@ -549,7 +554,6 @@
 | [KORG iM1](https://apps.apple.com/us/app/id966030326) | us | Версия ≥18 мес | ALIVE | — | — | 1047 | 14.99 USD | 0 | 0 | 2024-03-31 |
 | [La Biblia Reina Valera Español](https://apps.apple.com/us/app/id1132540381) | us | Версия ≥18 мес | ALIVE | — | — | 177557 | free | — | — | 2025-06-09 |
 | [TV Cast Pro for Google Cast](https://apps.apple.com/us/app/id1136232806) | us | Версия ≥18 мес | ALIVE | — | — | 2768 | 9.99 USD | 0 | 0 | 2024-11-26 |
-| [Vädret: Sverige](https://apps.apple.com/se/app/id1158929797) | se | Версия ≥18 мес | ALIVE | — | — | 2446 | free | 0 | 0 | 2023-08-30 |
 | [Solar Walk 2 Ads+: 宇宙観察 3D](https://apps.apple.com/jp/app/id1180311047) | jp | Версия ≥18 мес | ALIVE | — | — | 1669 | free | 0 | 0 | 2023-12-28 |
 | [ALL IN ONE Basic 英語全分野を制覇!](https://apps.apple.com/jp/app/id1224625873) | jp | Версия ≥18 мес | ALIVE | — | — | 1663 | 480.0 JPY | 0 | 0 | 2024-12-14 |
 | [天気予報 - 気象庁 -](https://apps.apple.com/jp/app/id1546171987) | jp | Версия ≥18 мес | ALIVE | — | — | 2425 | free | 0 | 0 | 2021-08-15 |
@@ -572,7 +576,7 @@
 | [Widget+ Custom HomeScreen](https://apps.apple.com/us/app/id1538881207) | us | Версия ≥18 мес | WEAK | 4 | home screen widgets | 3535 | free | 1 | 0 | 2022-02-08 |
 | [iPad 용 계산기](https://apps.apple.com/kr/app/id443932954) | kr | Версия ≥18 мес | WEAK | 5 | 대출 계산기 | 7955 | free | 1 | 1 | 2020-12-09 |
 | [Convert Any Unit Lite](https://apps.apple.com/ca/app/id478222820) | ca | Версия ≥18 мес | WEAK | 5 | unit converter | 12827 | free | 1 | 1 | 2025-05-12 |
-| [FishTrack - Charts & Forecasts](https://apps.apple.com/nz/app/id952022603) | nz | Версия ≥18 мес | WEAK | 5 | barometer fishing | 947 | free | 1 | 1 | 2024-10-09 |
+| [FishTrack - Charts & Forecasts](https://apps.apple.com/nz/app/id952022603) | nz | Версия ≥18 мес | WEAK | 5 | barometer fishing | 948 | free | 1 | 1 | 2024-10-09 |
 | [小主輕斷食-懶人減肥食譜，168斷食，不禁食不節食，熱量計算](https://apps.apple.com/tw/app/id6469616735) | tw | Версия ≥18 мес | WEAK | 5 | 運費計算 | 630 | free | 1 | 1 | 2024-08-16 |
 | [Water Time - Wasser Trinken](https://apps.apple.com/de/app/id1208916325) | de | Версия ≥18 мес | WEAK | 5 | water reminder | 1654 | free | 1 | 0 | 2024-09-04 |
 | [Video Teleprompter](https://apps.apple.com/ca/app/id1444106389) | ca | Версия ≥18 мес | WEAK | 5 | teleprompter | 967 | free | 1 | 0 | 2022-07-16 |
@@ -581,11 +585,11 @@
 | [CANImmunize](https://apps.apple.com/ca/app/id574951915) | ca | Версия ≥18 мес | WEAK | 7 | vaccine schedule | 3484 | free | 1 | 1 | 2025-04-10 |
 | [Телесуфлер: суфлер для видео](https://apps.apple.com/ru/app/id1581622140) | ru | Версия ≥18 мес | WEAK | 7 | телесуфлёр | 560 | free | 1 | 1 | 2023-03-08 |
 | [Widgets Kit Thème icône Pack](https://apps.apple.com/fr/app/id1571099447) | fr | Версия ≥18 мес | WEAK | 7 | widget pack | 2381 | free | 1 | 0 | 2024-09-01 |
+| [locksmith widget - by sendit](https://apps.apple.com/nz/app/id1645384373) | nz | Версия ≥18 мес | WEAK | 8 | lock screen widget | 872 | free | 1 | 1 | 2023-04-04 |
 | [Грудное вскармливание Дневник](https://apps.apple.com/ru/app/id838762361) | ru | Версия ≥18 мес | WEAK | 8 | кормление грудью трекер | 661 | free | 1 | 0 | 2024-11-18 |
 | [Converter: Units & Currencies](https://apps.apple.com/ca/app/id611682160) | ca | Версия ≥18 мес | WEAK | 9 | unit converter | 2528 | free | 1 | 1 | 2019-10-08 |
 | [Métronome - Tempo et Rythme](https://apps.apple.com/fr/app/id559798172) | fr | Версия ≥18 мес | WEAK | 10 | métronome | 2613 | free | 1 | 1 | 2024-06-26 |
 | [Picture Enhancer: Clear & Fix](https://apps.apple.com/us/app/id1573384207) | us | Версия ≥18 мес | WEAK | 10 | ai photo enhancer | 1426 | free | 1 | 1 | 2022-01-26 |
-| [locksmith widget - by sendit](https://apps.apple.com/nz/app/id1645384373) | nz | Версия ≥18 мес | WEAK | 10 | lock screen widget | 872 | free | 1 | 1 | 2023-04-04 |
 | [iBouquiniste Lite](https://apps.apple.com/ru/app/id533413623) | ru | Версия ≥18 мес | WEAK | 10 | читалка книг | 1104 | free | 1 | 0 | 2022-08-23 |
 | [Widgets Kit App Icon Organizer](https://apps.apple.com/gb/app/id1571099447) | gb | Версия ≥18 мес | WEAK | 10 | home screen widgets | 2678 | free | 1 | 0 | 2024-09-01 |
 | [Wallax - Wallpaper Editor](https://apps.apple.com/us/app/id722262021) | us | Версия ≥18 мес | WEAK | 11 | wallpaper calculator | 1330 | 0.99 USD | 1 | 1 | 2021-10-24 |
@@ -612,7 +616,6 @@
 | [Guitar Tuner Pro - GuitarTunio](https://apps.apple.com/ca/app/id1448661287) | ca | Версия ≥18 мес | WEAK | 15 | guitar tuner | 549 | free | 1 | 0 | 2023-01-16 |
 | [Muslim Muna:Azkar, Prayer Time](https://apps.apple.com/sa/app/id1486560555) | sa | Версия ≥18 мес | WEAK | 15 | مواقيت الصلاة | 15564 | free | 1 | 0 | 2024-04-24 |
 | [피리부는 강아지](https://apps.apple.com/kr/app/id1545347740) | kr | Версия ≥18 мес | WEAK | 18 | 강아지 훈련 | 1273 | free | 1 | 0 | 2025-06-09 |
-| [Väder Sverige XL  PRO](https://apps.apple.com/se/app/id990822895) | se | Версия ≥18 мес | WEAK | 19 | sjöväder | 1498 | free | 1 | 1 | 2024-11-05 |
 | [Vellum Wallpapers](https://apps.apple.com/ca/app/id1095068317) | ca | Версия ≥18 мес | WEAK | 19 | wallpaper calculator | 5688 | free | 1 | 1 | 2021-08-11 |
 | [Детектор Лжи по Отпечатку](https://apps.apple.com/ru/app/id1219798065) | ru | Версия ≥18 мес | WEAK | 19 | детектор проводки | 816 | free | 1 | 0 | 2024-03-12 |
 | [計算機HD - 專為iPad設計的標準計算機](https://apps.apple.com/tw/app/id1415030684) | tw | Версия ≥18 мес | WEAK | 20 | 貸款計算 | 4746 | free | 1 | 1 | 2018-08-02 |
@@ -633,6 +636,7 @@
 | [سنن - أذكار يومية لكل مسلم](https://apps.apple.com/sa/app/id1460779836) | sa | Версия ≥18 мес | WEAK | 25 | أذكار | 10050 | free | 1 | 0 | 2024-03-17 |
 | [Live Wallpapers Plus HD 4k](https://apps.apple.com/us/app/id1439858086) | us | Версия ≥18 мес | WEAK | 26 | wallpaper calculator | 28200 | free | 1 | 1 | 2019-09-16 |
 | [Watch Faces: custom maker live](https://apps.apple.com/us/app/id1482971107) | us | Версия ≥18 мес | WEAK | 26 | watch face app | 1920 | free | 1 | 0 | 2023-11-20 |
+| [Väder Sverige XL  PRO](https://apps.apple.com/se/app/id990822895) | se | Версия ≥18 мес | WEAK | 27 | sjöväder | 1497 | free | 1 | 1 | 2024-11-05 |
 | [Qibla +](https://apps.apple.com/sa/app/id1475861567) | sa | Версия ≥18 мес | WEAK | 27 | اتجاه القبلة | 842 | free | 1 | 1 | 2020-06-02 |
 | [Méditation & Musique Relaxante](https://apps.apple.com/fr/app/id448207365) | fr | Версия ≥18 мес | WEAK | 27 | sommeil bébé | 2553 | free | 1 | 0 | 2019-01-03 |
 | [Kilometerteller + Lite](https://apps.apple.com/nl/app/id660890858) | nl | Версия ≥18 мес | WEAK | 27 | auto kosten | 1064 | free | 1 | 0 | 2021-12-17 |
@@ -650,10 +654,11 @@
 | [Compass∞](https://apps.apple.com/au/app/id1174136875) | au | Версия ≥18 мес | WEAK | 32 | qibla compass | 594 | free | 1 | 0 | 2020-01-25 |
 | [Feed Baby - Breastfeeding App](https://apps.apple.com/us/app/id868611155) | us | Версия ≥18 мес | WEAK | 33 | diaper tracker | 11116 | free | 1 | 0 | 2021-05-05 |
 | [Aesthetic wallpaper Fanart](https://apps.apple.com/us/app/id1583956600) | us | Версия ≥18 мес | WEAK | 33 | wallpaper calculator | 4372 | free | 1 | 0 | 2024-07-23 |
-| [My Dolphin Show](https://apps.apple.com/no/app/id632016921) | no | Версия ≥18 мес | WEAK | 34 | fiske app | 634 | free | 1 | 0 | 2021-08-02 |
 | [Draw Painter Drawing on Papers](https://apps.apple.com/gb/app/id1178520500) | gb | Версия ≥18 мес | WEAK | 34 | paint calculator | 2735 | free | 1 | 0 | 2024-03-07 |
+| [Voice Changer Plus](https://apps.apple.com/se/app/id339440515) | se | Версия ≥18 мес | WEAK | 35 | sjöväder | 772 | free | 1 | 0 | 2023-12-03 |
 | [水都百景録 - 経営シュミレーションゲーム](https://apps.apple.com/jp/app/id1603200140) | jp | Версия ≥18 мес | WEAK | 35 | お経 アプリ | 3459 | free | 1 | 0 | 2023-12-28 |
 | [Small World - The Board Game](https://apps.apple.com/us/app/id364165557) | us | Версия ≥18 мес | WEAK | 37 | board game companion | 740 | 4.99 USD | 1 | 1 | 2021-03-03 |
+| [My Dolphin Show](https://apps.apple.com/no/app/id632016921) | no | Версия ≥18 мес | WEAK | 37 | fiske app | 634 | free | 1 | 0 | 2021-08-02 |
 | [Rush Hour 3D: Car Game](https://apps.apple.com/ae/app/id1535861636) | ae | Версия ≥18 мес | WEAK | 37 | إشارات المرور | 2760 | free | 1 | 0 | 2024-12-18 |
 | [OBD2 - اكواد اعطال السيارات](https://apps.apple.com/us/app/id1303062771) | us | Версия ≥18 мес | WEAK | 38 | obd2 scanner | 2674 | free | 1 | 1 | 2017-12-15 |
 | [السبحة الإلكترونية - اذكر الله](https://apps.apple.com/sa/app/id381854946) | sa | Версия ≥18 мес | WEAK | 38 | مسبحة إلكترونية | 823 | free | 1 | 0 | 2024-04-09 |
@@ -666,7 +671,6 @@
 | [Units Plus Converter](https://apps.apple.com/gb/app/id593306620) | gb | Версия ≥18 мес | WEAK | 43 | unit converter | 1384 | 19.99 GBP | 1 | 1 | 2018-11-19 |
 | [Paint Tester](https://apps.apple.com/us/app/id545366469) | us | Версия ≥18 мес | WEAK | 43 | paint calculator | 1291 | free | 1 | 0 | 2021-08-28 |
 | [Tide Times Australia Plus](https://apps.apple.com/au/app/id794278731) | au | Версия ≥18 мес | WEAK | 43 | tide chart | 658 | 2.99 AUD | 1 | 0 | 2025-02-27 |
-| [時計 - 広告なし](https://apps.apple.com/jp/app/id1522242289) | jp | Версия ≥18 мес | WEAK | 44 | ウィジェット 時計 | 895 | free | 1 | 1 | 2025-02-19 |
 | [輕語日記 - 無廣告的私密日記本·記事本·備忘錄](https://apps.apple.com/tw/app/id1214684416) | tw | Версия ≥18 мес | WEAK | 44 | 閱讀紀錄 | 639 | free | 1 | 0 | 2023-10-03 |
 | [North Carolina DMV Permit test](https://apps.apple.com/us/app/id1006336537) | us | Версия ≥18 мес | WEAK | 45 | permit test | 608 | free | 1 | 1 | 2017-10-20 |
 | [Metal Detector and Spy Camera](https://apps.apple.com/ca/app/id409682366) | ca | Версия ≥18 мес | WEAK | 46 | stud finder | 1359 | free | 1 | 1 | 2024-07-31 |
@@ -766,14 +770,13 @@
 | [Calculator++](https://apps.apple.com/gb/app/id443932954) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 1 | grass seed calculator | 6241 | free | 0 | 0 | 2020-12-09 |
 | [Calculator for iPad!](https://apps.apple.com/us/app/id443932954) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 1 | grass seed calculator | 61237 | free | 0 | 0 | 2020-12-09 |
 | [MOON - Current Moon Phase](https://apps.apple.com/sa/app/id660036257) | sa | Версия ≥18 мес | NO_RECENT_EVIDENCE | 1 | moon phase hunting | 770 | free | 0 | 0 | 2025-04-07 |
-| [Trafikkskilt Quiz Lite](https://apps.apple.com/no/app/id1228516008) | no | Версия ≥18 мес | NO_RECENT_EVIDENCE | 1 | trafikkskilt | 601 | free | 0 | 0 | 2023-08-26 |
+| [Sejlguide til sikker sejlads](https://apps.apple.com/dk/app/id1070753053) | dk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 1 | sejlads | 1794 | free | 0 | 0 | 2023-01-13 |
 | [UK Road Signs: Test and Theory](https://apps.apple.com/gb/app/id1489859363) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 1 | road signs quiz | 1634 | free | 0 | 0 | 2024-06-05 |
 | [Widgets Kit App Icon Organizer](https://apps.apple.com/dk/app/id1571099447) | dk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 1 | widgets startskærm | 555 | free | 0 | 0 | 2024-09-01 |
 | [Fuelly: MPG & Service Tracker](https://apps.apple.com/ca/app/id295905460) | ca | Версия ≥18 мес | NO_RECENT_EVIDENCE | 2 | fuel log | 2612 | free | 0 | 0 | 2024-06-03 |
-| [Gitarr Stämmare - Stäm gitarr](https://apps.apple.com/se/app/id662890455) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 2 | gitarrstämmare | 2399 | free | 0 | 0 | 2024-08-15 |
+| [Gitarr Stämmare - Stäm gitarr](https://apps.apple.com/se/app/id662890455) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 2 | gitarrstämmare | 2398 | free | 0 | 0 | 2024-08-15 |
 | [計算王 (遊戯王ライフ計算機）](https://apps.apple.com/jp/app/id673754206) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 2 | ライフ カウンター | 12525 | free | 0 | 0 | 2022-02-27 |
 | [Лунный посевной календарь](https://apps.apple.com/ru/app/id996500688) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 2 | календарь садовода | 934 | free | 0 | 0 | 2021-11-06 |
-| [Sejlguide til sikker sejlads](https://apps.apple.com/dk/app/id1070753053) | dk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 2 | sejlads | 1793 | free | 0 | 0 | 2023-01-13 |
 | [計算機 - 默認計算機](https://apps.apple.com/tw/app/id1093415977) | tw | Версия ≥18 мес | NO_RECENT_EVIDENCE | 2 | 建築計算機 | 3898 | free | 0 | 0 | 2016-07-22 |
 | [Vägmärken Quiz Lite](https://apps.apple.com/se/app/id1118751756) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 2 | vägmärken | 2451 | free | 0 | 0 | 2023-08-26 |
 | [Scores](https://apps.apple.com/fr/app/id1198765923) | fr | Версия ≥18 мес | NO_RECENT_EVIDENCE | 2 | feuille de score | 2034 | free | 0 | 0 | 2024-10-14 |
@@ -811,7 +814,7 @@
 | [Calculator!](https://apps.apple.com/us/app/id432627778) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 5 | grass seed calculator | 4288 | 0.99 USD | 0 | 0 | 2020-12-09 |
 | [小票盒 - 認真記帳 精打細算](https://apps.apple.com/tw/app/id627878792) | tw | Версия ≥18 мес | NO_RECENT_EVIDENCE | 5 | 材積計算 | 7020 | free | 0 | 0 | 2023-04-14 |
 | [ギター チューナー - ウクレレやギターの チューニング](https://apps.apple.com/jp/app/id662890455) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 5 | チューナー ギター | 1381 | free | 0 | 0 | 2024-08-15 |
-| [Guitar Tuner - Ukulele & Bass](https://apps.apple.com/no/app/id662890455) | no | Версия ≥18 мес | NO_RECENT_EVIDENCE | 5 | gitarstemmer | 618 | free | 0 | 0 | 2024-08-15 |
+| [Guitar Tuner - Ukulele & Bass](https://apps.apple.com/no/app/id662890455) | no | Версия ≥18 мес | NO_RECENT_EVIDENCE | 5 | gitarstemmer | 619 | free | 0 | 0 | 2024-08-15 |
 | [Stillen App & Baby Tracker](https://apps.apple.com/de/app/id838762361) | de | Версия ≥18 мес | NO_RECENT_EVIDENCE | 5 | stillprotokoll | 910 | free | 0 | 0 | 2024-11-18 |
 | [Fine°](https://apps.apple.com/jp/app/id880864556) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 5 | 時差ボケ アプリ | 10189 | free | 0 | 0 | 2021-09-22 |
 | [Слушай аудиокниги.](https://apps.apple.com/ru/app/id1053906305) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 5 | аудиокниги | 25839 | free | 0 | 0 | 2024-04-26 |
@@ -839,7 +842,6 @@
 | [locksmith widget - by sendit](https://apps.apple.com/au/app/id1645384373) | au | Версия ≥18 мес | NO_RECENT_EVIDENCE | 6 | lock screen widget | 5941 | free | 0 | 0 | 2023-04-04 |
 | [locksmith widget - by sendit](https://apps.apple.com/gb/app/id1645384373) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 6 | lock screen widget | 10360 | free | 0 | 0 | 2023-04-04 |
 | [Tax Me Pro](https://apps.apple.com/us/app/id417188140) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 7 | self assessment tax calculator | 753 | 4.99 USD | 0 | 0 | 2020-02-08 |
-| [FlightStats](https://apps.apple.com/ie/app/id572700574) | ie | Версия ≥18 мес | NO_RECENT_EVIDENCE | 7 | flight distance calculator | 552 | free | 0 | 0 | 2024-10-30 |
 | [Stimmgerät - Gitarre und Bass](https://apps.apple.com/de/app/id662890455) | de | Версия ≥18 мес | NO_RECENT_EVIDENCE | 7 | gitarrenstimmen | 1566 | free | 0 | 0 | 2024-08-15 |
 | [تحويل التاريخ](https://apps.apple.com/sa/app/id683824799) | sa | Версия ≥18 мес | NO_RECENT_EVIDENCE | 7 | تحويل الوحدات | 1406 | free | 0 | 0 | 2024-09-07 |
 | [Pitch - 絶対音感プレイグラウンド](https://apps.apple.com/jp/app/id942373213) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 7 | 音感 | 563 | free | 0 | 0 | 2020-06-22 |
@@ -851,16 +853,15 @@
 | [Distances To](https://apps.apple.com/us/app/id990550907) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | flight distance calculator | 886 | free | 0 | 0 | 2018-01-08 |
 | [Baby's day](https://apps.apple.com/kr/app/id999252221) | kr | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | 수유 기록 | 1341 | free | 0 | 0 | 2025-04-13 |
 | [iFahrschulTheorie Führerschein](https://apps.apple.com/de/app/id1041702034) | de | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | führerschein test | 3709 | free | 0 | 0 | 2025-05-28 |
-| [Hours Tracker: Time Calculator](https://apps.apple.com/nz/app/id1468092377) | nz | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | hourly paycheck calculator | 960 | free | 0 | 0 | 2024-09-02 |
 | [Block Calculator Plus](https://apps.apple.com/us/app/id1494396680) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | drywall calculator | 971 | free | 0 | 0 | 2024-03-15 |
 | [Циферблаты](https://apps.apple.com/ru/app/id1502819074) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | циферблаты для часов | 1072 | free | 0 | 0 | 2024-02-16 |
 | [삼시묵상](https://apps.apple.com/kr/app/id1533036054) | kr | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | 말씀 묵상 | 729 | free | 0 | 0 | 2023-08-14 |
 | [Lock Screen Widgets App](https://apps.apple.com/us/app/id1536499593) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | lock screen widget | 1050 | free | 0 | 0 | 2025-04-25 |
 | [Themes: Color Widgets, Icons](https://apps.apple.com/au/app/id1537362606) | au | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | home screen widgets | 518 | free | 0 | 0 | 2022-08-05 |
 | [運転免許の学科試験｜自動車免許の免許学科試験の問題集](https://apps.apple.com/jp/app/id1546356944) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | 運転免許 学科 | 1088 | free | 0 | 0 | 2023-09-01 |
+| [Klara Teoriprov Nu B-Körkort](https://apps.apple.com/se/app/id1550751193) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | körkortsteori | 802 | free | 0 | 0 | 2023-10-02 |
 | [강아지 카페 타이쿤 - 음료를 만들고 카페를 운영!](https://apps.apple.com/kr/app/id1574143572) | kr | Версия ≥18 мес | NO_RECENT_EVIDENCE | 8 | 강아지 훈련 | 2035 | free | 0 | 0 | 2025-05-20 |
 | [Fuelly: MPG & Service Tracker](https://apps.apple.com/au/app/id295905460) | au | Версия ≥18 мес | NO_RECENT_EVIDENCE | 9 | fuel log | 616 | free | 0 | 0 | 2024-06-03 |
-| [FlightStats](https://apps.apple.com/nz/app/id572700574) | nz | Версия ≥18 мес | NO_RECENT_EVIDENCE | 9 | flight distance calculator | 543 | free | 0 | 0 | 2024-10-30 |
 | [絶対音感ピアノ早押し](https://apps.apple.com/jp/app/id583624697) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 9 | 音感 | 1165 | free | 0 | 0 | 2020-02-06 |
 | [Time Card Calculator-Timeclock](https://apps.apple.com/us/app/id672350386) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 9 | time lapse calculator | 1159 | free | 0 | 0 | 2024-07-01 |
 | [Baby Tracker - Sleep and Feed](https://apps.apple.com/gb/app/id985523028) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 9 | baby feeding tracker | 3662 | free | 0 | 0 | 2023-01-26 |
@@ -875,6 +876,7 @@
 | [Metal Detector and Spy Camera](https://apps.apple.com/gb/app/id409682366) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 10 | stud finder | 1414 | free | 0 | 0 | 2024-07-31 |
 | [메트로놈 - 연습 리듬, 박자 및 템포](https://apps.apple.com/kr/app/id559798172) | kr | Версия ≥18 мес | NO_RECENT_EVIDENCE | 10 | 메트로놈 | 3694 | free | 0 | 0 | 2024-06-26 |
 | [Metronome - Rhythm & Tap Tempo](https://apps.apple.com/sa/app/id559798172) | sa | Версия ≥18 мес | NO_RECENT_EVIDENCE | 10 | metronome | 688 | free | 0 | 0 | 2024-06-26 |
+| [FlightStats](https://apps.apple.com/nz/app/id572700574) | nz | Версия ≥18 мес | NO_RECENT_EVIDENCE | 10 | flight distance calculator | 543 | free | 0 | 0 | 2024-10-30 |
 | [Tuner Lite by Piascore](https://apps.apple.com/au/app/id635828559) | au | Версия ≥18 мес | NO_RECENT_EVIDENCE | 10 | piano tuner | 557 | free | 0 | 0 | 2025-04-24 |
 | [Patternator Video Wallpapers](https://apps.apple.com/us/app/id992421775) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 10 | wallpaper calculator | 21198 | free | 0 | 0 | 2022-11-16 |
 | [まぐろ職人（通）](https://apps.apple.com/jp/app/id1032464015) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 10 | マクロ 計算 | 658 | free | 0 | 0 | 2016-06-06 |
@@ -890,6 +892,7 @@
 | [Открой одно фото плюс](https://apps.apple.com/ru/app/id626030085) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 11 | дата на фото | 8406 | free | 0 | 0 | 2021-06-25 |
 | [Feed Baby - Breastfeeding App](https://apps.apple.com/au/app/id868611155) | au | Версия ≥18 мес | NO_RECENT_EVIDENCE | 11 | baby feeding tracker | 1715 | free | 0 | 0 | 2021-05-05 |
 | [Baby Sleep Tracker + Feeding](https://apps.apple.com/ca/app/id985523028) | ca | Версия ≥18 мес | NO_RECENT_EVIDENCE | 11 | baby feeding tracker | 1526 | free | 0 | 0 | 2023-01-26 |
+| [Running Trainer: Tracker&Coach](https://apps.apple.com/sg/app/id1205237896) | sg | Версия ≥18 мес | NO_RECENT_EVIDENCE | 11 | mileage tracker | 763 | free | 0 | 0 | 2022-10-28 |
 | [Вода и напоминание пить воду](https://apps.apple.com/ru/app/id1417038587) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 11 | напоминание пить воду | 5140 | free | 0 | 0 | 2022-05-22 |
 | [Fishing Forecast - TipTop App](https://apps.apple.com/us/app/id1436864578) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 11 | fishing times | 1358 | free | 0 | 0 | 2023-02-18 |
 | [Аудиокниги - Без Интернета](https://apps.apple.com/ru/app/id1440270233) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 11 | аудиокниги | 11951 | free | 0 | 0 | 2024-01-17 |
@@ -902,6 +905,7 @@
 | [Metronom - Tempo Zähler](https://apps.apple.com/ch/app/id559798172) | ch | Версия ≥18 мес | NO_RECENT_EVIDENCE | 12 | metronom | 680 | free | 0 | 0 | 2024-06-26 |
 | [Hadith حديث‎ - Sahih Bukhari](https://apps.apple.com/ae/app/id578547597) | ae | Версия ≥18 мес | NO_RECENT_EVIDENCE | 12 | الحديث اليومي | 522 | free | 0 | 0 | 2024-10-17 |
 | [Driving Theory Test UK Kit](https://apps.apple.com/gb/app/id596040849) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 12 | theory test kit | 1775 | 5.99 GBP | 0 | 0 | 2024-08-26 |
+| [Slanke App](https://apps.apple.com/dk/app/id628571914) | dk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 12 | kalorieberegner | 2109 | free | 0 | 0 | 2022-10-13 |
 | [吉他調音器 - 调音器 用于您的原 声吉他 和 电吉他](https://apps.apple.com/tw/app/id662890455) | tw | Версия ≥18 мес | NO_RECENT_EVIDENCE | 12 | 調音器 | 2876 | free | 0 | 0 | 2024-08-15 |
 | [タイド＆ウェザー SurfTide7](https://apps.apple.com/jp/app/id804623368) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 12 | tide chart | 4650 | free | 0 | 0 | 2024-03-26 |
 | [Meine Bauarbeiter: Wimmelapp](https://apps.apple.com/de/app/id987436926) | de | Версия ≥18 мес | NO_RECENT_EVIDENCE | 12 | steuer app | 2580 | 3.99 EUR | 0 | 0 | 2022-04-27 |
@@ -924,14 +928,12 @@
 | [Hunt & Fish Times by iSolunar™](https://apps.apple.com/us/app/id853063648) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 13 | fishing times | 702 | free | 0 | 0 | 2024-08-14 |
 | [Feed Baby - Breastfeeding App](https://apps.apple.com/gb/app/id868611155) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 13 | baby feeding tracker | 1513 | free | 0 | 0 | 2021-05-05 |
 | [植物识别-认识花草识别植物](https://apps.apple.com/hk/app/id1364832773) | hk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 13 | 植物辨識 | 1090 | free | 0 | 0 | 2022-05-11 |
-| [Guitar: musical instruments](https://apps.apple.com/se/app/id1365011081) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 13 | ackord app | 794 | free | 0 | 0 | 2024-09-20 |
 | [iplant - Plant identifier](https://apps.apple.com/gb/app/id1372113110) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 13 | plant identifier | 4000 | free | 0 | 0 | 2021-08-23 |
 | [Iedere dag met God](https://apps.apple.com/nl/app/id1378316967) | nl | Версия ≥18 мес | NO_RECENT_EVIDENCE | 13 | bijbel app | 841 | free | 0 | 0 | 2025-06-04 |
 | [Color by Number – Hey Colour](https://apps.apple.com/au/app/id1445135380) | au | Версия ≥18 мес | NO_RECENT_EVIDENCE | 13 | paint calculator | 8297 | free | 0 | 0 | 2025-02-13 |
 | [Simple Mileage Tracker](https://apps.apple.com/us/app/id1448782840) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 13 | mileage tracker | 1601 | free | 0 | 0 | 2019-10-08 |
 | [MagicWidgets - Photo Widgets](https://apps.apple.com/sa/app/id1533414094) | sa | Версия ≥18 мес | NO_RECENT_EVIDENCE | 13 | أدوات الشاشة الرئيسية | 824 | free | 0 | 0 | 2024-09-25 |
 | [Photo Enhancer AI](https://apps.apple.com/us/app/id1560533861) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 13 | ai photo enhancer | 1069 | free | 0 | 0 | 2022-02-28 |
-| [Slanke App](https://apps.apple.com/dk/app/id628571914) | dk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | kalorieberegner | 2109 | free | 0 | 0 | 2022-10-13 |
 | [Stimmgerät Lite by Piascore](https://apps.apple.com/de/app/id635828559) | de | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | gitarrenstimmen | 2096 | free | 0 | 0 | 2025-04-24 |
 | [Tuner for Guitar & Violin](https://apps.apple.com/au/app/id662890455) | au | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | guitar tuner | 994 | free | 0 | 0 | 2024-08-15 |
 | [吉他調音器 - 调音器 用于您的原 声吉他 和 电吉他](https://apps.apple.com/hk/app/id662890455) | hk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | 節拍器 | 564 | free | 0 | 0 | 2024-08-15 |
@@ -939,12 +941,12 @@
 | [Depth Wallpaper & Live Effect](https://apps.apple.com/ru/app/id1265751053) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | виджеты на экран | 1137 | free | 0 | 0 | 2023-08-31 |
 | [Calculator⁻](https://apps.apple.com/us/app/id1327796464) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | laminate calculator | 3645 | free | 0 | 0 | 2025-03-12 |
 | [精準測量工具箱](https://apps.apple.com/tw/app/id1349659723) | tw | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | 水平儀 | 680 | free | 0 | 0 | 2021-09-08 |
+| [Guitar: musical instruments](https://apps.apple.com/se/app/id1365011081) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | ackord app | 793 | free | 0 | 0 | 2024-09-20 |
 | [Elementaree: продукты, рецепты](https://apps.apple.com/ru/app/id1480217900) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | рецепты по ингредиентам | 1454 | free | 0 | 0 | 2022-06-29 |
 | [I Can Paint](https://apps.apple.com/gb/app/id1518806009) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | paint calculator | 15297 | free | 0 | 0 | 2025-06-04 |
 | [MagicWidgets - Фото Виджеты](https://apps.apple.com/ru/app/id1533414094) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | home screen widgets | 1224 | free | 0 | 0 | 2024-09-25 |
 | [Watch Faces Gallery +](https://apps.apple.com/ca/app/id1535111069) | ca | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | watch face app | 775 | free | 0 | 0 | 2025-02-12 |
 | [Teoriprøven Nå B-førerkort](https://apps.apple.com/no/app/id1550722990) | no | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | teoriprøven | 1138 | free | 0 | 0 | 2023-10-02 |
-| [Klara Teoriprov Nu B-Körkort](https://apps.apple.com/se/app/id1550751193) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 14 | körkortsteori | 800 | free | 0 | 0 | 2023-10-02 |
 | [The Holy Rosary](https://apps.apple.com/us/app/id308942546) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 15 | rosary counter | 608 | free | 0 | 0 | 2018-10-05 |
 | [Аудиокниги и Книги Онлайн](https://apps.apple.com/ru/app/id431517703) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 15 | аудиокниги | 9887 | free | 0 | 0 | 2024-01-18 |
 | [節拍器 - 節奏 樂器](https://apps.apple.com/tw/app/id559798172) | tw | Версия ≥18 мес | NO_RECENT_EVIDENCE | 15 | 節拍器 | 2679 | free | 0 | 0 | 2024-06-26 |
@@ -971,13 +973,11 @@
 | [Tide Times UK](https://apps.apple.com/gb/app/id843633760) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 17 | tide chart | 1533 | 1.99 GBP | 0 | 0 | 2020-01-27 |
 | [Holy Rosary-Scriptural Edition](https://apps.apple.com/us/app/id976855379) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 17 | rosary counter | 602 | free | 0 | 0 | 2018-03-27 |
 | [Korean Translator Offline](https://apps.apple.com/us/app/id991624348) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 17 | offline phrasebook | 2808 | free | 0 | 0 | 2022-03-12 |
-| [Bible Hub](https://apps.apple.com/nz/app/id1090228108) | nz | Версия ≥18 мес | NO_RECENT_EVIDENCE | 17 | scroll the bible | 547 | free | 0 | 0 | 2024-01-28 |
 | [识花神器-形色](https://apps.apple.com/hk/app/id1387854964) | hk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 17 | 植物辨識 | 1397 | free | 0 | 0 | 2019-05-22 |
 | [Drink Water Reminder, Tracker](https://apps.apple.com/us/app/id1453853821) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 17 | water reminder | 18255 | free | 0 | 0 | 2020-12-21 |
 | [Pass Permit Test DMV -Drivify](https://apps.apple.com/us/app/id1493939094) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 17 | driving theory test | 4163 | free | 0 | 0 | 2023-10-01 |
 | [Bug ID - Insect Identifier](https://apps.apple.com/us/app/id6499542846) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 17 | insect identifier | 846 | free | 0 | 0 | 2024-10-30 |
 | [Werkzeugkiste](https://apps.apple.com/de/app/id473346290) | de | Версия ≥18 мес | NO_RECENT_EVIDENCE | 18 | wasserwaage | 601 | free | 0 | 0 | 2019-10-08 |
-| [Simple Roster](https://apps.apple.com/nz/app/id476294253) | nz | Версия ≥18 мес | NO_RECENT_EVIDENCE | 18 | vaccine schedule | 875 | free | 0 | 0 | 2023-06-18 |
 | [Meine Bauarbeiter: Wimmelapp](https://apps.apple.com/ch/app/id987436926) | ch | Версия ≥18 мес | NO_RECENT_EVIDENCE | 18 | steuer app | 599 | 3.0 CHF | 0 | 0 | 2022-04-27 |
 | [Depth Wallpaper & Live Effect](https://apps.apple.com/ca/app/id1265751053) | ca | Версия ≥18 мес | NO_RECENT_EVIDENCE | 18 | wallpaper calculator | 563 | free | 0 | 0 | 2023-08-31 |
 | [Salon de soins pour chiot](https://apps.apple.com/fr/app/id1453443419) | fr | Версия ≥18 мес | NO_RECENT_EVIDENCE | 18 | dressage chien | 4147 | free | 0 | 0 | 2021-06-16 |
@@ -996,7 +996,6 @@
 | [Depth Wallpaper & Live Effect](https://apps.apple.com/us/app/id1265751053) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 19 | wallpaper calculator | 11718 | free | 0 | 0 | 2023-08-31 |
 | [识花神器-形色](https://apps.apple.com/tw/app/id1387854964) | tw | Версия ≥18 мес | NO_RECENT_EVIDENCE | 19 | 植物辨識 | 862 | free | 0 | 0 | 2019-05-22 |
 | [Sharp AI: Photo Enhancer](https://apps.apple.com/us/app/id1622362309) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 19 | ai photo enhancer | 2614 | free | 0 | 0 | 2024-12-24 |
-| [Rasmus Klump](https://apps.apple.com/dk/app/id422832937) | dk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 20 | lydbøger | 1161 | free | 0 | 0 | 2025-04-07 |
 | [Metronome - Rhythm & Tap Tempo](https://apps.apple.com/ca/app/id559798172) | ca | Версия ≥18 мес | NO_RECENT_EVIDENCE | 20 | metronome | 1260 | free | 0 | 0 | 2024-06-26 |
 | [Metronome - Rhythm & Tap Tempo](https://apps.apple.com/gb/app/id559798172) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 20 | metronome | 1568 | free | 0 | 0 | 2024-06-26 |
 | [القرآن الكريم منبه الصلاة و القبلة و قراء المعيقلي](https://apps.apple.com/sa/app/id880012069) | sa | Версия ≥18 мес | NO_RECENT_EVIDENCE | 20 | حاسبة الزكاة | 1605 | free | 0 | 0 | 2017-04-08 |
@@ -1005,6 +1004,7 @@
 | [The Bible - Verse & Prayer](https://apps.apple.com/gb/app/id1539702617) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 20 | scroll the bible | 742 | free | 0 | 0 | 2024-12-03 |
 | [ロック画面ウィジェット: ランチャー 専用アプリ](https://apps.apple.com/jp/app/id1641703590) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 20 | 壁紙 計算 | 755 | free | 0 | 0 | 2024-10-30 |
 | [Car Drivers Theory Test UK](https://apps.apple.com/gb/app/id355841138) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 21 | driving theory test | 10640 | free | 0 | 0 | 2023-11-06 |
+| [Rasmus Klump](https://apps.apple.com/dk/app/id422832937) | dk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 21 | lydbøger | 1161 | free | 0 | 0 | 2025-04-07 |
 | [Convertisseur Lite.](https://apps.apple.com/fr/app/id611682160) | fr | Версия ≥18 мес | NO_RECENT_EVIDENCE | 21 | convertisseur unités | 2304 | free | 0 | 0 | 2019-10-08 |
 | [Bible Trivia (Quiz)](https://apps.apple.com/us/app/id876609712) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 21 | bible charades | 2330 | free | 0 | 0 | 2014-07-15 |
 | [Master Electrician Ref. Lite](https://apps.apple.com/us/app/id889449126) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 21 | electrical code calculator | 2533 | free | 0 | 0 | 2020-09-14 |
@@ -1073,7 +1073,6 @@
 | [リスタノ - 英語リスニング用音声プレイヤー](https://apps.apple.com/jp/app/id588732209) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 28 | オーディオブック プレーヤー | 808 | 480.0 JPY | 0 | 0 | 2025-02-25 |
 | [深度睡眠音樂盒-放鬆減壓治療失眠催眠曲](https://apps.apple.com/tw/app/id975830425) | tw | Версия ≥18 мес | NO_RECENT_EVIDENCE | 28 | 寶寶睡眠 | 928 | free | 0 | 0 | 2016-10-30 |
 | [Patternator Video Wallpapers](https://apps.apple.com/ca/app/id992421775) | ca | Версия ≥18 мес | NO_RECENT_EVIDENCE | 28 | wallpaper calculator | 2723 | free | 0 | 0 | 2022-11-16 |
-| [Cowboy!](https://apps.apple.com/se/app/id1442035289) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 28 | fiske app | 3299 | free | 0 | 0 | 2019-08-27 |
 | [Packs d’icônes écran d'accueil](https://apps.apple.com/fr/app/id1533792234) | fr | Версия ≥18 мес | NO_RECENT_EVIDENCE | 28 | widget pack | 631 | free | 0 | 0 | 2021-09-17 |
 | [Green Island!](https://apps.apple.com/ca/app/id1596246195) | ca | Версия ≥18 мес | NO_RECENT_EVIDENCE | 28 | dynamic island app | 728 | free | 0 | 0 | 2022-06-07 |
 | [Converter (unit conversions)](https://apps.apple.com/gb/app/id285986066) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 29 | unit converter | 638 | free | 0 | 0 | 2019-02-12 |
@@ -1107,6 +1106,7 @@
 | [Piano Crush - Klavier Spiele](https://apps.apple.com/de/app/id1392338617) | de | Версия ≥18 мес | NO_RECENT_EVIDENCE | 32 | akkorde app | 652 | free | 0 | 0 | 2024-07-26 |
 | [Auto spelletjes auto-stunts](https://apps.apple.com/nl/app/id1529078373) | nl | Версия ≥18 мес | NO_RECENT_EVIDENCE | 32 | vrachtwagen | 2914 | free | 0 | 0 | 2023-11-10 |
 | [Green Island!](https://apps.apple.com/us/app/id1596246195) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 32 | dynamic island app | 9787 | free | 0 | 0 | 2022-06-07 |
+| [My Dolphin Show](https://apps.apple.com/se/app/id632016921) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 33 | fiske app | 1676 | free | 0 | 0 | 2021-08-02 |
 | [FishTrack - Charts & Forecasts](https://apps.apple.com/us/app/id952022603) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 33 | barometer fishing | 6286 | free | 0 | 0 | 2024-10-09 |
 | [Holy Rosary Audio Deluxe(Rosary and Divine Mercy)](https://apps.apple.com/us/app/id1165705517) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 33 | rosary counter | 884 | 1.99 USD | 0 | 0 | 2016-12-16 |
 | [The Bible - Verse & Prayer](https://apps.apple.com/ca/app/id1539702617) | ca | Версия ≥18 мес | NO_RECENT_EVIDENCE | 33 | scroll the bible | 526 | free | 0 | 0 | 2024-12-03 |
@@ -1117,19 +1117,19 @@
 | [Tip Calculator % Pro](https://apps.apple.com/us/app/id534950419) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 35 | tip calculator | 885 | 11.99 USD | 0 | 0 | 2022-03-26 |
 | [Wallpapers HD & Themes for Me](https://apps.apple.com/sa/app/id749046891) | sa | Версия ≥18 мес | NO_RECENT_EVIDENCE | 35 | خلفيات الساعة | 4902 | free | 0 | 0 | 2025-01-28 |
 | [1 Фото: Что за зверь?](https://apps.apple.com/ru/app/id803364308) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 35 | дата на фото | 926 | free | 0 | 0 | 2014-10-05 |
+| [Bible Hub](https://apps.apple.com/nz/app/id1090228108) | nz | Версия ≥18 мес | NO_RECENT_EVIDENCE | 35 | scroll the bible | 548 | free | 0 | 0 | 2024-01-28 |
 | [Vellum Wallpapers](https://apps.apple.com/au/app/id1095068317) | au | Версия ≥18 мес | NO_RECENT_EVIDENCE | 35 | wallpaper calculator | 2519 | free | 0 | 0 | 2021-08-11 |
 | [Tunefor Ukulele tuner & chords](https://apps.apple.com/gb/app/id1153333408) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 35 | guitar tuner | 1272 | free | 0 | 0 | 2022-02-17 |
 | [وذكِر](https://apps.apple.com/sa/app/id1487651122) | sa | Версия ≥18 мес | NO_RECENT_EVIDENCE | 35 | أذكار | 2926 | free | 0 | 0 | 2020-04-20 |
-| [Repair Master 3D](https://apps.apple.com/se/app/id1508589901) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 35 | resebudget | 3069 | free | 0 | 0 | 2022-03-30 |
 | [Психология и тренинги - Книги](https://apps.apple.com/ru/app/id499200558) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 36 | аудиокниги | 4463 | free | 0 | 0 | 2025-02-24 |
 | [PromptSmart Lite Teleprompter](https://apps.apple.com/gb/app/id922921003) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 36 | teleprompter | 652 | free | 0 | 0 | 2023-08-03 |
 | [Visibook Appointment Scheduler](https://apps.apple.com/us/app/id961171461) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 36 | vaccine schedule | 853 | free | 0 | 0 | 2024-06-26 |
 | [Period tracker, calendar](https://apps.apple.com/sa/app/id1522679787) | sa | Версия ≥18 мес | NO_RECENT_EVIDENCE | 36 | حاسبة القروض | 785 | free | 0 | 0 | 2023-12-27 |
 | [Home Builder Pro Calcs](https://apps.apple.com/us/app/id437282128) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 37 | drywall calculator | 1079 | 9.99 USD | 0 | 0 | 2022-02-04 |
-| [My Dolphin Show](https://apps.apple.com/se/app/id632016921) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 37 | fiske app | 1676 | free | 0 | 0 | 2021-08-02 |
 | [Avatar Spiele Für Mädchen](https://apps.apple.com/de/app/id705483535) | de | Версия ≥18 мес | NO_RECENT_EVIDENCE | 37 | angel app | 654 | free | 0 | 0 | 2022-01-21 |
 | [本日開店猫カフェレストラン-経営シュミレーションゲーム-](https://apps.apple.com/jp/app/id1113934892) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 37 | お経 アプリ | 528 | free | 0 | 0 | 2022-11-30 |
 | [Plant Light Meter](https://apps.apple.com/us/app/id1213431133) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 37 | light meter | 1083 | 2.99 USD | 0 | 0 | 2022-10-13 |
+| [Cowboy!](https://apps.apple.com/se/app/id1442035289) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 37 | fiske app | 3300 | free | 0 | 0 | 2019-08-27 |
 | [Антирадар от камеры ГИБДД 2019](https://apps.apple.com/ru/app/id1466464973) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 37 | детектор проводки | 2008 | free | 0 | 0 | 2019-07-03 |
 | [Follow Sign](https://apps.apple.com/us/app/id1536880254) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 37 | road signs quiz | 3315 | free | 0 | 0 | 2023-04-25 |
 | [Best Daily Prayers & Blessings](https://apps.apple.com/us/app/id436691957) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 38 | pray together | 1957 | free | 0 | 0 | 2018-02-12 |
@@ -1145,12 +1145,12 @@
 | [Metronome+](https://apps.apple.com/us/app/id434136233) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 39 | metronome | 1216 | free | 0 | 0 | 2024-05-16 |
 | [דפ"ר 90-הכנה לצו ראשון](https://apps.apple.com/il/app/id954996010) | il | Версия ≥18 мес | NO_RECENT_EVIDENCE | 39 | מבחן תיאוריה | 2988 | free | 0 | 0 | 2022-06-05 |
 | [Caring for puppy salon games](https://apps.apple.com/gb/app/id1453443419) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 39 | puppy potty training | 1061 | free | 0 | 0 | 2021-06-16 |
+| [Repair Master 3D](https://apps.apple.com/se/app/id1508589901) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 39 | resebudget | 3067 | free | 0 | 0 | 2022-03-30 |
 | [3D Hhintergrundbilder: Flex](https://apps.apple.com/de/app/id1595615783) | de | Версия ≥18 мес | NO_RECENT_EVIDENCE | 39 | watch face | 1379 | free | 0 | 0 | 2023-02-26 |
 | [Green Island!](https://apps.apple.com/gb/app/id1596246195) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 39 | dynamic island app | 1148 | free | 0 | 0 | 2022-06-07 |
 | [MyTheme - App Icons & Widgets](https://apps.apple.com/ca/app/id6443498135) | ca | Версия ≥18 мес | NO_RECENT_EVIDENCE | 39 | widget pack | 1806 | free | 0 | 0 | 2024-10-16 |
 | [Toolbox PRO - Measure Tool Box](https://apps.apple.com/au/app/id354112909) | au | Версия ≥18 мес | NO_RECENT_EVIDENCE | 40 | level tool | 635 | 5.99 AUD | 0 | 0 | 2019-12-07 |
 | [Level-](https://apps.apple.com/us/app/id498652631) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 40 | level tool | 746 | free | 0 | 0 | 2012-02-03 |
-| [Väder i Sverige](https://apps.apple.com/se/app/id567167525) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 40 | sjöväder | 793 | free | 0 | 0 | 2021-05-07 |
 | [ИМТ калькулятор](https://apps.apple.com/ru/app/id653425957) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 40 | строительный калькулятор | 735 | free | 0 | 0 | 2023-05-29 |
 | [Sky Live - 觀星預報, 天空指南](https://apps.apple.com/tw/app/id693905898) | tw | Версия ≥18 мес | NO_RECENT_EVIDENCE | 40 | 測光表 | 1868 | free | 0 | 0 | 2018-03-07 |
 | [Skyward](https://apps.apple.com/ru/app/id943273841) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 40 | калькулятор плитки | 500 | free | 0 | 0 | 2015-08-21 |
@@ -1164,11 +1164,10 @@
 | [Shot On Watermark for Photos](https://apps.apple.com/us/app/id1345946431) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 41 | photo date stamp | 903 | free | 0 | 0 | 2025-03-03 |
 | [脱出ゲーム Steakhouse](https://apps.apple.com/jp/app/id1438380787) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 41 | 犬 しつけ | 6624 | free | 0 | 0 | 2018-10-16 |
 | [JotNot Scanner App Pro](https://apps.apple.com/gb/app/id307868751) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 42 | obd2 scanner | 1788 | 6.99 GBP | 0 | 0 | 2020-12-18 |
-| [Kappboom - Cool Wallpapers](https://apps.apple.com/se/app/id342643402) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 42 | urtavlor | 1969 | free | 0 | 0 | 2023-02-03 |
+| [Kappboom - Cool Wallpapers](https://apps.apple.com/se/app/id342643402) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 42 | urtavlor | 1971 | free | 0 | 0 | 2023-02-03 |
 | [QRコードリーダー SS](https://apps.apple.com/jp/app/id992712286) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 42 | コード 検索 | 2699 | free | 0 | 0 | 2021-09-24 |
 | [Illinois DMV - IL Permit test](https://apps.apple.com/us/app/id1045357817) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 42 | permit test | 884 | free | 0 | 0 | 2020-03-03 |
 | [Tunefor Ukulele tuner &Akkorde](https://apps.apple.com/de/app/id1153333408) | de | Версия ≥18 мес | NO_RECENT_EVIDENCE | 42 | akkorde app | 714 | free | 0 | 0 | 2022-02-17 |
-| [Arono - Meals for weight loss](https://apps.apple.com/dk/app/id1248259312) | dk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 42 | kalorieberegner | 1175 | free | 0 | 0 | 2022-03-07 |
 | [Chord Progression Generator](https://apps.apple.com/us/app/id1339399661) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 42 | chord finder | 1706 | free | 0 | 0 | 2021-11-27 |
 | [Widget Box Interactive Widgets](https://apps.apple.com/gb/app/id1527561558) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 42 | widget pack | 11212 | free | 0 | 0 | 2024-06-24 |
 | [Battery Widget & Color Widgets](https://apps.apple.com/gb/app/id1532637143) | gb | Версия ≥18 мес | NO_RECENT_EVIDENCE | 42 | home screen widgets | 555 | free | 0 | 0 | 2021-03-16 |
@@ -1193,11 +1192,13 @@
 | [KJV King James Bible Offline](https://apps.apple.com/us/app/id1372666726) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 44 | scroll the bible | 667 | free | 0 | 0 | 2018-09-03 |
 | [Mini Games: Kid Potty Training](https://apps.apple.com/ca/app/id1455275684) | ca | Версия ≥18 мес | NO_RECENT_EVIDENCE | 44 | puppy potty training | 753 | free | 0 | 0 | 2022-11-03 |
 | [Brick Builder: Spiral Roll](https://apps.apple.com/ru/app/id1516222637) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 44 | калькулятор плитки | 4733 | free | 0 | 0 | 2025-01-14 |
+| [時計 - 広告なし](https://apps.apple.com/jp/app/id1522242289) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 44 | ウィジェット 時計 | 895 | free | 0 | 0 | 2025-02-19 |
 | [Calculator XLt](https://apps.apple.com/us/app/id475788406) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 45 | laminate calculator | 573 | free | 0 | 0 | 2025-05-13 |
 | [Trade Island](https://apps.apple.com/au/app/id1031509294) | au | Версия ≥18 мес | NO_RECENT_EVIDENCE | 45 | dynamic island app | 704 | free | 0 | 0 | 2024-06-12 |
 | [Invoice Pro.](https://apps.apple.com/us/app/id1348714072) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 45 | invoice generator | 722 | free | 0 | 0 | 2020-12-29 |
 | [Piano Academy by Yokee Music](https://apps.apple.com/ru/app/id1390574671) | ru | Версия ≥18 мес | NO_RECENT_EVIDENCE | 45 | калькулятор плитки | 3201 | free | 0 | 0 | 2024-07-30 |
 | [Crash Delivery: 汽車模擬，破壞模擬器](https://apps.apple.com/hk/app/id1494327881) | hk | Версия ≥18 мес | NO_RECENT_EVIDENCE | 45 | 駕照筆試 | 808 | free | 0 | 0 | 2025-02-11 |
+| [Väder i Sverige](https://apps.apple.com/se/app/id567167525) | se | Версия ≥18 мес | NO_RECENT_EVIDENCE | 46 | sjöväder | 792 | free | 0 | 0 | 2021-05-07 |
 | [David vs Goliath - Bible Story](https://apps.apple.com/us/app/id763218550) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 46 | bible charades | 525 | free | 0 | 0 | 2024-07-17 |
 | [絵文字、ステッカー：Zmoji Me](https://apps.apple.com/jp/app/id1112879753) | jp | Версия ≥18 мес | NO_RECENT_EVIDENCE | 46 | 文字盤 アプリ | 6678 | free | 0 | 0 | 2021-07-03 |
 | [Weather: Saildrone Forecast](https://apps.apple.com/us/app/id1357833526) | us | Версия ≥18 мес | NO_RECENT_EVIDENCE | 46 | marine weather | 546 | free | 0 | 0 | 2020-11-05 |
