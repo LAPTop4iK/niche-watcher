@@ -6,21 +6,21 @@
 
 | Рост A/30д | Стояние B/30д | A→B | Приложение | Категория |
 |---|---|---|---|---|
-| +632694 | +28246 | us→au | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
-| +632694 | +58672 | us→gb | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
-| +546225 | +88278 | us→gb | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
-| +474753 | +21198 | us→au | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
-| +458521 | +21061 | us→au | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
-| +474753 | +60541 | us→gb | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
-| +441743 | +35685 | us→au | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
-| +458521 | +52745 | us→gb | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
-| +441743 | +75570 | us→gb | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
-| +260331 | +0 | us→gb | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
-| +212011 | +164 | us→gb | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
-| +212011 | +5995 | us→au | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
-| +186732 | +17243 | us→au | [Uber - Rides, Eats, Hotels](https://apps.apple.com/us/app/uber-rides-eats-hotels/id368677368?uo=4) | chart:travel |
-| +163809 | +1206 | us→nz | [Google](https://apps.apple.com/us/app/google/id284815942?uo=4) | finance_tools |
-| +163809 | +1415 | us→ie | [Google](https://apps.apple.com/us/app/google/id284815942?uo=4) | finance_tools |
+| +744386 | +56647 | us→au | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
+| +681663 | +31332 | us→au | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
+| +744386 | +119297 | us→gb | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
+| +681663 | +65206 | us→gb | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
+| +587558 | +47851 | us→au | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
+| +587558 | +90848 | us→gb | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
+| +468814 | +20911 | us→au | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
+| +455633 | +22398 | us→au | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
+| +468814 | +59743 | us→gb | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
+| +455633 | +52996 | us→gb | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
+| +260822 | +4550 | us→gb | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
+| +260822 | +21146 | us→au | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
+| +223189 | +128 | us→gb | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
+| +223189 | +6089 | us→au | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
+| +202115 | +17988 | us→au | [Uber - Rides, Eats, Hotels](https://apps.apple.com/us/app/uber-rides-eats-hotels/id368677368?uo=4) | chart:travel |
 
 ## Rank-дельты (ворвались в топ-20 выдачи)
 

@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-11T01:52:59.485841+00:00",
+  "computed_at": "2026-12-11T05:01:23.388591+00:00",
   "scope": "Current keyword-search memberships; counts before the optional title filter",
   "unit": "app×storefront, not independent users",
   "search_records": 73232,
@@ -18,8 +18,8 @@
   },
   "freshness_days": 14,
   "review_coverage": {
-    "metadata_fresh": 8969,
-    "rss_missing": 6124,
+    "metadata_fresh": 8970,
+    "rss_missing": 6125,
     "rss_usable": 2782,
     "rss_recent_capped": 30,
     "rss_with_review_versions": 2782,
@@ -27,9 +27,9 @@
     "rss_stale": 49,
     "rss_empty": 10,
     "rss_empty_unconfirmed": 4,
-    "eligible": 8969,
+    "eligible": 8970,
     "metadata_not_fresh": 0,
-    "rss_not_usable": 6187,
+    "rss_not_usable": 6188,
     "rss_error": 0,
     "rss_unknown": 0
   },
@@ -41,15 +41,15 @@
   },
   "collection": {
     "search_records": 73232,
-    "below_500_ratings": 64263,
+    "below_500_ratings": 64262,
     "strata": {
-      "500+|<12mo|free": 7760,
-      "0-49|<12mo|free": 42359,
+      "500+|<12mo|free": 7761,
+      "0-49|<12mo|free": 42358,
       "50-499|<12mo|free": 5969,
       "50-499|<12mo|paid": 225,
       "0-49|<12mo|paid": 2251,
       "500+|<12mo|paid": 162,
-      "0-49|18mo+|free": 8591,
+      "0-49|18mo+|free": 8592,
       "50-499|18mo+|free": 1289,
       "500+|18mo+|free": 771,
       "0-49|18mo+|paid": 908,
@@ -57,7 +57,7 @@
       "500+|18mo+|paid": 51,
       "50-499|12-18mo|paid": 12,
       "0-49|12-18mo|paid": 196,
-      "0-49|12-18mo|free": 2045,
+      "0-49|12-18mo|free": 2044,
       "500+|12-18mo|free": 213,
       "50-499|12-18mo|free": 285,
       "500+|12-18mo|paid": 5,
@@ -85,22 +85,22 @@
   "last_search_query_at": "2026-12-11T01:41:46Z",
   "recent_pain_timing": {
     "total": 896,
-    "after_release": 302,
-    "only_before_release": 594,
+    "after_release": 297,
+    "only_before_release": 599,
     "timing_unknown": 0,
-    "rss_before_release": 81,
-    "same_version_positive": 302,
+    "rss_before_release": 95,
+    "same_version_positive": 297,
     "version_unknown": 0
   },
   "alive_paths": {
-    "rss": 263,
-    "rss+velocity": 133,
-    "velocity": 99
+    "rss": 255,
+    "rss+velocity": 126,
+    "velocity": 108
   },
   "queue_funnel": {
     "stale": {
-      "records": 1399,
-      "apps": 1008
+      "records": 1397,
+      "apps": 1001
     },
     "search": {
       "records": 822,
