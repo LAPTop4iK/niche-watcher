@@ -1,6 +1,6 @@
 # Demand Report — свежая активность, не доказательство платежей
 
-Метод activity-v5. Пересчёт 2026-12-11T04:58:54Z. Кандидатов: 1397.
+Метод activity-v5. Пересчёт 2026-12-11T05:31:44Z. Кандидатов: 1397.
 
 ALIVE: 489 · WEAK: 180 · UNKNOWN: 61 · NO_RECENT_EVIDENCE: 667
 
@@ -33,7 +33,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [Hours Tracker: Time Calculator](https://apps.apple.com/us/app/id1468092377) | 85,746 | +1036.6 | 2026-12-05T22:51:39+00:00 | 49 |
 | jp | [発車オーライネット](https://apps.apple.com/jp/app/id1485356461) | 16,878 | +521.5 | 2026-12-03T11:05:32+00:00 | 49 |
 | jp | [着信音 - 着信音メーカー · 着信音作成](https://apps.apple.com/jp/app/id1450585366) | 185,576 | +2125.2 | 2026-12-02T05:54:08+00:00 | 47 |
-| tw | [Gboard - Google 鍵盤](https://apps.apple.com/tw/app/id1091700242) | 10,148 | +78.9 | 2026-12-03T14:33:44+00:00 | 46 |
+| tw | [Gboard - Google 鍵盤](https://apps.apple.com/tw/app/id1091700242) | 10,148 | +78.9 | 2026-12-03T14:33:44+00:00 | 45 |
 | dk | [My Love - Relationship Counter](https://apps.apple.com/dk/app/id409609608) | 6,605 | +179.6 | 2026-12-03T15:03:25+00:00 | 44 |
 | us | [Jamzone - Sing & Play Along](https://apps.apple.com/us/app/id998972770) | 10,072 | +363.7 | 2026-12-04T00:18:16+00:00 | 44 |
 | ch | [My Love - Beziehungsrechner](https://apps.apple.com/ch/app/id409609608) | 27,926 | +451.3 | 2026-12-02T08:35:30+00:00 | 42 |
