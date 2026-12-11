@@ -1,4 +1,4 @@
-# Очередь исследования — 2026-12-10
+# Очередь исследования — 2026-12-11
 
 Порядок по числу кандидатов со свежей активностью, затем слабых сигналов. Это не вероятность успеха и не рейтинг доходности. n — приложения в выдаче, а не случайная выборка рынка. Старые данные и ошибки наблюдений сохранены как неизвестные. «Новые в базе» не считаются новыми конкурентами. Страны не сравниваются по выдуманному LTV.
 
@@ -10,16 +10,16 @@
 | diy_home | us | 253 | 29 | 11 | 4 | 14 | 0 | 2 |
 | photo_video_utils | us | 234 | 19 | 10 | 2 | 7 | 0 | 4 |
 | music_practice | us | 164 | 15 | 10 | 0 | 5 | 0 | 0 |
-| religious | sa | 306 | 17 | 9 | 4 | 4 | 0 | 4 |
+| religious | sa | 309 | 16 | 7 | 4 | 5 | 0 | 4 |
 | driving_ed | us | 195 | 13 | 7 | 2 | 4 | 0 | 0 |
 | logistics_freight | us | 238 | 11 | 7 | 0 | 4 | 0 | 0 |
 | music_practice | jp | 172 | 14 | 6 | 3 | 5 | 0 | 6 |
 | auto | us | 316 | 17 | 6 | 1 | 10 | 0 | 1 |
 | garden | us | 215 | 12 | 6 | 1 | 5 | 0 | 1 |
-| religious | ae | 301 | 11 | 6 | 1 | 4 | 0 | 0 |
 | trades_pro | us | 265 | 13 | 6 | 1 | 6 | 0 | 0 |
 | travel_utils | us | 236 | 10 | 6 | 1 | 3 | 0 | 0 |
 | construction | us | 251 | 12 | 5 | 2 | 5 | 0 | 0 |
+| religious | ae | 315 | 10 | 4 | 1 | 5 | 0 | 0 |
 | pet_care | us | 213 | 8 | 4 | 0 | 4 | 0 | 0 |
 | books_media | ru | 73 | 21 | 3 | 3 | 14 | 1 | 1 |
 | diy_home | gb | 272 | 15 | 3 | 1 | 11 | 0 | 2 |
@@ -39,7 +39,7 @@
 | finance_tools | tw | 134 | 4 | 2 | 1 | 1 | 0 | 1 |
 | music_practice | de | 113 | 8 | 2 | 1 | 5 | 0 | 1 |
 | religious | au | 527 | 3 | 2 | 1 | 0 | 0 | 1 |
-| ai_identifiers | hk | 95 | 4 | 2 | 0 | 2 | 0 | 0 |
+| ai_identifiers | hk | 94 | 4 | 2 | 0 | 2 | 0 | 0 |
 | auto | ca | 304 | 5 | 2 | 0 | 2 | 1 | 2 |
 | auto | jp | 184 | 2 | 2 | 0 | 0 | 0 | 3 |
 | auto | tw | 134 | 2 | 2 | 0 | 0 | 0 | 1 |
@@ -47,6 +47,7 @@
 | boardgames | jp | 95 | 3 | 2 | 0 | 1 | 0 | 1 |
 | cooking | tw | 62 | 2 | 2 | 0 | 0 | 0 | 0 |
 | cooking | us | 275 | 5 | 2 | 0 | 3 | 0 | 0 |
+| driving_ed | il | 66 | 4 | 2 | 0 | 2 | 0 | 1 |
 | finance_tools | fr | 143 | 4 | 2 | 0 | 2 | 0 | 0 |
 | fitness_calc | jp | 139 | 4 | 2 | 0 | 2 | 0 | 0 |
 | fitness_calc | ru | 50 | 6 | 2 | 0 | 4 | 0 | 0 |
@@ -68,12 +69,12 @@
 | aviation_marine | gb | 251 | 4 | 1 | 1 | 2 | 0 | 0 |
 | diy_home | de | 74 | 3 | 1 | 1 | 1 | 0 | 0 |
 | driving_ed | fr | 77 | 5 | 1 | 1 | 3 | 0 | 0 |
-| finance_tools | ae | 190 | 2 | 1 | 1 | 0 | 0 | 0 |
+| driving_ed | sa | 79 | 7 | 1 | 1 | 5 | 0 | 3 |
 | hunting_fishing | nz | 153 | 2 | 1 | 1 | 0 | 0 | 0 |
 | widgets_watch | ca | 205 | 13 | 1 | 1 | 11 | 0 | 3 |
 | ai_identifiers | tw | 92 | 3 | 1 | 0 | 2 | 0 | 0 |
 | ai_tools | gb | 254 | 2 | 1 | 0 | 1 | 0 | 2 |
-| ai_tools | hk | 85 | 1 | 1 | 0 | 0 | 0 | 1 |
+| ai_tools | hk | 86 | 1 | 1 | 0 | 0 | 0 | 1 |
 | ai_tools | jp | 90 | 2 | 1 | 0 | 1 | 0 | 0 |
 | ai_tools | ru | 87 | 1 | 1 | 0 | 0 | 0 | 1 |
 | ai_tools | sg | 229 | 1 | 1 | 0 | 0 | 0 | 1 |
@@ -88,13 +89,11 @@
 | driving_ed | at | 73 | 1 | 1 | 0 | 0 | 0 | 1 |
 | driving_ed | de | 72 | 2 | 1 | 0 | 1 | 0 | 1 |
 | driving_ed | ie | 182 | 1 | 1 | 0 | 0 | 0 | 0 |
-| driving_ed | il | 66 | 4 | 1 | 0 | 3 | 0 | 1 |
 | driving_ed | no | 63 | 2 | 1 | 0 | 1 | 0 | 0 |
-| driving_ed | sa | 79 | 4 | 1 | 0 | 3 | 0 | 3 |
 | finance_tools | au | 322 | 2 | 1 | 0 | 1 | 0 | 1 |
-| finance_tools | hk | 131 | 1 | 1 | 0 | 0 | 0 | 0 |
+| finance_tools | hk | 133 | 1 | 1 | 0 | 0 | 0 | 0 |
 | finance_tools | nz | 323 | 2 | 1 | 0 | 1 | 0 | 0 |
-| finance_tools | sa | 184 | 9 | 1 | 0 | 8 | 0 | 1 |
+| finance_tools | sa | 184 | 6 | 1 | 0 | 5 | 0 | 1 |
 | fitness_calc | fr | 97 | 2 | 1 | 0 | 1 | 0 | 0 |
 | fitness_calc | kr | 94 | 2 | 1 | 0 | 1 | 0 | 0 |
 | hunting_fishing | ca | 158 | 1 | 1 | 0 | 0 | 0 | 0 |
@@ -104,3 +103,4 @@
 | logistics_freight | jp | 61 | 1 | 1 | 0 | 0 | 0 | 0 |
 | logistics_freight | no | 93 | 1 | 1 | 0 | 0 | 0 | 1 |
 | music_practice | at | 116 | 1 | 1 | 0 | 0 | 0 | 0 |
+| music_practice | gb | 165 | 6 | 1 | 0 | 5 | 0 | 1 |

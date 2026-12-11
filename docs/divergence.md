@@ -1,4 +1,4 @@
-# Divergence — 2026-12-10
+# Divergence — 2026-12-11
 
 Разница прироста оценок между странами — наблюдение, не доказательство свободного рынка или миграции спроса. Окна могут различаться, страны имеют разный размер. Rank — позиция в ответе iTunes API, не проверенная позиция на устройстве. Baseline одного запроса — не менее 7 дней назад.
 
@@ -26,18 +26,18 @@
 
 | Гео | Запрос | Было | Стало | Приложение |
 |---|---|---|---|---|
-| hk | 寵物健康紀錄 | 50 | **6** | [寵物健康紀錄・毛孩護照：Cat-a-log](https://apps.apple.com/hk/app/id6792299436) |
 | no | surdeig | 46 | **3** | [Loafy: Sourdough Bread Baking](https://apps.apple.com/no/app/id6804445252) |
+| hk | 錶面 | 47 | **4** | [MoodyWatch：手錶壓力檢測HRV情緒&自訂錶盤錶面](https://apps.apple.com/hk/app/id6739497170) |
 | dk | skatteberegner | 48 | **5** | [SnapSeek - AI Search Assistant](https://apps.apple.com/dk/app/id6453469526) |
 | ch | tier impfpass | 48 | **5** | [MeinTier - Alles für dein Tier](https://apps.apple.com/ch/app/id6783693263) |
-| ae | قائمة السفر | 48 | **5** | [Travel Packing List - PackMate](https://apps.apple.com/ae/app/id6554002570) |
+| ae | تحويل الصوت إلى نص | 46 | **4** | [TurboNote - AI Note Taker](https://apps.apple.com/ae/app/id6711335948) |
 | tw | 卡路里計算 | 45 | **4** | [C for Calories: AI卡路里計算](https://apps.apple.com/tw/app/id6806415270) |
 | jp | コンクリート計算 | 47 | **6** | [現場計算：コンクリート・石膏ボード](https://apps.apple.com/jp/app/id6786003871) |
-| hk | 寵物健康紀錄 | 48 | **7** | [寵物小本 - 寵物健康紀錄與提醒通知](https://apps.apple.com/hk/app/id6825619717) |
 | ca | wire size calculator | 47 | **7** | [Cable Size & Ampacity Calc](https://apps.apple.com/ca/app/id6796341481) |
 | at | spielstand zähler | 42 | **2** | [Scoreboard: Punkte Zählen](https://apps.apple.com/at/app/id6755425997) |
 | tw | 材積計算 | 42 | **3** | [丸太材積量計算｜林業・原木市場](https://apps.apple.com/tw/app/id6760242278) |
 | ca | watch face app | 44 | **5** | [MyWatch: Luxury Watch Faces](https://apps.apple.com/ca/app/id6448757539) |
 | tw | 駕照筆試 | 48 | **10** | [汽機車題庫・3D路考場考模擬](https://apps.apple.com/tw/app/id6825654024) |
 | ie | embroidery app | 44 | **6** | [Embroidery Lettering](https://apps.apple.com/ie/app/id6475402657) |
+| hk | 餵奶記錄 | 47 | **9** | [Feeding Tracker: Nursing Log](https://apps.apple.com/hk/app/id6759208617) |
 | fi | sähkö laskuri | 47 | **9** | [Burnout: Quit Smoking & Vaping](https://apps.apple.com/fi/app/id6802659535) |
