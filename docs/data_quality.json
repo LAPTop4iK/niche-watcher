@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-12T23:09:39.665265+00:00",
+  "computed_at": "2026-12-13T00:20:33.757667+00:00",
   "scope": "Current keyword-search memberships; counts before the optional title filter",
   "unit": "app×storefront, not independent users",
   "search_records": 73145,
@@ -35,8 +35,10 @@
   },
   "rss_throttling": {
     "window_days": 7,
-    "days": 0,
-    "stop_days": [],
+    "days": 1,
+    "stop_days": [
+      "2026-12-13"
+    ],
     "method": "Replay of the demand_check guard on stored live RSS answers; the stop itself is only logged"
   },
   "collection": {
@@ -70,14 +72,14 @@
     "checked_at_least_once": 4034,
     "rss_usable_now": 3257,
     "history": {
-      "samples": 24864,
-      "apps": 4634,
+      "samples": 24976,
+      "apps": 4636,
       "first": "2026-10-31T19:03:59Z",
-      "last": "2026-12-12T23:05:37Z",
+      "last": "2026-12-13T00:16:41Z",
       "origins": {
         "frozen-study": 5,
         "legacy-cache": 2322,
-        "live-fetch": 22537
+        "live-fetch": 22649
       }
     },
     "raw_capture": "Opt-in local archive only; complete HTTP bodies are not persisted by CI",
@@ -94,9 +96,9 @@
     "version_unknown": 0
   },
   "alive_paths": {
-    "rss": 246,
-    "rss+velocity": 120,
-    "velocity": 111
+    "rss": 247,
+    "rss+velocity": 122,
+    "velocity": 110
   },
   "queue_funnel": {
     "stale": {

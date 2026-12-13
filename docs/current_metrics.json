@@ -2,30 +2,30 @@
   "method": "activity-v5",
   "candidate_storefronts": 1384,
   "counts": {
-    "NO_RECENT_EVIDENCE": 644,
+    "NO_RECENT_EVIDENCE": 648,
     "WEAK": 175,
-    "ALIVE": 477,
-    "UNKNOWN": 88
+    "ALIVE": 479,
+    "UNKNOWN": 82
   },
   "transitions": {
-    "NO_RECENT_EVIDENCE → NO_RECENT_EVIDENCE": 621,
+    "NO_RECENT_EVIDENCE → NO_RECENT_EVIDENCE": 627,
     "WEAK → WEAK": 159,
-    "ALIVE → ALIVE": 441,
-    "ALIVE → NO_RECENT_EVIDENCE": 17,
-    "MISSING → UNKNOWN": 36,
-    "WEAK → ALIVE": 14,
-    "NO_RECENT_EVIDENCE → UNKNOWN": 24,
-    "NO_RECENT_EVIDENCE → ALIVE": 18,
-    "WEAK → UNKNOWN": 10,
+    "ALIVE → ALIVE": 445,
+    "ALIVE → NO_RECENT_EVIDENCE": 15,
+    "NO_RECENT_EVIDENCE → ALIVE": 17,
+    "MISSING → UNKNOWN": 34,
+    "NO_RECENT_EVIDENCE → UNKNOWN": 21,
     "ALIVE → UNKNOWN": 14,
+    "WEAK → ALIVE": 13,
+    "WEAK → UNKNOWN": 9,
     "ALIVE → WEAK": 16,
     "WEAK → NO_RECENT_EVIDENCE": 6,
     "UNKNOWN → UNKNOWN": 4,
     "MISSING → ALIVE": 3,
     "UNKNOWN → ALIVE": 1
   },
-  "apps": 78009,
-  "snapshots": 2137009,
+  "apps": 78013,
+  "snapshots": 2137139,
   "coverage": [
     {
       "country": "ae",
@@ -121,15 +121,15 @@
     },
     {
       "country": "us",
-      "apps": 16985
+      "apps": 16992
     }
   ],
   "history": {
     "first": "2026-10-30T16:40:07Z",
-    "last": "2026-12-12T22:53:21Z"
+    "last": "2026-12-13T00:07:48Z"
   },
-  "histories_7d": 142658,
-  "adjacent_counter_drops": 21441,
+  "histories_7d": 142676,
+  "adjacent_counter_drops": 21447,
   "research_lanes": {
     "recent_pain": 47,
     "stale": 1384
@@ -147,21 +147,21 @@
       "rss_usable": 814,
       "any_complaint": 587,
       "complaint_records": 41,
-      "lost_to_stale_rss": 290
+      "lost_to_stale_rss": 289
     },
     "links": {
-      "eligible": 126,
-      "rss_usable": 23,
-      "any_complaint": 16,
+      "eligible": 147,
+      "rss_usable": 28,
+      "any_complaint": 21,
       "complaint_records": 1,
       "lost_to_stale_rss": 2
     },
     "all": {
-      "eligible": 24946,
+      "eligible": 24949,
       "rss_usable": 2378,
       "any_complaint": 1208,
       "complaint_records": 47,
-      "lost_to_stale_rss": 302
+      "lost_to_stale_rss": 301
     },
     "pain_timing": {
       "total": 921,
