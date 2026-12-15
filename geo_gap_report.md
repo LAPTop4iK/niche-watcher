@@ -6,11 +6,11 @@
 
 | Категория | Запрос | Lang | Лидер | Оценок | Масштаб рынка лидера | Малый счётчик топ-10 (страна, оценок, масштаб) |
 |---|---|---|---|---:|---:|---|
-| diy_home | paint calculator | en | [Colour by Number: Paint Games](https://apps.apple.com/au/app/id1317978215) [au] | 140,993 | 9730 | sg (0, 3832) |
-| auto | mileage log | en | [MileIQ: Mileage Tracker & Log](https://apps.apple.com/us/app/id578830929) [us] | 117,433 | 230622 | sg (41, 3832) |
-| diy_home | wallpaper calculator | en | [Anime Wallpaper - Live Engine](https://apps.apple.com/us/app/id1437287799) [us] | 84,201 | 230622 | sg (7, 3832) |
-| fitness_calc | pace calculator | en | [Pacer Pedometer: Step Counter](https://apps.apple.com/gb/app/id600446812) [gb] | 57,758 | 22844 | nz (29, 1559), ie (41, 533), ca (169, 14197) |
-| logistics_freight | load board | en | [RXO Drive: Free Load Board](https://apps.apple.com/us/app/id1268107798) [us] | 18,249 | 230622 | au (16, 9730) |
-| religious | rosary counter | en | [Daily Holy Rosary Prayer App](https://apps.apple.com/us/app/id1085163534) [us] | 12,642 | 230622 | sg (33, 3832) |
-| pet_care | pet health tracker | en | [Thrive Pet Healthcare](https://apps.apple.com/us/app/id1481473756) [us] | 12,166 | 230622 | au (161, 9730) |
-| trades_pro | electrical code calculator | en | [Electrical Code-A-Day](https://apps.apple.com/us/app/id934222651) [us] | 9,374 | 230622 | sg (2, 3832) |
+| diy_home | paint calculator | en | [Colour by Number: Paint Games](https://apps.apple.com/au/app/id1317978215) [au] | 141,085 | 9731 | sg (0, 3832) |
+| auto | mileage log | en | [MileIQ: Mileage Tracker & Log](https://apps.apple.com/us/app/id578830929) [us] | 117,464 | 230652 | sg (41, 3832) |
+| diy_home | wallpaper calculator | en | [Anime Wallpaper - Live Engine](https://apps.apple.com/us/app/id1437287799) [us] | 84,213 | 230652 | sg (7, 3832) |
+| fitness_calc | pace calculator | en | [Pacer Pedometer: Step Counter](https://apps.apple.com/gb/app/id600446812) [gb] | 57,774 | 22848 | nz (29, 1559), ie (41, 533), ca (169, 13694) |
+| driving_ed | permit test | en | [DMV: Practice Test 2026 Permit](https://apps.apple.com/us/app/id1215870281) [us] | 30,655 | 230652 | au (48, 9731) |
+| religious | rosary counter | en | [Daily Holy Rosary Prayer App](https://apps.apple.com/us/app/id1085163534) [us] | 12,645 | 230652 | sg (33, 3832) |
+| boardgames | life counter | en | [MTG Life Counter App: Lotus](https://apps.apple.com/us/app/id1498057193) [us] | 12,061 | 230652 | gb (260, 22848) |
+| trades_pro | electrical code calculator | en | [Electrical Code-A-Day](https://apps.apple.com/us/app/id934222651) [us] | 9,375 | 230652 | sg (2, 3832) |
