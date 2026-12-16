@@ -1,30 +1,30 @@
 {
   "method": "activity-v5",
-  "candidate_storefronts": 1383,
+  "candidate_storefronts": 1377,
   "counts": {
-    "NO_RECENT_EVIDENCE": 644,
-    "WEAK": 184,
-    "ALIVE": 473,
+    "NO_RECENT_EVIDENCE": 640,
+    "WEAK": 183,
+    "ALIVE": 472,
     "UNKNOWN": 82
   },
   "transitions": {
-    "NO_RECENT_EVIDENCE → NO_RECENT_EVIDENCE": 626,
+    "NO_RECENT_EVIDENCE → NO_RECENT_EVIDENCE": 622,
     "WEAK → WEAK": 167,
     "ALIVE → ALIVE": 444,
     "ALIVE → NO_RECENT_EVIDENCE": 11,
     "MISSING → UNKNOWN": 38,
-    "NO_RECENT_EVIDENCE → ALIVE": 16,
+    "NO_RECENT_EVIDENCE → ALIVE": 15,
     "NO_RECENT_EVIDENCE → UNKNOWN": 19,
     "ALIVE → UNKNOWN": 12,
     "WEAK → ALIVE": 10,
     "WEAK → UNKNOWN": 9,
-    "ALIVE → WEAK": 17,
+    "ALIVE → WEAK": 16,
     "WEAK → NO_RECENT_EVIDENCE": 7,
     "UNKNOWN → UNKNOWN": 4,
     "MISSING → ALIVE": 3
   },
-  "apps": 78643,
-  "snapshots": 2244222,
+  "apps": 78885,
+  "snapshots": 2255715,
   "coverage": [
     {
       "country": "ae",
@@ -32,7 +32,7 @@
     },
     {
       "country": "at",
-      "apps": 3551
+      "apps": 3806
     },
     {
       "country": "au",
@@ -44,7 +44,7 @@
     },
     {
       "country": "ch",
-      "apps": 10975
+      "apps": 11180
     },
     {
       "country": "de",
@@ -56,11 +56,11 @@
     },
     {
       "country": "fi",
-      "apps": 4575
+      "apps": 4724
     },
     {
       "country": "fr",
-      "apps": 6049
+      "apps": 6245
     },
     {
       "country": "gb",
@@ -88,7 +88,7 @@
     },
     {
       "country": "nl",
-      "apps": 5282
+      "apps": 5452
     },
     {
       "country": "no",
@@ -125,28 +125,28 @@
   ],
   "history": {
     "first": "2026-10-30T16:40:07Z",
-    "last": "2026-12-16T03:00:46Z"
+    "last": "2026-12-16T03:57:22Z"
   },
-  "histories_7d": 143859,
-  "adjacent_counter_drops": 22448,
+  "histories_7d": 144619,
+  "adjacent_counter_drops": 22497,
   "research_lanes": {
-    "recent_pain": 47,
-    "stale": 1383
+    "recent_pain": 46,
+    "stale": 1377
   },
   "recent_version_review_coverage": {
     "search": {
-      "eligible": 8066,
-      "rss_usable": 2103,
-      "any_complaint": 966,
+      "eligible": 8009,
+      "rss_usable": 2117,
+      "any_complaint": 973,
       "complaint_records": 11,
       "lost_to_stale_rss": 3
     },
     "charts": {
       "eligible": 18748,
-      "rss_usable": 879,
-      "any_complaint": 636,
-      "complaint_records": 42,
-      "lost_to_stale_rss": 287
+      "rss_usable": 864,
+      "any_complaint": 625,
+      "complaint_records": 41,
+      "lost_to_stale_rss": 303
     },
     "links": {
       "eligible": 147,
@@ -156,19 +156,19 @@
       "lost_to_stale_rss": 1
     },
     "all": {
-      "eligible": 24934,
-      "rss_usable": 2511,
-      "any_complaint": 1285,
-      "complaint_records": 47,
-      "lost_to_stale_rss": 290
+      "eligible": 24887,
+      "rss_usable": 2510,
+      "any_complaint": 1282,
+      "complaint_records": 46,
+      "lost_to_stale_rss": 306
     },
     "pain_timing": {
-      "total": 966,
-      "after_release": 299,
-      "only_before_release": 667,
+      "total": 973,
+      "after_release": 300,
+      "only_before_release": 673,
       "timing_unknown": 0,
-      "rss_before_release": 157,
-      "same_version_positive": 299,
+      "rss_before_release": 163,
+      "same_version_positive": 300,
       "version_unknown": 0
     }
   }

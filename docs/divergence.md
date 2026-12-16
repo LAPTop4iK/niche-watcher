@@ -30,14 +30,14 @@
 | no | surdeig | 46 | **3** | [Loafy: Sourdough Bread Baking](https://apps.apple.com/no/app/id6804445252) |
 | hk | 錶面 | 47 | **4** | [MoodyWatch：手錶壓力檢測HRV情緒&自訂錶盤錶面](https://apps.apple.com/hk/app/id6739497170) |
 | dk | skatteberegner | 48 | **5** | [SnapSeek - AI Search Assistant](https://apps.apple.com/dk/app/id6453469526) |
-| ch | tier impfpass | 48 | **5** | [MeinTier - Alles für dein Tier](https://apps.apple.com/ch/app/id6783693263) |
 | au | construction calculator | 45 | **3** | [Kerfy: Construction Calculator](https://apps.apple.com/au/app/id6833072764) |
 | ae | تحويل الصوت إلى نص | 46 | **4** | [TurboNote - AI Note Taker](https://apps.apple.com/ae/app/id6711335948) |
 | tw | 交通標誌 | 44 | **3** | [交通標誌測驗](https://apps.apple.com/tw/app/id1397508003) |
-| at | spielstand zähler | 42 | **2** | [Scoreboard: Punkte Zählen](https://apps.apple.com/at/app/id6755425997) |
+| ch | rezept umrechnen | 42 | **3** | [FryFox: Airfryer Rezepte](https://apps.apple.com/ch/app/id6843386194) |
 | ie | embroidery app | 44 | **6** | [Embroidery Lettering](https://apps.apple.com/ie/app/id6475402657) |
 | hk | 餵奶記錄 | 47 | **9** | [Feeding Tracker: Nursing Log](https://apps.apple.com/hk/app/id6759208617) |
 | gb | pet health tracker | 40 | **2** | [PetVitality Pet Health Tracker](https://apps.apple.com/gb/app/id6479165973) |
-| fi | sähkö laskuri | 47 | **9** | [Burnout: Quit Smoking & Vaping](https://apps.apple.com/fi/app/id6802659535) |
+| ch | auto kosten | 46 | **8** | [FuelUp – Autokosten](https://apps.apple.com/ch/app/id1552063185) |
 | us | crochet pattern app | 46 | **9** | [Tinnkle: Crochet Patterns](https://apps.apple.com/us/app/id6797259817) |
 | ru | виджеты на экран | 47 | **10** | [Reskin: темы, виджеты, иконки](https://apps.apple.com/ru/app/id6502337796) |
+| nz | stair calculator | 47 | **10** | [Stair Calculator - Rise & Run](https://apps.apple.com/nz/app/id6840248377) |
