@@ -17,16 +17,17 @@
 | +455633 | +22398 | us→au | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
 | +455633 | +52996 | us→gb | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
 | +260822 | +4550 | us→gb | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
-| +253996 | +11224 | us→au | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
+| +262141 | +11868 | us→au | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
 | +260822 | +21146 | us→au | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
-| +253996 | +27648 | us→ca | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
-| +253996 | +29679 | us→gb | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
+| +262141 | +25487 | us→ca | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
+| +262141 | +30028 | us→gb | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
 
 ## Rank-дельты (ворвались в топ-20 выдачи)
 
 | Гео | Запрос | Было | Стало | Приложение |
 |---|---|---|---|---|
 | ca | audiobook player | 47 | **2** | [Smart AudioBook Player](https://apps.apple.com/ca/app/id6838705624) |
+| jp | 電気工事 計算 | 48 | **4** | [AI電気工事士 二種｜予想問題とコーチ](https://apps.apple.com/jp/app/id6811410419) |
 | no | surdeig | 46 | **3** | [Loafy: Sourdough Bread Baking](https://apps.apple.com/no/app/id6804445252) |
 | hk | 錶面 | 47 | **4** | [MoodyWatch：手錶壓力檢測HRV情緒&自訂錶盤錶面](https://apps.apple.com/hk/app/id6739497170) |
 | dk | skatteberegner | 48 | **5** | [SnapSeek - AI Search Assistant](https://apps.apple.com/dk/app/id6453469526) |
@@ -38,6 +39,5 @@
 | hk | 餵奶記錄 | 47 | **9** | [Feeding Tracker: Nursing Log](https://apps.apple.com/hk/app/id6759208617) |
 | gb | pet health tracker | 40 | **2** | [PetVitality Pet Health Tracker](https://apps.apple.com/gb/app/id6479165973) |
 | ch | auto kosten | 46 | **8** | [FuelUp – Autokosten](https://apps.apple.com/ch/app/id1552063185) |
-| us | crochet pattern app | 46 | **9** | [Tinnkle: Crochet Patterns](https://apps.apple.com/us/app/id6797259817) |
-| ru | виджеты на экран | 47 | **10** | [Reskin: темы, виджеты, иконки](https://apps.apple.com/ru/app/id6502337796) |
-| nz | stair calculator | 47 | **10** | [Stair Calculator - Rise & Run](https://apps.apple.com/nz/app/id6840248377) |
+| ca | knitting pattern | 44 | **6** | [Ravelry: Knitting Patterns](https://apps.apple.com/ca/app/id6839220947) |
+| tw | 材積計算 | 40 | **3** | [丸太材積量計算｜林業・原木市場](https://apps.apple.com/tw/app/id6760242278) |
