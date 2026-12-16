@@ -28,14 +28,14 @@
 |---|---|---|---|---|
 | ca | audiobook player | 47 | **2** | [Smart AudioBook Player](https://apps.apple.com/ca/app/id6838705624) |
 | jp | 電気工事 計算 | 48 | **4** | [AI電気工事士 二種｜予想問題とコーチ](https://apps.apple.com/jp/app/id6811410419) |
-| no | surdeig | 46 | **3** | [Loafy: Sourdough Bread Baking](https://apps.apple.com/no/app/id6804445252) |
 | hk | 錶面 | 47 | **4** | [MoodyWatch：手錶壓力檢測HRV情緒&自訂錶盤錶面](https://apps.apple.com/hk/app/id6739497170) |
 | dk | skatteberegner | 48 | **5** | [SnapSeek - AI Search Assistant](https://apps.apple.com/dk/app/id6453469526) |
+| no | surdeig | 46 | **4** | [Loafy: Sourdough Bread Baking](https://apps.apple.com/no/app/id6804445252) |
 | au | construction calculator | 45 | **3** | [Kerfy: Construction Calculator](https://apps.apple.com/au/app/id6833072764) |
 | ae | تحويل الصوت إلى نص | 46 | **4** | [TurboNote - AI Note Taker](https://apps.apple.com/ae/app/id6711335948) |
 | tw | 交通標誌 | 44 | **3** | [交通標誌測驗](https://apps.apple.com/tw/app/id1397508003) |
+| ie | stud finder | 50 | **11** | [Stud Finder - Wall Scanner](https://apps.apple.com/ie/app/id1624934793) |
 | ch | rezept umrechnen | 42 | **3** | [FryFox: Airfryer Rezepte](https://apps.apple.com/ch/app/id6843386194) |
-| ie | embroidery app | 44 | **6** | [Embroidery Lettering](https://apps.apple.com/ie/app/id6475402657) |
 | hk | 餵奶記錄 | 47 | **9** | [Feeding Tracker: Nursing Log](https://apps.apple.com/hk/app/id6759208617) |
 | gb | pet health tracker | 40 | **2** | [PetVitality Pet Health Tracker](https://apps.apple.com/gb/app/id6479165973) |
 | ch | auto kosten | 46 | **8** | [FuelUp – Autokosten](https://apps.apple.com/ch/app/id1552063185) |
