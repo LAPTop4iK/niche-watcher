@@ -1,4 +1,4 @@
-# Divergence — 2026-12-16
+# Divergence — 2026-12-17
 
 Разница прироста оценок между странами — наблюдение, не доказательство свободного рынка или миграции спроса. Окна могут различаться, страны имеют разный размер. Rank — позиция в ответе iTunes API, не проверенная позиция на устройстве. Baseline одного запроса — не менее 7 дней назад.
 
@@ -17,27 +17,27 @@
 | +455633 | +22398 | us→au | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
 | +455633 | +52996 | us→gb | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
 | +260822 | +4550 | us→gb | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
-| +262141 | +11868 | us→au | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
+| +268551 | +12639 | us→au | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
 | +260822 | +21146 | us→au | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
-| +262141 | +25487 | us→ca | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
-| +262141 | +30028 | us→gb | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
+| +268551 | +29264 | us→ca | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
+| +268551 | +30742 | us→gb | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
 
 ## Rank-дельты (ворвались в топ-20 выдачи)
 
 | Гео | Запрос | Было | Стало | Приложение |
 |---|---|---|---|---|
-| ca | audiobook player | 47 | **2** | [Smart AudioBook Player](https://apps.apple.com/ca/app/id6838705624) |
-| jp | 電気工事 計算 | 48 | **4** | [AI電気工事士 二種｜予想問題とコーチ](https://apps.apple.com/jp/app/id6811410419) |
 | hk | 錶面 | 47 | **4** | [MoodyWatch：手錶壓力檢測HRV情緒&自訂錶盤錶面](https://apps.apple.com/hk/app/id6739497170) |
+| gb | barometer fishing | 48 | **5** | [FishMeteo–Sea Fishing Forecast](https://apps.apple.com/gb/app/id6642685585) |
 | dk | skatteberegner | 48 | **5** | [SnapSeek - AI Search Assistant](https://apps.apple.com/dk/app/id6453469526) |
 | no | surdeig | 46 | **4** | [Loafy: Sourdough Bread Baking](https://apps.apple.com/no/app/id6804445252) |
-| au | construction calculator | 45 | **3** | [Kerfy: Construction Calculator](https://apps.apple.com/au/app/id6833072764) |
+| jp | 電気工事 計算 | 46 | **4** | [AI電気工事士 二種｜予想問題とコーチ](https://apps.apple.com/jp/app/id6811410419) |
+| ca | audiobook player | 44 | **2** | [Smart AudioBook Player](https://apps.apple.com/ca/app/id6838705624) |
 | ae | تحويل الصوت إلى نص | 46 | **4** | [TurboNote - AI Note Taker](https://apps.apple.com/ae/app/id6711335948) |
-| tw | 交通標誌 | 44 | **3** | [交通標誌測驗](https://apps.apple.com/tw/app/id1397508003) |
+| jp | 車 費用 | 49 | **8** | [Garage: 車の管理・メンテナンス記録](https://apps.apple.com/jp/app/id6811359298) |
+| us | tire size calculator | 46 | **6** | [Tire Size Calculator & Gearing](https://apps.apple.com/us/app/id6840996071) |
+| us | recipe scaler | 41 | **2** | [ChefScale: Recipe Scaling](https://apps.apple.com/us/app/id6759728525) |
+| jp | 電気工事 計算 | 47 | **8** | [第一種電気工事士 2027年度上期 予想問題付き過去問集](https://apps.apple.com/jp/app/id6825296265) |
 | ie | stud finder | 50 | **11** | [Stud Finder - Wall Scanner](https://apps.apple.com/ie/app/id1624934793) |
 | ch | rezept umrechnen | 42 | **3** | [FryFox: Airfryer Rezepte](https://apps.apple.com/ch/app/id6843386194) |
 | hk | 餵奶記錄 | 47 | **9** | [Feeding Tracker: Nursing Log](https://apps.apple.com/hk/app/id6759208617) |
-| gb | pet health tracker | 40 | **2** | [PetVitality Pet Health Tracker](https://apps.apple.com/gb/app/id6479165973) |
-| ch | auto kosten | 46 | **8** | [FuelUp – Autokosten](https://apps.apple.com/ch/app/id1552063185) |
-| ca | knitting pattern | 44 | **6** | [Ravelry: Knitting Patterns](https://apps.apple.com/ca/app/id6839220947) |
-| tw | 材積計算 | 40 | **3** | [丸太材積量計算｜林業・原木市場](https://apps.apple.com/tw/app/id6760242278) |
+| de | stricken app | 46 | **8** | [Knit Mi One](https://apps.apple.com/de/app/id6828423478) |
