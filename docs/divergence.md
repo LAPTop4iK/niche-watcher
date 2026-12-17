@@ -6,21 +6,21 @@
 
 | Рост A/30д | Стояние B/30д | A→B | Приложение | Категория |
 |---|---|---|---|---|
-| +744386 | +56647 | us→au | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
-| +681663 | +31332 | us→au | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
-| +744386 | +119297 | us→gb | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
-| +587558 | +47851 | us→au | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
-| +517248 | +20118 | us→au | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
-| +587558 | +90848 | us→gb | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
-| +517248 | +54533 | us→gb | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
-| +517248 | +63461 | us→ca | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
-| +455633 | +22398 | us→au | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
-| +455633 | +52996 | us→gb | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
-| +260822 | +4550 | us→gb | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
-| +268551 | +12639 | us→au | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
-| +260822 | +21146 | us→au | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
-| +268551 | +29264 | us→ca | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
-| +268551 | +30742 | us→gb | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
+| +902809 | +103696 | us→gb | [ChatGPT](https://apps.apple.com/us/app/chatgpt/id6448311069?uo=4) | chart:productivity |
+| +794404 | +62313 | us→au | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
+| +794404 | +122604 | us→gb | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
+| +648480 | +31623 | us→au | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
+| +648480 | +65898 | us→gb | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
+| +588754 | +19975 | us→au | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | chart:productivity |
+| +588754 | +54346 | us→gb | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | chart:productivity |
+| +587767 | +86768 | us→gb | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
+| +436893 | +23274 | us→au | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
+| +436893 | +52831 | us→gb | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
+| +258140 | +4467 | us→gb | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
+| +264112 | +12415 | us→au | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
+| +235415 | +132 | us→gb | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
+| +264112 | +29264 | us→ca | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
+| +264112 | +30217 | us→gb | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
 
 ## Rank-дельты (ворвались в топ-20 выдачи)
 
