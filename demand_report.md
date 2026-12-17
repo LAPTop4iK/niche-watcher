@@ -1,15 +1,15 @@
 # Demand Report — свежая активность, не доказательство платежей
 
-Метод activity-v5. Пересчёт 2026-12-17T14:01:00Z. Кандидатов: 1403.
+Метод activity-v5. Пересчёт 2026-12-17T15:24:04Z. Кандидатов: 1405.
 
-ALIVE: 469 · WEAK: 186 · UNKNOWN: 85 · NO_RECENT_EVIDENCE: 663
+ALIVE: 473 · WEAK: 185 · UNKNOWN: 85 · NO_RECENT_EVIDENCE: 662
 
 ALIVE: ≥2 свежих письменных отзыва за 90 дней либо прирост оценок сверх шума счётчика за ≥7 дней в одной стране. Пути разной чувствительности: сравнивать периоды только внутри одного. Это эвристика для исследования. NO_RECENT_EVIDENCE означает отсутствие свежего сигнала у приложения, а не смерть ниши. Ошибки и пустой RSS = UNKNOWN.
 
 RSS ограничен 5 страницами по 50 отзывов: R90 — нижняя граница; ни отзывы, ни возраст версии не подтверждают выручку, поломку продукта или возможность перехватить пользователей.
 
 
-## Есть свежая активность (469)
+## Есть свежая активность (473)
 
 | Гео | Приложение | Оценок | Vel/30д | Посл. отзыв | R90 ≥ |
 |---|---|---|---|---|---|
@@ -18,14 +18,14 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | de | [My Love - Beziehungsrechner](https://apps.apple.com/de/app/id409609608) | 338,120 | +6594.5 | 2026-12-11T10:39:10+00:00 | 200 |
 | us | [My Love - Relationship Counter](https://apps.apple.com/us/app/id409609608) | 1,119,933 | +38911.4 | 2026-12-11T11:50:07+00:00 | 200 |
 | jp | [近所の出会い秘密の出会い 即会い 出会い探しはリアトーク](https://apps.apple.com/jp/app/id1246056249) | 74,331 | +0.0 | 2026-12-04T02:27:12+00:00 | 156 |
+| sa | [القرآن الكريم كاملا دون انترنت](https://apps.apple.com/sa/app/id1164088669) | 23,447 | +237.7 | 2026-12-15T21:28:32+00:00 | 102 |
 | ru | [Контакт - клиент для ВК](https://apps.apple.com/ru/app/id1090754155) | 7,326 | — | 2026-12-04T05:01:13+00:00 | 101 |
-| sa | [القرآن الكريم كاملا دون انترنت](https://apps.apple.com/sa/app/id1164088669) | 23,395 | +197.1 | 2026-12-08T11:14:25+00:00 | 92 |
 | us | [FanFiction.Net](https://apps.apple.com/us/app/id1192753879) | 1,014 | — | 2026-12-03T13:19:21+00:00 | 90 |
 | tw | [Friendships Pro](https://apps.apple.com/tw/app/id1589787910) | 3,902 | +17.5 | 2026-12-03T10:26:11+00:00 | 73 |
 | gb | [Study Bunny: Focus Timer](https://apps.apple.com/gb/app/id1478345385) | 16,067 | +460.1 | 2026-12-02T11:15:07+00:00 | 72 |
 | jp | [ソラリ - 青空文庫から本の世界へ](https://apps.apple.com/jp/app/id1207167864) | 18,447 | +236.6 | 2026-12-03T23:22:35+00:00 | 67 |
+| il | [PrayWay: Western Wall Compass](https://apps.apple.com/il/app/id1141680325) | 5,694 | +128.0 | 2026-12-14T13:07:41+00:00 | 66 |
 | tw | [MARU日文五十音特訓](https://apps.apple.com/tw/app/id1208009110) | 43,697 | +411.9 | 2026-12-03T10:58:03+00:00 | 61 |
-| il | [PrayWay: Western Wall Compass](https://apps.apple.com/il/app/id1141680325) | 5,666 | +106.0 | 2026-12-03T19:53:56+00:00 | 59 |
 | au | [My Love - Relationship Counter](https://apps.apple.com/au/app/id409609608) | 18,149 | +652.9 | 2026-12-10T14:02:47+00:00 | 57 |
 | gb | [Gboard – the Google Keyboard](https://apps.apple.com/gb/app/id1091700242) | 7,457 | — | 2026-12-01T18:09:51+00:00 | 57 |
 | gb | [ClassCharts Students](https://apps.apple.com/gb/app/id1018656220) | 2,753 | +21.9 | 2026-12-03T16:16:07+00:00 | 54 |
@@ -37,7 +37,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | dk | [My Love - Relationship Counter](https://apps.apple.com/dk/app/id409609608) | 6,605 | +179.6 | 2026-12-11T10:00:35+00:00 | 43 |
 | tw | [Gboard - Google 鍵盤](https://apps.apple.com/tw/app/id1091700242) | 10,148 | +78.9 | 2026-12-03T14:33:44+00:00 | 41 |
 | us | [Square Go](https://apps.apple.com/us/app/id1623896123) | 190,024 | +3689.6 | 2026-12-01T15:48:22+00:00 | 38 |
-| us | [Jamzone - Sing & Play Along](https://apps.apple.com/us/app/id998972770) | 10,072 | +363.7 | 2026-12-04T00:18:16+00:00 | 37 |
+| us | [Jamzone - Sing & Play Along](https://apps.apple.com/us/app/id998972770) | 10,072 | +363.7 | 2026-12-04T00:18:16+00:00 | 36 |
 | us | [Melodista Music Offline Player](https://apps.apple.com/us/app/id1293175325) | 40,177 | +253.4 | 2026-12-03T22:03:33+00:00 | 36 |
 | us | [Wallpapers・Dynamic Island](https://apps.apple.com/us/app/id6472042742) | 1,674 | +63.7 | 2026-12-03T13:53:33+00:00 | 35 |
 | us | [Bible Hub](https://apps.apple.com/us/app/id1090228108) | 122,181 | +745.8 | 2026-12-15T08:35:16+00:00 | 34 |
@@ -59,7 +59,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | ru | [Сказки Волшебного Леса!](https://apps.apple.com/ru/app/id787132901) | 29,282 | — | 2026-11-14T04:31:22+00:00 | 23 |
 | ru | [Ежедневник, Планер дел・ListBox](https://apps.apple.com/ru/app/id854413387) | 8,314 | +34.2 | 2026-12-10T11:27:33+00:00 | 23 |
 | sa | [Koora App](https://apps.apple.com/sa/app/id1143050799) | 2,289 | +0.0 | 2026-11-25T14:36:02+00:00 | 23 |
-| ru | [Creepy Neighbor: Детектор Лжи](https://apps.apple.com/ru/app/id1212159586) | 9,048 | +152.1 | 2026-12-10T14:41:01+00:00 | 23 |
+| ru | [Creepy Neighbor: Детектор Лжи](https://apps.apple.com/ru/app/id1212159586) | 9,048 | +152.1 | 2026-12-10T14:41:01+00:00 | 22 |
 | ru | [Слово дня — толковый словарь](https://apps.apple.com/ru/app/id594187735) | 9,252 | — | 2026-10-23T04:08:10+00:00 | 21 |
 | ru | [Дни Рождения + Важные Даты](https://apps.apple.com/ru/app/id1231593938) | 3,077 | — | 2026-12-04T03:36:24+00:00 | 21 |
 | ae | [Gboard – the Google Keyboard](https://apps.apple.com/ae/app/id1091700242) | 3,225 | +65.7 | 2026-11-30T16:53:27+00:00 | 20 |
@@ -72,10 +72,10 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | ru | [Финансы – Расходы и Доходы](https://apps.apple.com/ru/app/id1521429599) | 821 | — | 2026-11-19T17:19:14+00:00 | 16 |
 | tw | [台灣無人機術科考試模擬器](https://apps.apple.com/tw/app/id1614042036) | 537 | +17.5 | 2026-12-03T09:21:28+00:00 | 16 |
 | ru | [myQuran — Коран на русском](https://apps.apple.com/ru/app/id879248035) | 6,968 | — | 2026-12-02T17:30:21+00:00 | 15 |
-| us | [القرآن الكريم كاملا دون انترنت](https://apps.apple.com/us/app/id1164088669) | 10,111 | +127.1 | 2026-12-01T23:41:44+00:00 | 15 |
 | us | [Waffle House Ordering](https://apps.apple.com/us/app/id1521577174) | 568 | — | 2026-12-02T13:53:57+00:00 | 15 |
 | ru | [еКапуста – займы на карту](https://apps.apple.com/ru/app/id1607841300) | 8,238 | — | 2026-12-03T10:32:10+00:00 | 15 |
 | sa | [عدنان معلم القرآن](https://apps.apple.com/sa/app/id565905501) | 9,762 | +92.0 | 2026-12-07T09:00:02+00:00 | 14 |
+| us | [القرآن الكريم كاملا دون انترنت](https://apps.apple.com/us/app/id1164088669) | 10,111 | +127.1 | 2026-12-01T23:41:44+00:00 | 14 |
 | us | [Office Word:Edit Word Document](https://apps.apple.com/us/app/id6444708069) | 9,882 | +175.3 | 2026-11-30T19:01:15+00:00 | 14 |
 | gb | [Piano](https://apps.apple.com/gb/app/id531263194) | 1,681 | +21.9 | 2026-11-29T19:30:19+00:00 | 13 |
 | us | [AFPS Airplane Flight Pilot Sim](https://apps.apple.com/us/app/id1474069627) | 13,942 | +127.3 | 2026-11-30T02:52:14+00:00 | 13 |
@@ -101,11 +101,13 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | ru | [LiveLib – рекомендации книг](https://apps.apple.com/ru/app/id905483030) | 13,233 | — | 2026-11-16T09:01:25+00:00 | 9 |
 | us | [FlyQ+ EFB](https://apps.apple.com/us/app/id915571252) | 916 | +13.6 | 2026-12-13T14:05:28+00:00 | 9 |
 | nl | [Gboard: het Google-toetsenbord](https://apps.apple.com/nl/app/id1091700242) | 1,394 | +0.0 | 2026-12-11T23:38:28+00:00 | 9 |
+| ae | [القرآن الكريم كاملا دون انترنت](https://apps.apple.com/ae/app/id1164088669) | 3,728 | +27.4 | 2026-12-06T08:07:11+00:00 | 9 |
 | gb | [Melodista Music Offline Player](https://apps.apple.com/gb/app/id1293175325) | 6,189 | +92.0 | 2026-11-13T07:48:36+00:00 | 9 |
 | us | [Simply Metronome](https://apps.apple.com/us/app/id1364398984) | 856 | +27.3 | 2026-12-13T20:38:31+00:00 | 9 |
 | se | [InfoMentor Hub](https://apps.apple.com/se/app/id1388965431) | 1,035 | +0.0 | 2026-11-11T16:06:06+00:00 | 9 |
 | us | [Necrophonic](https://apps.apple.com/us/app/id1396698319) | 562 | +13.1 | 2026-11-29T19:00:06+00:00 | 9 |
 | jp | [無音カメラ - むおんかめら & 高画質カメラ](https://apps.apple.com/jp/app/id1418399798) | 11,817 | +122.7 | 2026-11-24T22:26:27+00:00 | 9 |
+| il | [Musicana - Organizer & Player](https://apps.apple.com/il/app/id1434023161) | 7,405 | — | 2026-12-15T14:07:21+00:00 | 9 |
 | de | [Offline-Musik: MP3 und -Video](https://apps.apple.com/de/app/id1563131490) | 3,339 | +0.0 | 2026-11-18T22:45:37+00:00 | 9 |
 | gb | [Coloring book paint drawing](https://apps.apple.com/gb/app/id6618150239) | 4,446 | +86.4 | 2026-12-13T13:54:14+00:00 | 9 |
 | fr | [marée.info](https://apps.apple.com/fr/app/id642338158) | 11,134 | +0.0 | 2026-12-05T07:44:41+00:00 | 8 |
@@ -115,7 +117,6 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [Income OK - income & expenses](https://apps.apple.com/us/app/id961048437) | 1,162 | +26.3 | 2026-12-02T04:47:38+00:00 | 8 |
 | us | [AmpMe – Speaker & Music Sync](https://apps.apple.com/us/app/id986905979) | 53,806 | +0.0 | 2026-11-27T22:50:43+00:00 | 8 |
 | gb | [Jamzone - Sing & Play Along](https://apps.apple.com/gb/app/id998972770) | 1,749 | +39.4 | 2026-11-28T07:24:36+00:00 | 8 |
-| ae | [القرآن الكريم كاملا دون انترنت](https://apps.apple.com/ae/app/id1164088669) | 3,722 | +21.9 | 2026-11-17T20:00:38+00:00 | 8 |
 | au | [IRONMAN Tracker](https://apps.apple.com/au/app/id1183983404) | 745 | +70.1 | 2026-11-29T23:47:26+00:00 | 8 |
 | jp | [Repost for Reels, Photo, Video](https://apps.apple.com/jp/app/id1331571544) | 41,514 | +0.0 | 2026-11-26T21:37:40+00:00 | 8 |
 | ru | [Photo Recovery Video - RCVR](https://apps.apple.com/ru/app/id1554630554) | 3,647 | — | 2026-11-28T10:59:01+00:00 | 8 |
@@ -164,7 +165,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | de | [Beer With Me](https://apps.apple.com/de/app/id618435598) | 3,405 | +0.0 | 2026-11-23T17:06:10+00:00 | 5 |
 | ca | [MOON - Current Moon Phase](https://apps.apple.com/ca/app/id660036257) | 3,827 | +0.0 | 2026-11-02T21:46:00+00:00 | 5 |
 | gb | [Huji Cam](https://apps.apple.com/gb/app/id781383622) | 1,685 | — | 2026-11-14T14:19:11+00:00 | 5 |
-| il | [לימוד תאוריה נוהג 2025](https://apps.apple.com/il/app/id794631390) | 5,670 | +0.0 | 2026-11-27T11:00:23+00:00 | 5 |
+| il | [לימוד תאוריה נוהג 2025](https://apps.apple.com/il/app/id794631390) | 5,671 | +0.0 | 2026-11-27T11:00:23+00:00 | 5 |
 | gb | [القاعدة النورانية](https://apps.apple.com/gb/app/id841875549) | 2,060 | +13.1 | 2026-11-21T20:56:49+00:00 | 5 |
 | ru | [Аудиосказки, музыка и книги](https://apps.apple.com/ru/app/id910113912) | 1,964 | — | 2026-11-30T05:51:20+00:00 | 5 |
 | us | [Electrical Code-A-Day](https://apps.apple.com/us/app/id934222651) | 9,378 | +0.0 | 2026-12-02T14:29:24+00:00 | 5 |
@@ -183,6 +184,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | jp | [MIYABI(ミヤビ)ひとりでも！友達さがし/合コンアプリ](https://apps.apple.com/jp/app/id1628617204) | 8,262 | +122.7 | 2026-11-27T04:26:23+00:00 | 5 |
 | us | [MyTheme - App Icons & Widgets](https://apps.apple.com/us/app/id6443498135) | 26,724 | +0.0 | 2026-11-10T23:54:25+00:00 | 5 |
 | gb | [ezQuran - Easy Read Quran](https://apps.apple.com/gb/app/id451440777) | 1,372 | +0.0 | 2026-12-11T07:19:11+00:00 | 4 |
+| ae | [Dua & Azkar](https://apps.apple.com/ae/app/id454430015) | 1,557 | +36.2 | 2026-11-16T00:19:06+00:00 | 4 |
 | au | [4WD Maps - Offline Topo Maps](https://apps.apple.com/au/app/id465639977) | 1,795 | +0.0 | 2026-11-27T06:10:59+00:00 | 4 |
 | jp | [楽器チューナー Lite by Piascore](https://apps.apple.com/jp/app/id635828559) | 6,255 | +0.0 | 2026-10-30T11:02:54+00:00 | 4 |
 | au | [MOON - Current Moon Phase](https://apps.apple.com/au/app/id660036257) | 1,411 | +0.0 | 2026-11-04T18:56:20+00:00 | 4 |
@@ -207,13 +209,13 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | at | [F-Online](https://apps.apple.com/at/app/id1119605799) | 3,650 | +24.6 | 2026-12-10T12:36:28+00:00 | 4 |
 | tw | [MixerBox電視第四台-新聞&電視節目（MB3團隊製作](https://apps.apple.com/tw/app/id1141797051) | 72,779 | +0.0 | 2026-11-23T08:48:42+00:00 | 4 |
 | sa | [مسبحة الكترونية](https://apps.apple.com/sa/app/id1160807236) | 2,248 | +0.0 | 2026-10-25T05:03:40+00:00 | 4 |
+| sa | [لعبة اختبار الحماقة](https://apps.apple.com/sa/app/id1324069028) | 1,944 | +18.3 | 2026-12-15T14:33:15+00:00 | 4 |
 | us | [Encouraging Word](https://apps.apple.com/us/app/id1339362650) | 3,251 | +0.0 | 2026-12-04T19:18:54+00:00 | 4 |
 | sa | [نختم](https://apps.apple.com/sa/app/id1348796942) | 8,408 | +122.7 | 2026-11-23T23:36:50+00:00 | 4 |
 | sa | [قران كريم بدون انترنت](https://apps.apple.com/sa/app/id1361573359) | 26,339 | +0.0 | 2026-11-30T15:48:55+00:00 | 4 |
 | de | [Railmap for Open Railway Map](https://apps.apple.com/de/app/id1374554550) | 1,445 | +26.3 | 2026-11-09T11:35:33+00:00 | 4 |
 | ru | [Steam Chat](https://apps.apple.com/ru/app/id1434890245) | 505 | — | 2026-11-27T12:52:29+00:00 | 4 |
 | jp | [英語翻訳機-英文翻訳と英語勉強翻訳辞書](https://apps.apple.com/jp/app/id1455452760) | 30,703 | +0.0 | 2026-11-13T00:10:18+00:00 | 4 |
-| ru | [Loóna: сон и расслабление](https://apps.apple.com/ru/app/id1465238901) | 8,488 | — | 2026-11-02T02:10:20+00:00 | 4 |
 | gb | [Hours Tracker: Time Calculator](https://apps.apple.com/gb/app/id1468092377) | 6,405 | +68.2 | 2026-12-04T07:10:53+00:00 | 4 |
 | us | [Find My Phone, Friends&Family](https://apps.apple.com/us/app/id1486315142) | 1,632 | — | 2026-11-17T21:31:56+00:00 | 4 |
 | tw | [MyBikeApp](https://apps.apple.com/tw/app/id1501151175) | 615 | +0.0 | 2026-11-08T01:52:18+00:00 | 4 |
@@ -221,6 +223,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [AI Chat Chatbot](https://apps.apple.com/us/app/id1665560060) | 1,183 | +0.0 | 2026-11-21T01:45:04+00:00 | 4 |
 | tw | [KNY地震速報](https://apps.apple.com/tw/app/id6503194936) | 2,681 | +0.0 | 2026-12-02T12:49:31+00:00 | 4 |
 | au | [MyWay+](https://apps.apple.com/au/app/id6737500620) | 1,339 | +17.5 | 2026-11-14T05:30:38+00:00 | 4 |
+| sa | [iAzkar - آي أذكار](https://apps.apple.com/sa/app/id301048982) | 4,133 | +10.6 | 2026-11-27T04:50:46+00:00 | 3 |
 | de | [all-in Notizen](https://apps.apple.com/de/app/id302724213) | 964 | — | 2026-12-10T15:27:02+00:00 | 3 |
 | us | [Menu Planner](https://apps.apple.com/us/app/id304945491) | 1,285 | +0.0 | 2026-11-29T17:26:42+00:00 | 3 |
 | us | [Sleep Machine](https://apps.apple.com/us/app/id323061162) | 3,017 | +0.0 | 2026-10-27T01:49:30+00:00 | 3 |
@@ -260,18 +263,19 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | jp | [秘密のアルバム PRO - あなたの秘密守ります](https://apps.apple.com/jp/app/id1256956196) | 874 | +0.0 | 2026-11-17T02:17:10+00:00 | 3 |
 | ae | [Melodista Music Offline Player](https://apps.apple.com/ae/app/id1293175325) | 5,334 | +39.4 | 2026-11-26T18:19:01+00:00 | 3 |
 | de | [Melodista Music Offline Player](https://apps.apple.com/de/app/id1293175325) | 2,981 | +33.5 | 2026-12-03T09:59:51+00:00 | 3 |
-| hk | [植物识别-拍照识花草树木](https://apps.apple.com/hk/app/id1295026074) | 1,308 | +11.8 | 2026-11-06T06:17:18+00:00 | 3 |
+| hk | [植物识别-拍照识花草树木](https://apps.apple.com/hk/app/id1295026074) | 1,311 | +13.7 | 2026-11-06T06:17:18+00:00 | 3 |
 | tw | [Sorted³ - 日曆 備忘 筆記 任務](https://apps.apple.com/tw/app/id1306893526) | 3,128 | +0.0 | 2026-12-05T01:16:25+00:00 | 3 |
 | ca | [Simply Metronome](https://apps.apple.com/ca/app/id1364398984) | 539 | +0.0 | 2026-12-02T20:25:39+00:00 | 3 |
 | us | [Talli Baby Tracker Newborn Log](https://apps.apple.com/us/app/id1383601403) | 5,243 | +31.8 | 2026-12-12T13:01:49+00:00 | 3 |
 | fr | [Le Baby – Carnet du nourrisson](https://apps.apple.com/fr/app/id1419753033) | 614 | +0.0 | 2026-11-07T10:55:47+00:00 | 3 |
-| sa | [Hisn – حصن](https://apps.apple.com/sa/app/id1434346841) | 8,592 | +0.0 | 2026-11-13T14:44:31+00:00 | 3 |
+| sa | [Hisn – حصن](https://apps.apple.com/sa/app/id1434346841) | 8,595 | +0.0 | 2026-11-13T14:44:31+00:00 | 3 |
 | us | [Video Teleprompter](https://apps.apple.com/us/app/id1444106389) | 6,721 | +50.0 | 2026-10-29T15:16:01+00:00 | 3 |
 | gb | [Paint By Numbers: Hey Colour](https://apps.apple.com/gb/app/id1445135380) | 17,152 | +0.0 | 2026-11-21T13:01:26+00:00 | 3 |
 | jp | [ペットのおうち](https://apps.apple.com/jp/app/id1453486794) | 1,926 | +21.9 | 2026-11-26T13:22:43+00:00 | 3 |
+| ru | [Loóna: сон и расслабление](https://apps.apple.com/ru/app/id1465238901) | 8,488 | — | 2026-11-02T02:10:20+00:00 | 3 |
 | jp | [文字スキャン - OCR認識画像文字起こし](https://apps.apple.com/jp/app/id1512936975) | 3,490 | +0.0 | 2026-12-11T20:07:32+00:00 | 3 |
 | us | [Widget Box Interactive Widgets](https://apps.apple.com/us/app/id1527561558) | 45,904 | +0.0 | 2026-12-04T13:28:04+00:00 | 3 |
-| sa | [Convert Image To PDF tools](https://apps.apple.com/sa/app/id1527885081) | 30,505 | +0.0 | 2026-12-06T03:59:38+00:00 | 3 |
+| sa | [Convert Image To PDF tools](https://apps.apple.com/sa/app/id1527885081) | 30,507 | +0.0 | 2026-12-06T03:59:38+00:00 | 3 |
 | gb | [Aesthetic](https://apps.apple.com/gb/app/id1534419524) | 3,381 | +17.1 | 2026-12-05T12:43:11+00:00 | 3 |
 | us | [Watch Faces Gallery +](https://apps.apple.com/us/app/id1535111069) | 21,221 | +141.0 | 2026-11-30T14:39:57+00:00 | 3 |
 | ru | [BigVoicy - Текст в речь](https://apps.apple.com/ru/app/id1547082859) | 856 | +0.0 | 2026-11-29T19:14:50+00:00 | 3 |
@@ -347,7 +351,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [Vellum Wallpapers](https://apps.apple.com/us/app/id1095068317) | 55,460 | +0.0 | 2026-11-18T23:01:27+00:00 | 2 |
 | tw | [GStreet - 地圖導航和GPS定位](https://apps.apple.com/tw/app/id1100136845) | 2,706 | +21.1 | 2026-11-10T13:10:02+00:00 | 2 |
 | us | [Partly Sunny](https://apps.apple.com/us/app/id1104486867) | 780 | +0.0 | 2026-11-18T00:22:42+00:00 | 2 |
-| sa | [اذكار الصباح والمساء - بدون نت](https://apps.apple.com/sa/app/id1135852751) | 5,732 | +35.3 | 2026-11-15T01:32:57+00:00 | 2 |
+| sa | [اذكار الصباح والمساء - بدون نت](https://apps.apple.com/sa/app/id1135852751) | 5,737 | +0.0 | 2026-11-15T01:32:57+00:00 | 2 |
 | us | [Baby Tracker.](https://apps.apple.com/us/app/id1151052149) | 2,836 | +0.0 | 2026-11-05T15:49:09+00:00 | 2 |
 | au | [PhotoScan by Google Photos](https://apps.apple.com/au/app/id1165525994) | 8,130 | +41.5 | 2026-11-04T01:45:24+00:00 | 2 |
 | tw | [PhotoScan - Google 相簿推出的掃描器](https://apps.apple.com/tw/app/id1165525994) | 11,634 | +25.4 | 2026-10-01T12:07:18+00:00 | 2 |
@@ -355,13 +359,12 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [TV Cast Pro for Sony TV](https://apps.apple.com/us/app/id1198515341) | 1,371 | +0.0 | 2026-10-25T22:02:07+00:00 | 2 |
 | us | [Datacolor ColorReader](https://apps.apple.com/us/app/id1217566816) | 726 | +18.2 | 2026-12-15T19:01:40+00:00 | 2 |
 | fr | [Family Zoo: The Story](https://apps.apple.com/fr/app/id1228655110) | 1,278 | +0.0 | 2026-12-02T17:49:31+00:00 | 2 |
-| sa | [ذكر - أذكار الصباح والمساء](https://apps.apple.com/sa/app/id1245078639) | 37,459 | +0.0 | 2026-12-03T02:37:53+00:00 | 2 |
+| sa | [ذكر - أذكار الصباح والمساء](https://apps.apple.com/sa/app/id1245078639) | 37,478 | +0.0 | 2026-12-03T02:37:53+00:00 | 2 |
 | jp | [LIBRARY - 筋トレ記録＆SNS](https://apps.apple.com/jp/app/id1271132004) | 3,713 | +0.0 | 2026-11-30T02:51:16+00:00 | 2 |
 | se | [Biblio Library](https://apps.apple.com/se/app/id1286685079) | 3,706 | +0.0 | 2026-11-24T15:48:04+00:00 | 2 |
 | ru | [語音翻譯神器 Instant Voice Translate](https://apps.apple.com/ru/app/id1298384039) | 3,523 | — | 2026-11-28T16:16:39+00:00 | 2 |
 | jp | [EE35 フィルムカメラ](https://apps.apple.com/jp/app/id1313164055) | 998 | +0.0 | 2026-10-06T09:01:54+00:00 | 2 |
 | sa | [الفصول الأربعة](https://apps.apple.com/sa/app/id1323763065) | 708 | +0.0 | 2026-11-12T02:41:44+00:00 | 2 |
-| sa | [لعبة اختبار الحماقة](https://apps.apple.com/sa/app/id1324069028) | 1,940 | +27.5 | 2026-10-10T21:21:34+00:00 | 2 |
 | ru | [Сборник дуа](https://apps.apple.com/ru/app/id1350908577) | 760 | — | 2026-11-14T03:24:40+00:00 | 2 |
 | hk | [花卉识别-拍图像识别花花草草](https://apps.apple.com/hk/app/id1385981273) | 683 | +0.0 | 2026-11-12T06:44:04+00:00 | 2 |
 | jp | [LINNÉ LENS - かざすAI図鑑](https://apps.apple.com/jp/app/id1406300416) | 3,701 | +0.0 | 2026-09-23T10:24:38+00:00 | 2 |
@@ -374,6 +377,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | de | [Zähler≜](https://apps.apple.com/de/app/id1459852771) | 1,338 | +22.7 | 2026-11-19T17:43:38+00:00 | 2 |
 | au | [Hours Tracker: Time Calculator](https://apps.apple.com/au/app/id1468092377) | 5,339 | +63.7 | 2026-12-08T08:16:49+00:00 | 2 |
 | no | [Make Money - Earn Money App](https://apps.apple.com/no/app/id1478553956) | 668 | +0.0 | 2026-11-17T10:11:30+00:00 | 2 |
+| sa | [Muslim Muna:Azkar, Prayer Time](https://apps.apple.com/sa/app/id1486560555) | 15,588 | +77.7 | 2026-12-09T20:35:49+00:00 | 2 |
 | us | [Watch Faces Gallery Wallpapers](https://apps.apple.com/us/app/id1498717216) | 5,660 | +0.0 | 2026-11-19T14:07:33+00:00 | 2 |
 | tw | [小說閱讀吧-小說大全閱讀軟件](https://apps.apple.com/tw/app/id1512539334) | 11,155 | +0.0 | 2026-11-01T05:21:50+00:00 | 2 |
 | tw | [翻頁時鐘-無廣告](https://apps.apple.com/tw/app/id1522242289) | 616 | +0.0 | 2026-10-25T17:41:29+00:00 | 2 |
@@ -406,7 +410,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | de | [Wetter: Deutschland](https://apps.apple.com/de/app/id1158929797) | 5,508 | +43.8 | 2026-11-01T08:14:20+00:00 | 1 |
 | gb | [Wallpaper Maker- Icon Changer](https://apps.apple.com/gb/app/id1164466761) | 2,566 | +10.3 | 2026-10-18T09:40:49+00:00 | 1 |
 | us | [Sibley Birds 2nd Edition](https://apps.apple.com/us/app/id1236011411) | 2,931 | +48.2 | 2026-11-15T15:39:05+00:00 | 1 |
-| ae | [ذكر - أذكار الصباح والمساء](https://apps.apple.com/ae/app/id1245078639) | 2,871 | +15.7 | 2026-11-01T02:38:04+00:00 | 1 |
+| ae | [ذكر - أذكار الصباح والمساء](https://apps.apple.com/ae/app/id1245078639) | 2,877 | +27.4 | 2026-11-01T02:38:04+00:00 | 1 |
 | jp | [般若心経365〜お経入門](https://apps.apple.com/jp/app/id1273920832) | 2,704 | +13.6 | 2026-10-05T01:48:30+00:00 | 1 |
 | ru | [ИПОТЕКА: расчет платежа](https://apps.apple.com/ru/app/id1288072079) | 6,042 | +28.8 | 2026-11-22T07:05:24+00:00 | 1 |
 | ru | [Возраст Сканер 2017](https://apps.apple.com/ru/app/id1292316109) | 5,443 | +6.8 | 2026-11-17T05:33:24+00:00 | 1 |
@@ -436,9 +440,10 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [Cookie Doodle](https://apps.apple.com/us/app/id342128086) | 3,556 | +9.6 | 2025-12-03T01:16:35+00:00 | 0 |
 | us | [HoopStats Basketball Scoring](https://apps.apple.com/us/app/id345299173) | 549 | +21.9 | 2025-01-09T02:27:07+00:00 | 0 |
 | us | [HazMat Reference](https://apps.apple.com/us/app/id385775821) | 1,786 | +30.7 | 2026-07-03T15:35:38+00:00 | 0 |
+| sa | [ختمة](https://apps.apple.com/sa/app/id386150400) | 9,626 | +50.3 | 2026-04-03T04:45:06+00:00 | 0 |
 | nz | [Simple Roster](https://apps.apple.com/nz/app/id476294253) | 878 | +6.2 | 2026-08-25T20:24:51+00:00 | 0 |
 | de | [CloudBeats: Musik Player](https://apps.apple.com/de/app/id573192227) | 785 | +4.2 | 2026-03-11T07:18:17+00:00 | 0 |
-| hk | [度量衡換算+](https://apps.apple.com/hk/app/id573539093) | 722 | +15.7 | 2024-11-09T10:15:54+00:00 | 0 |
+| hk | [度量衡換算+](https://apps.apple.com/hk/app/id573539093) | 725 | +13.7 | 2024-11-09T10:15:54+00:00 | 0 |
 | de | [Währungsrechner ·](https://apps.apple.com/de/app/id628148586) | 4,295 | +50.0 | 2026-08-26T08:34:40+00:00 | 0 |
 | ru | [ИМТ калькулятор](https://apps.apple.com/ru/app/id653425957) | 740 | +20.6 | 2026-02-02T13:12:40+00:00 | 0 |
 | fr | [MOON - Current Moon Phase](https://apps.apple.com/fr/app/id660036257) | 741 | +12.3 | 2026-01-18T15:55:42+00:00 | 0 |
@@ -458,16 +463,16 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | gb | [Calculator⁻](https://apps.apple.com/gb/app/id1327796464) | 894 | +13.6 | 2026-01-05T21:20:43+00:00 | 0 |
 | us | [KeyTuner](https://apps.apple.com/us/app/id1328712601) | 1,838 | +31.8 | 2026-09-16T01:18:10+00:00 | 0 |
 | nz | [Tide Times New Zealand](https://apps.apple.com/nz/app/id1330419002) | 2,895 | +17.6 | 2026-07-27T19:17:05+00:00 | 0 |
-| il | [Teo - לימוד תאוריה - תאו](https://apps.apple.com/il/app/id1352838102) | 1,591 | +11.8 | 2023-09-20T15:51:17+00:00 | 0 |
 | fr | [* Calculatrice financière](https://apps.apple.com/fr/app/id1403190089) | 1,760 | +16.4 | 2025-07-27T18:50:24+00:00 | 0 |
 | ru | [Guitar Tuner - GuitarTunio](https://apps.apple.com/ru/app/id1448661287) | 762 | +16.4 | 2026-06-30T09:23:04+00:00 | 0 |
 | nz | [Hours Tracker: Time Calculator](https://apps.apple.com/nz/app/id1468092377) | 968 | +13.2 | 2026-06-15T19:34:27+00:00 | 0 |
 | au | [AFPS Airplane Flight Pilot Sim](https://apps.apple.com/au/app/id1474069627) | 858 | +13.6 | 2026-07-11T08:07:52+00:00 | 0 |
-| ae | [Muslim Muna:Azkar, Prayer Time](https://apps.apple.com/ae/app/id1486560555) | 1,716 | +11.8 | 2026-03-28T16:50:56+00:00 | 0 |
 | de | [Muslim Muna: Azkar Quran Namaz](https://apps.apple.com/de/app/id1486560555) | 1,625 | +18.2 | 2025-03-17T03:53:21+00:00 | 0 |
+| sa | [وذكِر](https://apps.apple.com/sa/app/id1487651122) | 2,929 | +6.3 | 2024-08-11T01:23:58+00:00 | 0 |
 | us | [Block Calculator Plus](https://apps.apple.com/us/app/id1494396680) | 975 | +13.6 | 2023-09-28T19:10:06+00:00 | 0 |
 | us | [Gravel Calculator Plus](https://apps.apple.com/us/app/id1504997190) | 2,113 | +31.8 | 2026-05-11T21:33:35+00:00 | 0 |
 | gb | [Teach Monster: Reading for Fun](https://apps.apple.com/gb/app/id1512939054) | 3,759 | +17.5 | — | — |
+| ae | [Convert Image To PDF tools](https://apps.apple.com/ae/app/id1527885081) | 829 | +13.7 | 2025-12-04T01:36:28+00:00 | 0 |
 | us | [Export contacts by Covve](https://apps.apple.com/us/app/id1532203461) | 1,615 | +6.3 | — | — |
 | au | [Watch Faces Gallery +](https://apps.apple.com/au/app/id1535111069) | 912 | +13.6 | 2026-02-14T19:47:23+00:00 | 0 |
 | jp | [ドレミのおけいこ-音符や楽譜の読み方、音感をピアノで簡単練習](https://apps.apple.com/jp/app/id1537762711) | 5,549 | +59.1 | 2026-09-14T11:41:31+00:00 | 0 |
@@ -476,14 +481,13 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | no | [Tryg vei til lappen](https://apps.apple.com/no/app/id1626060430) | 963 | +17.5 | 2025-12-14T15:05:37+00:00 | 0 |
 | au | [Authenticator App ™](https://apps.apple.com/au/app/id6443508147) | 3,215 | +39.4 | 2026-06-04T10:41:53+00:00 | 0 |
 | sa | [Word Office:Edit Word Document](https://apps.apple.com/sa/app/id6444708069) | 1,461 | +17.5 | 2026-02-14T15:57:31+00:00 | 0 |
-| sa | [Tasbeeh Counter - Pro](https://apps.apple.com/sa/app/id6446180404) | 3,022 | +74.6 | 2026-09-14T19:29:14+00:00 | 0 |
 | sa | [Toy And Games for kids & Baby](https://apps.apple.com/sa/app/id6446317584) | 882 | +46.1 | 2024-09-06T08:26:09+00:00 | 0 |
 | us | [AI Chat : Virtual AI Assistant](https://apps.apple.com/us/app/id6446685648) | 2,619 | +13.6 | 2026-09-17T10:03:23+00:00 | 0 |
 | us | [Calculator 17 - Math Solver](https://apps.apple.com/us/app/id6452015902) | 1,003 | +13.6 | 2026-06-10T12:07:45+00:00 | 0 |
 | sa | [Drama Live: Sports App](https://apps.apple.com/sa/app/id6740727226) | 1,600 | +52.6 | 2026-01-31T07:01:50+00:00 | 0 |
 | gb | [Valero SaveUP](https://apps.apple.com/gb/app/id6742661580) | 1,156 | +135.8 | — | — |
 
-## Слабый сигнал (186)
+## Слабый сигнал (185)
 
 | Гео | Приложение | Оценок | Vel/30д | Посл. отзыв | R90 ≥ |
 |---|---|---|---|---|---|
@@ -496,7 +500,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | jp | [Real英会話](https://apps.apple.com/jp/app/id373563219) | 12,362 | +0.0 | 2026-10-08T22:48:20+00:00 | 1 |
 | sa | [السبحة الإلكترونية - اذكر الله](https://apps.apple.com/sa/app/id381854946) | 825 | +0.0 | 2026-10-21T13:03:30+00:00 | 1 |
 | sa | [تطبيق القرآن الكريم](https://apps.apple.com/sa/app/id385990290) | 9,107 | +0.0 | 2026-11-01T16:54:40+00:00 | 1 |
-| ae | [ختمة](https://apps.apple.com/ae/app/id386150400) | 1,177 | +0.0 | 2026-11-22T11:56:42+00:00 | 1 |
+| ae | [ختمة](https://apps.apple.com/ae/app/id386150400) | 1,179 | +0.0 | 2026-11-22T11:56:42+00:00 | 1 |
 | ru | [Lingvo English Dictionary](https://apps.apple.com/ru/app/id391989146) | 5,408 | — | 2026-11-19T05:45:18+00:00 | 1 |
 | us | [iAllowance (Chores Allowances)](https://apps.apple.com/us/app/id398299456) | 2,337 | +0.0 | 2026-11-25T23:40:22+00:00 | 1 |
 | us | [Icon Skins  & Frames](https://apps.apple.com/us/app/id400677318) | 1,657 | +0.0 | 2026-11-02T22:03:17+00:00 | 1 |
@@ -626,26 +630,25 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | ca | [Guitar Tuner Pro - GuitarTunio](https://apps.apple.com/ca/app/id1448661287) | 550 | +0.0 | 2026-10-17T18:24:06+00:00 | 1 |
 | au | [World Clock. Time Calculator](https://apps.apple.com/au/app/id1453369651) | 733 | +0.0 | 2026-11-25T05:57:40+00:00 | 1 |
 | us | [World Clock. Time Widget](https://apps.apple.com/us/app/id1453369651) | 4,474 | +0.0 | 2026-11-16T18:30:40+00:00 | 1 |
+| sa | [سنن - أذكار يومية لكل مسلم](https://apps.apple.com/sa/app/id1460779836) | 10,055 | +0.0 | 2026-12-10T09:41:48+00:00 | 1 |
 | kr | [멍멍! 초성퀴즈 : 강아지 키우기](https://apps.apple.com/kr/app/id1462724936) | 2,962 | — | 2026-10-28T07:01:11+00:00 | 1 |
 | gb | [Wallpapers 4K & HD Background•](https://apps.apple.com/gb/app/id1467866773) | 562 | +0.0 | 2026-10-19T10:40:39+00:00 | 1 |
 | ru | [ФССП России: проверка и оплата](https://apps.apple.com/ru/app/id1467899675) | 1,049 | — | 2026-10-12T11:37:57+00:00 | 1 |
 | gb | [Ridmik Keyboard](https://apps.apple.com/gb/app/id1475531051) | 623 | +0.0 | 2026-09-25T10:40:45+00:00 | 1 |
-| sa | [Qibla +](https://apps.apple.com/sa/app/id1475861567) | 843 | +0.0 | 2026-11-29T06:08:34+00:00 | 1 |
+| sa | [Qibla +](https://apps.apple.com/sa/app/id1475861567) | 842 | +0.0 | 2026-11-29T06:08:34+00:00 | 1 |
 | us | [Watch Faces: custom maker live](https://apps.apple.com/us/app/id1482971107) | 1,921 | +0.0 | 2026-09-25T03:04:59+00:00 | 1 |
 | tw | [toki - 你畫我猜桌遊一起玩吧](https://apps.apple.com/tw/app/id1484932363) | 4,642 | +0.0 | 2026-10-30T15:30:08+00:00 | 1 |
-| sa | [Muslim Muna:Azkar, Prayer Time](https://apps.apple.com/sa/app/id1486560555) | 15,573 | +0.0 | 2026-09-19T09:38:19+00:00 | 1 |
 | us | [Portrait:Make Avatar Character](https://apps.apple.com/us/app/id1494275997) | 27,693 | — | 2026-10-24T18:26:06+00:00 | 1 |
 | fr | [Signalisation Routière – Quiz](https://apps.apple.com/fr/app/id1495794314) | 1,946 | +0.0 | 2026-09-23T12:47:51+00:00 | 1 |
 | ru | [Симулятор гитары - обучение](https://apps.apple.com/ru/app/id1496572420) | 585 | — | 2026-11-18T08:50:23+00:00 | 1 |
 | ca | [NIV Bible The Holy Version](https://apps.apple.com/ca/app/id1498061633) | 1,555 | +0.0 | 2026-11-16T02:41:20+00:00 | 1 |
-| ae | [Video Master for Youtube](https://apps.apple.com/ae/app/id1500098621) | 6,400 | +0.0 | 2026-10-15T11:05:13+00:00 | 1 |
+| ae | [Video Master for Youtube](https://apps.apple.com/ae/app/id1500098621) | 6,404 | +0.0 | 2026-10-15T11:05:13+00:00 | 1 |
 | us | [Moon & Sun: LunaSol](https://apps.apple.com/us/app/id1518139990) | 925 | +0.0 | 2026-10-13T01:05:37+00:00 | 1 |
 | ca | [Themes: Widget, Icons Packs 15](https://apps.apple.com/ca/app/id1533047121) | 1,116 | +0.0 | 2026-09-19T13:26:13+00:00 | 1 |
 | us | [MagicWidgets - Photo Widgets](https://apps.apple.com/us/app/id1533414094) | 7,351 | +0.0 | 2026-11-01T16:32:27+00:00 | 1 |
-| ae | [Rush Hour 3D: Car Game](https://apps.apple.com/ae/app/id1535861636) | 2,758 | +0.0 | 2026-11-20T06:15:30+00:00 | 1 |
+| ae | [Rush Hour 3D: Car Game](https://apps.apple.com/ae/app/id1535861636) | 2,760 | +0.0 | 2026-11-20T06:15:30+00:00 | 1 |
 | tw | [Bears Countdown](https://apps.apple.com/tw/app/id1536711520) | 600 | +0.0 | 2026-11-28T12:46:43+00:00 | 1 |
 | us | [Widget+ Custom HomeScreen](https://apps.apple.com/us/app/id1538881207) | 3,535 | +0.0 | 2026-10-15T00:11:52+00:00 | 1 |
-| sa | [لعبة اختبار العباطة](https://apps.apple.com/sa/app/id1542495831) | 704 | — | 2026-09-20T10:28:59+00:00 | 1 |
 | us | [Widget / Countdown to birthday](https://apps.apple.com/us/app/id1545098525) | 4,355 | +0.0 | 2026-11-07T04:55:45+00:00 | 1 |
 | kr | [피리부는 강아지](https://apps.apple.com/kr/app/id1545347740) | 1,273 | +0.0 | 2026-11-30T09:56:55+00:00 | 1 |
 | ru | [Милое напоминание о таблетках](https://apps.apple.com/ru/app/id1552171774) | 854 | — | 2026-12-10T10:33:00+00:00 | 1 |
@@ -764,7 +767,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [Plug AI: Texting Assistant](https://apps.apple.com/us/app/id6449750416) | 16,190 | — | — | — |
 | jp | [Essential-健康なライフスタイル](https://apps.apple.com/jp/app/id6461420447) | 996 | +0.0 | 2024-11-28T05:35:23+00:00 | 0 |
 
-## Нет свежих сигналов (663)
+## Нет свежих сигналов (662)
 
 | Гео | Приложение | Оценок | Vel/30д | Посл. отзыв | R90 ≥ |
 |---|---|---|---|---|---|
@@ -810,7 +813,6 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [Army Ranger Handbook](https://apps.apple.com/us/app/id378163411) | 655 | +0.0 | 2025-02-05T13:28:21+00:00 | 0 |
 | us | [Pocket Light Meter](https://apps.apple.com/us/app/id381698089) | 1,046 | +0.0 | 2025-09-11T18:41:24+00:00 | 0 |
 | us | [Full Term - Contraction Timer](https://apps.apple.com/us/app/id382013176) | 7,237 | +0.0 | 2026-07-26T20:11:01+00:00 | 0 |
-| sa | [ختمة](https://apps.apple.com/sa/app/id386150400) | 9,615 | +0.0 | 2026-04-03T04:45:06+00:00 | 0 |
 | ch | [Blitzer.de](https://apps.apple.com/ch/app/id393860580) | 747 | +0.0 | 2025-02-15T18:16:41+00:00 | 0 |
 | us | [Nutrients - Nutrition Facts](https://apps.apple.com/us/app/id396836856) | 833 | +0.0 | 2026-02-26T00:13:28+00:00 | 0 |
 | tw | [iSafe Pro](https://apps.apple.com/tw/app/id402012828) | 3,663 | +0.0 | 2025-12-23T17:15:27+00:00 | 0 |
@@ -959,7 +961,6 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | se | [Tydlig](https://apps.apple.com/se/app/id721606556) | 725 | +0.0 | 2026-04-24T21:06:47+00:00 | 0 |
 | au | [Audiobooks - Librivox library](https://apps.apple.com/au/app/id737369671) | 529 | +0.0 | 2023-06-21T07:08:02+00:00 | 0 |
 | gb | [Audiobooks - Librivox library](https://apps.apple.com/gb/app/id737369671) | 808 | +0.0 | 2020-08-09T19:49:55+00:00 | 0 |
-| sa | [Wallpapers HD & Themes for Me](https://apps.apple.com/sa/app/id749046891) | 4,900 | +0.0 | 2024-10-17T10:57:35+00:00 | 0 |
 | tw | [計算機 Pro+ - 科學計算器和單位換算器](https://apps.apple.com/tw/app/id749118884) | 6,833 | +0.0 | 2025-04-12T05:20:44+00:00 | 0 |
 | de | [iPeng](https://apps.apple.com/de/app/id767266886) | 1,057 | +0.0 | 2025-08-12T21:23:09+00:00 | 0 |
 | dk | [Radio FM !](https://apps.apple.com/dk/app/id774869819) | 4,168 | +0.0 | 2026-06-05T06:38:54+00:00 | 0 |
@@ -971,7 +972,6 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | jp | [特殊文字記号 - 半角カナ入力・キーボード](https://apps.apple.com/jp/app/id811850284) | 1,101 | +0.0 | 2024-12-23T22:39:43+00:00 | 0 |
 | us | [Daily Prayer Guide Bible Verse](https://apps.apple.com/us/app/id813142446) | 1,566 | +0.0 | 2025-07-07T05:39:00+00:00 | 0 |
 | ru | [История кафе 2](https://apps.apple.com/ru/app/id814656403) | 558 | +0.0 | 2024-12-24T23:23:26+00:00 | 0 |
-| sa | [لعبة اللغز الخفي](https://apps.apple.com/sa/app/id826595886) | 3,877 | — | 2026-08-29T09:58:53+00:00 | 0 |
 | dk | [SvampeGuide](https://apps.apple.com/dk/app/id833888116) | 570 | +0.0 | 2022-10-25T17:03:01+00:00 | 0 |
 | ch | [Stillen App & Baby Tracker](https://apps.apple.com/ch/app/id838762361) | 603 | +0.0 | 2026-06-06T10:58:19+00:00 | 0 |
 | de | [Stillen App & Baby Tracker](https://apps.apple.com/de/app/id838762361) | 911 | +0.0 | 2025-10-18T19:23:03+00:00 | 0 |
@@ -990,7 +990,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [iBird Ultimate Guide to Birds](https://apps.apple.com/us/app/id872771050) | 571 | +0.0 | 2026-06-02T21:38:47+00:00 | 0 |
 | jp | [計算機+ 式が見える電卓 Pro](https://apps.apple.com/jp/app/id875152413) | 3,469 | +0.0 | 2026-08-26T13:55:10+00:00 | 0 |
 | us | [Bible Trivia (Quiz)](https://apps.apple.com/us/app/id876609712) | 2,330 | +0.0 | 2022-07-15T02:10:25+00:00 | 0 |
-| sa | [القرآن الكريم منبه الصلاة و القبلة و قراء المعيقلي](https://apps.apple.com/sa/app/id880012069) | 1,606 | +0.0 | 2026-04-16T12:04:29+00:00 | 0 |
+| sa | [القرآن الكريم منبه الصلاة و القبلة و قراء المعيقلي](https://apps.apple.com/sa/app/id880012069) | 1,605 | +0.0 | 2026-04-16T12:04:29+00:00 | 0 |
 | jp | [Fine°](https://apps.apple.com/jp/app/id880864556) | 10,191 | +0.0 | 2023-07-13T03:10:27+00:00 | 0 |
 | us | [Texas Historical Marker Guide](https://apps.apple.com/us/app/id882607297) | 800 | +0.0 | 2026-04-24T11:32:05+00:00 | 0 |
 | ch | [Evernote Scannable](https://apps.apple.com/ch/app/id883338188) | 11,622 | +0.0 | 2025-12-01T20:00:12+00:00 | 0 |
@@ -1008,7 +1008,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [Calculator - CalcRight](https://apps.apple.com/us/app/id932093526) | 885 | +0.0 | 2025-07-08T08:19:36+00:00 | 0 |
 | au | [Toolbox - Measure Tool Box](https://apps.apple.com/au/app/id933528345) | 1,783 | +0.0 | 2023-12-16T08:50:40+00:00 | 0 |
 | jp | [Pitch - 絶対音感プレイグラウンド](https://apps.apple.com/jp/app/id942373213) | 563 | +0.0 | 2026-08-16T04:46:39+00:00 | 0 |
-| sa | [اختبار الغباء / أثبت أنك عبقري](https://apps.apple.com/sa/app/id942404315) | 1,809 | +0.0 | 2023-11-22T15:08:22+00:00 | 0 |
+| sa | [اختبار الغباء / أثبت أنك عبقري](https://apps.apple.com/sa/app/id942404315) | 1,808 | +0.0 | 2023-11-22T15:08:22+00:00 | 0 |
 | ru | [Skyward](https://apps.apple.com/ru/app/id943273841) | 501 | +0.0 | 2022-08-17T09:46:59+00:00 | 0 |
 | au | [FishTrack - Charts & Forecasts](https://apps.apple.com/au/app/id952022603) | 1,562 | +0.0 | 2026-07-26T20:38:06+00:00 | 0 |
 | us | [FishTrack - Charts & Forecasts](https://apps.apple.com/us/app/id952022603) | 6,289 | +0.0 | 2025-12-04T02:07:05+00:00 | 0 |
@@ -1030,7 +1030,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | ae | [Browser and Documents Plus](https://apps.apple.com/ae/app/id979402624) | 665 | +0.0 | 2024-08-12T03:55:31+00:00 | 0 |
 | sa | [Browser and Documents Plus](https://apps.apple.com/sa/app/id979402624) | 882 | +0.0 | 2024-10-14T21:06:58+00:00 | 0 |
 | ae | [Sibha سبحة](https://apps.apple.com/ae/app/id981945441) | 1,184 | +0.0 | 2025-08-20T06:16:13+00:00 | 0 |
-| sa | [Sibha سبحة](https://apps.apple.com/sa/app/id981945441) | 8,114 | +0.0 | 2026-08-18T14:38:41+00:00 | 0 |
+| sa | [Sibha سبحة](https://apps.apple.com/sa/app/id981945441) | 8,120 | +0.0 | 2026-08-18T14:38:41+00:00 | 0 |
 | au | [Baby Tracker: breast feeding +](https://apps.apple.com/au/app/id985523028) | 545 | +0.0 | 2024-04-23T05:52:44+00:00 | 0 |
 | ca | [Baby Sleep Tracker + Feeding](https://apps.apple.com/ca/app/id985523028) | 1,527 | +0.0 | 2023-06-02T23:53:24+00:00 | 0 |
 | fr | [Carnet de Bébé + suivi sommeil](https://apps.apple.com/fr/app/id985523028) | 8,822 | +0.0 | 2026-05-28T16:19:09+00:00 | 0 |
@@ -1049,10 +1049,9 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | tw | [蚊子管家 - 无辐射声波防蚊驱蚊](https://apps.apple.com/tw/app/id996317077) | 1,387 | +0.0 | 2025-06-01T00:10:31+00:00 | 0 |
 | ru | [Лунный посевной календарь](https://apps.apple.com/ru/app/id996500688) | 934 | +0.0 | 2026-07-07T12:39:45+00:00 | 0 |
 | kr | [Baby's day](https://apps.apple.com/kr/app/id999252221) | 1,340 | +0.0 | 2024-11-25T22:03:40+00:00 | 0 |
-| sa | [مسبحة التسبيح السبحة الذكية](https://apps.apple.com/sa/app/id1004571966) | 876 | +0.0 | 2026-02-12T22:12:10+00:00 | 0 |
 | ru | [Лабиринт.ру — книжный магазин](https://apps.apple.com/ru/app/id1008650482) | 21,060 | — | 2025-05-19T11:38:47+00:00 | 0 |
 | us | [Wallpaper Fix - Fit your Home & Lock.screen Images with Filters, Frames, Stickers & Many More!](https://apps.apple.com/us/app/id1016302379) | 1,359 | +0.0 | 2023-09-27T06:03:20+00:00 | 0 |
-| il | [نظرية التعلم - תאוריה בערבית](https://apps.apple.com/il/app/id1018875600) | 1,083 | +0.0 | 2025-12-28T14:54:37+00:00 | 0 |
+| il | [نظرية التعلم - תאוריה בערבית](https://apps.apple.com/il/app/id1018875600) | 1,082 | +0.0 | 2025-12-28T14:54:37+00:00 | 0 |
 | jp | [社畜してやる！！【放置×シナリオ】](https://apps.apple.com/jp/app/id1022698950) | 1,946 | +0.0 | 2026-06-10T13:08:14+00:00 | 0 |
 | gb | [Video Teleprompter Lite](https://apps.apple.com/gb/app/id1031079244) | 523 | +0.0 | 2025-04-28T01:46:25+00:00 | 0 |
 | au | [Trade Island](https://apps.apple.com/au/app/id1031509294) | 704 | +0.0 | 2026-01-18T10:16:04+00:00 | 0 |
@@ -1062,6 +1061,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | gb | [Tasbeeh - Golden Tap Counter](https://apps.apple.com/gb/app/id1036791901) | 836 | +0.0 | 2026-05-29T01:19:37+00:00 | 0 |
 | us | [Tasbeeh - Golden Tap Counter](https://apps.apple.com/us/app/id1036791901) | 597 | — | 2026-07-05T17:06:39+00:00 | 0 |
 | de | [iFahrschulTheorie Führerschein](https://apps.apple.com/de/app/id1041702034) | 3,711 | +0.0 | 2025-07-18T16:35:45+00:00 | 0 |
+| sa | [Euro Truck Evolution (Sim)](https://apps.apple.com/sa/app/id1049690694) | 1,114 | +0.0 | 2025-10-20T06:22:40+00:00 | 0 |
 | ae | [My Town : Beach Picnic](https://apps.apple.com/ae/app/id1052355709) | 672 | +0.0 | 2020-08-22T17:24:22+00:00 | 0 |
 | sa | [My Town : Beach Picnic](https://apps.apple.com/sa/app/id1052355709) | 3,237 | +0.0 | 2020-04-30T01:00:56+00:00 | 0 |
 | ru | [Слушай аудиокниги.](https://apps.apple.com/ru/app/id1053906305) | 25,839 | +0.0 | 2026-04-22T18:46:58+00:00 | 0 |
@@ -1090,7 +1090,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | dk | [My Town : Hotel](https://apps.apple.com/dk/app/id1105408313) | 531 | +0.0 | 2021-01-27T07:54:49+00:00 | 0 |
 | sa | [My Town : Hotel](https://apps.apple.com/sa/app/id1105408313) | 922 | +0.0 | 2022-08-13T17:46:34+00:00 | 0 |
 | us | [Connecticut DMV Test Reviewer](https://apps.apple.com/us/app/id1111430273) | 712 | +0.0 | 2026-07-22T20:17:03+00:00 | 0 |
-| ae | [Athkar Almuslim   أذكار المسلم](https://apps.apple.com/ae/app/id1113917433) | 1,137 | — | 2026-07-21T14:26:23+00:00 | 0 |
+| ae | [Athkar Almuslim   أذكار المسلم](https://apps.apple.com/ae/app/id1113917433) | 1,137 | +0.0 | 2026-07-21T14:26:23+00:00 | 0 |
 | jp | [本日開店猫カフェレストラン-経営シュミレーションゲーム-](https://apps.apple.com/jp/app/id1113934892) | 528 | +0.0 | 2025-11-18T06:13:02+00:00 | 0 |
 | dk | [Speedometer∞](https://apps.apple.com/dk/app/id1114655078) | 535 | +0.0 | 2025-10-13T20:53:09+00:00 | 0 |
 | se | [Speedometer∞](https://apps.apple.com/se/app/id1114655078) | 576 | +0.0 | 2026-06-17T18:11:49+00:00 | 0 |
@@ -1101,7 +1101,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | ru | [Sky and Moon phases calendar](https://apps.apple.com/ru/app/id1124972125) | 5,360 | — | 2024-01-12T10:33:11+00:00 | 0 |
 | us | [Cat Sounds Dog Translator](https://apps.apple.com/us/app/id1130405805) | 2,729 | +0.0 | 2026-07-04T18:42:10+00:00 | 0 |
 | fr | [Quiz Code de la Route](https://apps.apple.com/fr/app/id1131181822) | 1,067 | +0.0 | 2021-05-20T20:04:53+00:00 | 0 |
-| ae | [اذكار الصباح والمساء - بدون نت](https://apps.apple.com/ae/app/id1135852751) | 820 | +0.0 | 2022-11-14T11:09:28+00:00 | 0 |
+| ae | [اذكار الصباح والمساء - بدون نت](https://apps.apple.com/ae/app/id1135852751) | 821 | +0.0 | 2022-11-14T11:09:28+00:00 | 0 |
 | gb | [Countdown with widget](https://apps.apple.com/gb/app/id1141938747) | 1,002 | +0.0 | 2023-11-26T20:01:45+00:00 | 0 |
 | us | [OBD2 Expert](https://apps.apple.com/us/app/id1142156521) | 737 | +0.0 | 2024-11-12T23:10:59+00:00 | 0 |
 | ru | [Бизнес книги](https://apps.apple.com/ru/app/id1144074644) | 635 | +0.0 | 2022-05-08T16:44:18+00:00 | 0 |
@@ -1143,6 +1143,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | kr | [체중 감량 집에서 운동](https://apps.apple.com/kr/app/id1215301573) | 10,830 | +0.0 | 2024-01-29T10:35:08+00:00 | 0 |
 | gb | [Piano With Songs- Learn to Play Piano Keyboard App](https://apps.apple.com/gb/app/id1217278134) | 884 | +0.0 | 2025-08-27T12:15:47+00:00 | 0 |
 | ru | [Flipping Legend](https://apps.apple.com/ru/app/id1218046599) | 654 | +0.0 | 2023-06-21T20:46:55+00:00 | 0 |
+| il | [סופרים וזוכרים - ספירת העומר](https://apps.apple.com/il/app/id1220693649) | 1,677 | — | 2026-05-18T17:59:36+00:00 | 0 |
 | ae | [SkyVPN - Unlimited VPN Proxy](https://apps.apple.com/ae/app/id1225558991) | 11,278 | +0.0 | 2026-03-01T11:50:11+00:00 | 0 |
 | dk | [My Town : Airport](https://apps.apple.com/dk/app/id1226352898) | 959 | +0.0 | 2019-02-26T18:36:37+00:00 | 0 |
 | no | [My Town : Airport](https://apps.apple.com/no/app/id1226352898) | 679 | +0.0 | 2025-12-13T15:49:07+00:00 | 0 |
@@ -1199,6 +1200,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | tw | [精準測量工具箱](https://apps.apple.com/tw/app/id1349659723) | 680 | +0.0 | 2022-12-11T15:03:38+00:00 | 0 |
 | us | [ToolBox: AR Ruler, Level Tool](https://apps.apple.com/us/app/id1349659723) | 1,015 | +0.0 | 2023-11-23T13:10:04+00:00 | 0 |
 | sa | [My Town : ICEME Amusement Park](https://apps.apple.com/sa/app/id1351178306) | 573 | +0.0 | 2018-12-20T11:16:03+00:00 | 0 |
+| il | [Teo - לימוד תאוריה - תאו](https://apps.apple.com/il/app/id1352838102) | 1,592 | +0.0 | 2023-09-20T15:51:17+00:00 | 0 |
 | us | [Weather: Saildrone Forecast](https://apps.apple.com/us/app/id1357833526) | 547 | +0.0 | 2026-06-19T23:52:41+00:00 | 0 |
 | sa | [My Town : Street Fun](https://apps.apple.com/sa/app/id1359676698) | 530 | +0.0 | 2021-03-08T14:08:29+00:00 | 0 |
 | ca | [قران كريم بدون انترنت](https://apps.apple.com/ca/app/id1361573359) | 1,045 | +0.0 | 2025-08-09T04:40:17+00:00 | 0 |
@@ -1222,7 +1224,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | tw | [節拍器 - 高精度](https://apps.apple.com/tw/app/id1383322176) | 928 | +0.0 | 2026-01-30T21:43:22+00:00 | 0 |
 | gb | [Learner Driver Starter Kit UK](https://apps.apple.com/gb/app/id1385072358) | 2,728 | +0.0 | 2023-01-27T20:31:00+00:00 | 0 |
 | tw | [花卉识别-拍图像识别花花草草](https://apps.apple.com/tw/app/id1385981273) | 1,999 | +0.0 | 2026-05-31T03:35:07+00:00 | 0 |
-| hk | [识花神器-形色](https://apps.apple.com/hk/app/id1387854964) | 1,398 | +0.0 | 2025-10-27T14:20:15+00:00 | 0 |
+| hk | [识花神器-形色](https://apps.apple.com/hk/app/id1387854964) | 1,399 | +0.0 | 2025-10-27T14:20:15+00:00 | 0 |
 | tw | [识花神器-形色](https://apps.apple.com/tw/app/id1387854964) | 862 | +0.0 | 2024-04-12T07:45:28+00:00 | 0 |
 | ru | [Piano Academy by Yokee Music](https://apps.apple.com/ru/app/id1390574671) | 3,202 | +0.0 | 2026-06-20T07:23:08+00:00 | 0 |
 | de | [Piano Crush - Klavier Spiele](https://apps.apple.com/de/app/id1392338617) | 652 | +0.0 | 2024-01-11T06:45:38+00:00 | 0 |
@@ -1273,7 +1275,6 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | sa | [Wanly Online](https://apps.apple.com/sa/app/id1459501347) | 1,246 | +0.0 | 2026-03-22T11:39:54+00:00 | 0 |
 | jp | [LETTY おしゃれフォント-かわいい日本語文字に変更レティ](https://apps.apple.com/jp/app/id1460645825) | 6,955 | +0.0 | 2025-09-25T07:00:21+00:00 | 0 |
 | ae | [سنن - أذكار يومية لكل مسلم](https://apps.apple.com/ae/app/id1460779836) | 1,018 | +0.0 | 2023-09-04T10:19:53+00:00 | 0 |
-| sa | [سنن - أذكار يومية لكل مسلم](https://apps.apple.com/sa/app/id1460779836) | 10,053 | +0.0 | 2026-09-11T14:19:56+00:00 | 0 |
 | us | [The Weather Forecast App](https://apps.apple.com/us/app/id1461065428) | 50,628 | +0.0 | 2026-03-27T17:12:54+00:00 | 0 |
 | sa | [Number Lookup: Who is calling?](https://apps.apple.com/sa/app/id1463138162) | 5,358 | +0.0 | 2026-01-05T08:39:37+00:00 | 0 |
 | ru | [Voyage: Фото & Видео Редактор](https://apps.apple.com/ru/app/id1464291580) | 1,060 | +0.0 | 2026-08-17T15:09:22+00:00 | 0 |
@@ -1294,14 +1295,17 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | ru | [Ежедневник, Планировщик, Дела](https://apps.apple.com/ru/app/id1482922018) | 1,271 | — | 2026-01-11T18:15:17+00:00 | 0 |
 | ru | [Циферблаты и обои для часов](https://apps.apple.com/ru/app/id1482971107) | 648 | +0.0 | 2026-03-10T20:26:02+00:00 | 0 |
 | gb | [Live Sport Channels](https://apps.apple.com/gb/app/id1483886821) | 1,801 | +0.0 | 2026-02-18T19:22:22+00:00 | 0 |
+| ae | [Muslim Muna:Azkar, Prayer Time](https://apps.apple.com/ae/app/id1486560555) | 1,717 | +0.0 | 2026-03-28T16:50:56+00:00 | 0 |
 | us | [imo live](https://apps.apple.com/us/app/id1488043448) | 672 | +0.0 | 2025-03-26T03:22:08+00:00 | 0 |
 | us | [Story Saver ∞](https://apps.apple.com/us/app/id1488074449) | 2,039 | +0.0 | 2026-06-23T01:04:02+00:00 | 0 |
 | tw | [吉他调音器高精度版 - 专业的吉他调音模拟器](https://apps.apple.com/tw/app/id1488743037) | 656 | +0.0 | 2025-05-04T04:22:20+00:00 | 0 |
 | gb | [UK Road Signs: Test and Theory](https://apps.apple.com/gb/app/id1489859363) | 1,634 | +0.0 | 2026-01-27T19:18:56+00:00 | 0 |
 | sa | [All Smart Remote Controls TV](https://apps.apple.com/sa/app/id1491594271) | 1,328 | +0.0 | 2021-09-03T08:44:41+00:00 | 0 |
-| sa | [Facekit AI](https://apps.apple.com/sa/app/id1491764607) | 1,608 | +0.0 | 2021-02-12T19:19:00+00:00 | 0 |
+| sa | [Facekit AI](https://apps.apple.com/sa/app/id1491764607) | 1,609 | +0.0 | 2021-02-12T19:19:00+00:00 | 0 |
 | us | [Pass Permit Test DMV -Drivify](https://apps.apple.com/us/app/id1493939094) | 4,163 | +0.0 | 2026-01-03T19:35:09+00:00 | 0 |
-| ru | [Qibla compass](https://apps.apple.com/ru/app/id1496141986) | 752 | — | 2025-10-29T00:01:23+00:00 | 0 |
+| hk | [Crash Delivery: 汽車模擬，破壞模擬器](https://apps.apple.com/hk/app/id1494327881) | 808 | +0.0 | 2021-04-12T05:28:12+00:00 | 0 |
+| sa | [Calculator for Pad](https://apps.apple.com/sa/app/id1494441803) | 654 | +0.0 | 2025-10-11T00:23:11+00:00 | 0 |
+| ru | [Qibla compass / Кибла компас](https://apps.apple.com/ru/app/id1496141986) | 752 | — | 2025-10-29T00:01:23+00:00 | 0 |
 | gb | [NIV Bible The Holy Version](https://apps.apple.com/gb/app/id1498061633) | 2,935 | — | 2026-01-06T14:41:02+00:00 | 0 |
 | jp | [ペットノート - 家族で共有できるペットの健康管理](https://apps.apple.com/jp/app/id1502371877) | 1,678 | +0.0 | 2025-04-04T22:41:17+00:00 | 0 |
 | ru | [Циферблаты](https://apps.apple.com/ru/app/id1502819074) | 1,072 | +0.0 | 2024-02-05T01:28:52+00:00 | 0 |
@@ -1314,12 +1318,10 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | ca | [Radar & Weather Forecast](https://apps.apple.com/ca/app/id1520179063) | 1,204 | +0.0 | 2023-06-08T21:01:42+00:00 | 0 |
 | us | [NOAA Radar & Weather Forecast](https://apps.apple.com/us/app/id1520179063) | 76,077 | +0.0 | 2026-08-25T12:53:38+00:00 | 0 |
 | jp | [時計 - 広告なし](https://apps.apple.com/jp/app/id1522242289) | 895 | +0.0 | 2026-09-10T23:01:39+00:00 | 0 |
-| sa | [Period tracker, calendar](https://apps.apple.com/sa/app/id1522679787) | 785 | +0.0 | 2026-05-23T14:07:02+00:00 | 0 |
 | us | [VIN Check & Decoder](https://apps.apple.com/us/app/id1524926492) | 1,553 | +0.0 | 2026-09-10T14:53:31+00:00 | 0 |
 | au | [Widget Box Interactive Widgets](https://apps.apple.com/au/app/id1527561558) | 3,465 | +0.0 | 2026-05-13T07:56:49+00:00 | 0 |
 | ca | [Widget Box Interactive Widgets](https://apps.apple.com/ca/app/id1527561558) | 4,224 | +0.0 | 2025-12-03T01:40:37+00:00 | 0 |
 | gb | [Widget Box Interactive Widgets](https://apps.apple.com/gb/app/id1527561558) | 11,209 | +0.0 | 2026-05-11T20:18:18+00:00 | 0 |
-| ae | [Convert Image To PDF tools](https://apps.apple.com/ae/app/id1527885081) | 826 | +0.0 | 2025-12-04T01:36:28+00:00 | 0 |
 | kr | [멤버십 : 홈화면 위젯](https://apps.apple.com/kr/app/id1528124789) | 574 | +0.0 | 2025-05-21T13:54:22+00:00 | 0 |
 | tw | [注音學習卡 PRO](https://apps.apple.com/tw/app/id1528339444) | 1,561 | +0.0 | 2026-08-17T07:20:59+00:00 | 0 |
 | us | [Macro Calculator By Fittur](https://apps.apple.com/us/app/id1528635016) | 4,121 | +0.0 | 2026-09-08T20:21:19+00:00 | 0 |
@@ -1350,7 +1352,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [The Bible - Verse & Prayer](https://apps.apple.com/us/app/id1539702617) | 39,192 | +0.0 | 2026-03-31T13:04:52+00:00 | 0 |
 | us | [OptionStrat: Options Toolkit](https://apps.apple.com/us/app/id1541714905) | 1,927 | — | 2026-07-18T04:42:13+00:00 | 0 |
 | us | [GPS Speedometer: Speed Tracker](https://apps.apple.com/us/app/id1542016762) | 5,562 | +0.0 | 2026-02-19T00:49:59+00:00 | 0 |
-| sa | [Math Solver Homework helper](https://apps.apple.com/sa/app/id1542525934) | 4,212 | +0.0 | 2024-02-19T00:24:07+00:00 | 0 |
+| sa | [Math Solver Homework helper](https://apps.apple.com/sa/app/id1542525934) | 4,213 | +0.0 | 2024-02-19T00:24:07+00:00 | 0 |
 | us | [Photo Enhancer - EnhanceFox AI](https://apps.apple.com/us/app/id1544212575) | 3,296 | +0.0 | 2026-08-28T11:21:09+00:00 | 0 |
 | jp | [運転免許の学科試験｜自動車免許の免許学科試験の問題集](https://apps.apple.com/jp/app/id1546356944) | 1,090 | +0.0 | 2026-09-02T09:24:27+00:00 | 0 |
 | ae | [TikSave - Save TikTok Video](https://apps.apple.com/ae/app/id1548135477) | 3,371 | +0.0 | 2025-06-01T18:23:57+00:00 | 0 |
@@ -1376,7 +1378,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | se | [Widgets Kit Teman & Ikoner](https://apps.apple.com/se/app/id1571099447) | 1,413 | +0.0 | 2024-05-12T11:50:03+00:00 | 0 |
 | kr | [강아지 카페 타이쿤 - 음료를 만들고 카페를 운영!](https://apps.apple.com/kr/app/id1574143572) | 2,035 | +0.0 | 2026-08-01T06:58:59+00:00 | 0 |
 | fr | [FastPass - QR Code Widget](https://apps.apple.com/fr/app/id1577102516) | 1,247 | +0.0 | 2022-01-15T20:40:05+00:00 | 0 |
-| il | [Offroad Car Simulator 2024](https://apps.apple.com/il/app/id1578165378) | 1,810 | +0.0 | 2026-07-20T11:45:02+00:00 | 0 |
+| il | [Offroad Car Simulator 2024](https://apps.apple.com/il/app/id1578165378) | 1,809 | +0.0 | 2026-07-20T11:45:02+00:00 | 0 |
 | fr | [Devis facile!](https://apps.apple.com/fr/app/id1586993321) | 1,156 | +0.0 | 2025-02-20T20:13:13+00:00 | 0 |
 | jp | [QRコードリーダー ・ QRコード読み取りアプリ](https://apps.apple.com/jp/app/id1589950967) | 546 | +0.0 | 2025-07-27T11:48:25+00:00 | 0 |
 | gb | [Weather Plus: Radar & Forecast](https://apps.apple.com/gb/app/id1594543444) | 1,177 | +0.0 | 2025-07-14T16:55:07+00:00 | 0 |
@@ -1424,7 +1426,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | jp | [BalanceMe-健康AIと自己管理](https://apps.apple.com/jp/app/id6469513178) | 536 | +0.0 | 2026-08-16T10:51:00+00:00 | 0 |
 | us | [Genius AI: Tutor & Math Helper](https://apps.apple.com/us/app/id6470283161) | 1,892 | +0.0 | 2024-12-04T03:55:22+00:00 | 0 |
 | jp | [Harmoni - 健康と睡眠](https://apps.apple.com/jp/app/id6474233032) | 2,097 | +0.0 | 2025-12-01T03:18:34+00:00 | 0 |
-| sa | [اختبار رخصة القيادة السعودي](https://apps.apple.com/sa/app/id6474456531) | 832 | +0.0 | 2025-09-27T05:58:42+00:00 | 0 |
+| sa | [اختبار رخصة القيادة السعودي](https://apps.apple.com/sa/app/id6474456531) | 833 | +0.0 | 2025-09-27T05:58:42+00:00 | 0 |
 | jp | [Daily Health - 健康管理とルーティーン](https://apps.apple.com/jp/app/id6478650062) | 604 | +0.0 | 2026-02-15T10:24:06+00:00 | 0 |
 | us | [Bug ID - Insect Identifier](https://apps.apple.com/us/app/id6499542846) | 846 | +0.0 | 2026-08-20T13:47:50+00:00 | 0 |
 | ru | [ShareMe: Fast File Sharing](https://apps.apple.com/ru/app/id6503259288) | 3,132 | — | 2026-09-04T09:38:13+00:00 | 0 |

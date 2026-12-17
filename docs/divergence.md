@@ -26,7 +26,6 @@
 
 | Гео | Запрос | Было | Стало | Приложение |
 |---|---|---|---|---|
-| hk | 錶面 | 47 | **4** | [MoodyWatch：手錶壓力檢測HRV情緒&自訂錶盤錶面](https://apps.apple.com/hk/app/id6739497170) |
 | gb | barometer fishing | 48 | **5** | [FishMeteo–Sea Fishing Forecast](https://apps.apple.com/gb/app/id6642685585) |
 | dk | skatteberegner | 48 | **5** | [SnapSeek - AI Search Assistant](https://apps.apple.com/dk/app/id6453469526) |
 | no | surdeig | 46 | **4** | [Loafy: Sourdough Bread Baking](https://apps.apple.com/no/app/id6804445252) |
@@ -34,10 +33,11 @@
 | ca | audiobook player | 44 | **2** | [Smart AudioBook Player](https://apps.apple.com/ca/app/id6838705624) |
 | ae | تحويل الصوت إلى نص | 46 | **4** | [TurboNote - AI Note Taker](https://apps.apple.com/ae/app/id6711335948) |
 | jp | 車 費用 | 49 | **8** | [Garage: 車の管理・メンテナンス記録](https://apps.apple.com/jp/app/id6811359298) |
+| hk | 錶面 | 47 | **6** | [MoodyWatch：手錶壓力檢測HRV情緒&自訂錶盤錶面](https://apps.apple.com/hk/app/id6739497170) |
 | us | tire size calculator | 46 | **6** | [Tire Size Calculator & Gearing](https://apps.apple.com/us/app/id6840996071) |
 | us | recipe scaler | 41 | **2** | [ChefScale: Recipe Scaling](https://apps.apple.com/us/app/id6759728525) |
+| sa | ملقن نصوص | 45 | **6** | [Recitavo: Teleprompter](https://apps.apple.com/sa/app/id6841695108) |
 | jp | 電気工事 計算 | 47 | **8** | [第一種電気工事士 2027年度上期 予想問題付き過去問集](https://apps.apple.com/jp/app/id6825296265) |
 | ie | stud finder | 50 | **11** | [Stud Finder - Wall Scanner](https://apps.apple.com/ie/app/id1624934793) |
 | ch | rezept umrechnen | 42 | **3** | [FryFox: Airfryer Rezepte](https://apps.apple.com/ch/app/id6843386194) |
 | hk | 餵奶記錄 | 47 | **9** | [Feeding Tracker: Nursing Log](https://apps.apple.com/hk/app/id6759208617) |
-| de | stricken app | 46 | **8** | [Knit Mi One](https://apps.apple.com/de/app/id6828423478) |
