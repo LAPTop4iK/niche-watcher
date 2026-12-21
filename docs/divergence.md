@@ -33,6 +33,7 @@
 | hk | 錶面 | 47 | **6** | [MoodyWatch：手錶壓力檢測HRV情緒&自訂錶盤錶面](https://apps.apple.com/hk/app/id6739497170) |
 | de | punktezähler | 49 | **8** | [Anzeigetafel: Punktezähler](https://apps.apple.com/de/app/id6762971390) |
 | sa | ملقن نصوص | 45 | **6** | [Recitavo: Teleprompter](https://apps.apple.com/sa/app/id6841695108) |
+| kr | 반려동물 건강 기록 | 47 | **8** | [PetMate: AI 반려동물 건강관리·급여·체중 기록](https://apps.apple.com/kr/app/id6799696225) |
 | ie | stud finder | 50 | **11** | [Stud Finder - Wall Scanner](https://apps.apple.com/ie/app/id1624934793) |
 | ch | rezept umrechnen | 42 | **3** | [FryFox: Airfryer Rezepte](https://apps.apple.com/ch/app/id6843386194) |
 | au | plant identifier | 46 | **7** | [Plant Scanner - Care & Disease](https://apps.apple.com/au/app/id6761690815) |
@@ -40,4 +41,3 @@
 | hk | 餵奶記錄 | 47 | **9** | [Feeding Tracker: Nursing Log](https://apps.apple.com/hk/app/id6759208617) |
 | gb | barometer fishing | 42 | **4** | [My Fishing app Barometer & Log](https://apps.apple.com/gb/app/id6825701969) |
 | ch | auto kosten | 46 | **8** | [FuelUp – Autokosten](https://apps.apple.com/ch/app/id1552063185) |
-| ae | ملقن نصوص | 42 | **4** | [Teleprompter for Creators](https://apps.apple.com/ae/app/id6477770039) |
