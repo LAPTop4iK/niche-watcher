@@ -31,13 +31,13 @@
 | no | surdeig | 46 | **4** | [Loafy: Sourdough Bread Baking](https://apps.apple.com/no/app/id6804445252) |
 | ae | تحويل الصوت إلى نص | 46 | **4** | [TurboNote - AI Note Taker](https://apps.apple.com/ae/app/id6711335948) |
 | hk | 錶面 | 47 | **6** | [MoodyWatch：手錶壓力檢測HRV情緒&自訂錶盤錶面](https://apps.apple.com/hk/app/id6739497170) |
+| ch | obd2 scanner | 47 | **6** | [Car Scanner⁮ ELM OBD2 327](https://apps.apple.com/ch/app/id6754900168) |
 | ca | reading tracker | 47 | **7** | [Book Tracker pro](https://apps.apple.com/ca/app/id6751107879) |
 | sa | ملقن نصوص | 45 | **6** | [Recitavo: Teleprompter](https://apps.apple.com/sa/app/id6841695108) |
 | kr | 반려동물 건강 기록 | 47 | **8** | [PetMate: AI 반려동물 건강관리·급여·체중 기록](https://apps.apple.com/kr/app/id6799696225) |
 | ie | stud finder | 50 | **11** | [Stud Finder - Wall Scanner](https://apps.apple.com/ie/app/id1624934793) |
-| ch | rezept umrechnen | 42 | **3** | [FryFox: Airfryer Rezepte](https://apps.apple.com/ch/app/id6843386194) |
 | jp | 月齢 釣り | 45 | **7** | [潮時刻:潮見表・タイドグラフ・釣りサーフィン](https://apps.apple.com/jp/app/id6755632982) |
 | hk | 餵奶記錄 | 47 | **9** | [Feeding Tracker: Nursing Log](https://apps.apple.com/hk/app/id6759208617) |
 | gb | permit test | 48 | **10** | [Driving Theory Test UK Prep](https://apps.apple.com/gb/app/id6738348220) |
-| ch | auto kosten | 46 | **8** | [FuelUp – Autokosten](https://apps.apple.com/ch/app/id1552063185) |
 | au | score keeper | 43 | **5** | [Score Keeper: Points & Rounds](https://apps.apple.com/au/app/id6758730363) |
+| au | mushroom identifier | 47 | **9** | [Mushroom Identifier - Fungi ID](https://apps.apple.com/au/app/id1537299577) |
