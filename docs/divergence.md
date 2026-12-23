@@ -26,18 +26,18 @@
 
 | Гео | Запрос | Было | Стало | Приложение |
 |---|---|---|---|---|
-| dk | skatteberegner | 48 | **5** | [SnapSeek - AI Search Assistant](https://apps.apple.com/dk/app/id6453469526) |
 | ca | dynamic island app | 47 | **4** | [Pixel Pet Widget: Island Pet](https://apps.apple.com/ca/app/id6445975134) |
-| no | surdeig | 46 | **4** | [Loafy: Sourdough Bread Baking](https://apps.apple.com/no/app/id6804445252) |
 | ae | تحويل الصوت إلى نص | 46 | **4** | [TurboNote - AI Note Taker](https://apps.apple.com/ae/app/id6711335948) |
 | hk | 錶面 | 47 | **6** | [MoodyWatch：手錶壓力檢測HRV情緒&自訂錶盤錶面](https://apps.apple.com/hk/app/id6739497170) |
 | ch | obd2 scanner | 47 | **6** | [Car Scanner⁮ ELM OBD2 327](https://apps.apple.com/ch/app/id6754900168) |
+| sg | road signs quiz | 45 | **5** | [UK Road Signs Quiz](https://apps.apple.com/sg/app/id1352931954) |
+| no | dagens bibelvers | 45 | **5** | [Bible Verse of the Day - KJV](https://apps.apple.com/no/app/id6772255635) |
 | sa | ملقن نصوص | 45 | **6** | [Recitavo: Teleprompter](https://apps.apple.com/sa/app/id6841695108) |
 | kr | 반려동물 건강 기록 | 47 | **8** | [PetMate: AI 반려동물 건강관리·급여·체중 기록](https://apps.apple.com/kr/app/id6799696225) |
-| ie | stud finder | 50 | **11** | [Stud Finder - Wall Scanner](https://apps.apple.com/ie/app/id1624934793) |
+| ie | cat feeding reminder | 43 | **4** | [Catwise AI: Cat Parenting app](https://apps.apple.com/ie/app/id6758862706) |
 | tw | 卡路里計算 | 44 | **6** | [HelloCalory AI 熱量計算器・卡路里計算機](https://apps.apple.com/tw/app/id6760679038) |
+| sg | qibla compass | 48 | **10** | [Qibla Compass - Qibla Locator](https://apps.apple.com/sg/app/id1645688170) |
+| se | poängräknare | 48 | **10** | [ScoreFast: Poängräknare](https://apps.apple.com/se/app/id6761025098) |
+| nz | row counter knitting | 45 | **7** | [KnitRow: Knit Row Counter](https://apps.apple.com/nz/app/id6686405384) |
+| ie | invoice generator | 47 | **9** | [Invoice Maker | Estimate](https://apps.apple.com/ie/app/id6838743562) |
 | hk | 餵奶記錄 | 47 | **9** | [Feeding Tracker: Nursing Log](https://apps.apple.com/hk/app/id6759208617) |
-| ca | qibla compass | 44 | **6** | [QiblaGo: Qibla Compass](https://apps.apple.com/ca/app/id6830456301) |
-| at | rezept umrechnen | 42 | **4** | [FryFox: Airfryer Rezepte](https://apps.apple.com/at/app/id6843386194) |
-| ae | ملقن نصوص | 42 | **4** | [Teleprompter for Creators](https://apps.apple.com/ae/app/id6477770039) |
-| tw | 旅行記帳 | 47 | **10** | [Flyfolio：一站式旅遊管家](https://apps.apple.com/tw/app/id6839036042) |
