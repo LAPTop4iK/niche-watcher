@@ -1,6 +1,6 @@
 # Demand Report — свежая активность, не доказательство платежей
 
-Метод activity-v5. Пересчёт 2026-12-24T18:43:33Z. Кандидатов: 1329.
+Метод activity-v5. Пересчёт 2026-12-24T19:40:26Z. Кандидатов: 1329.
 
 ALIVE: 439 · WEAK: 172 · UNKNOWN: 83 · NO_RECENT_EVIDENCE: 635
 
@@ -22,7 +22,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | gb | [Study Bunny: Focus Timer](https://apps.apple.com/gb/app/id1478345385) | 16,255 | +409.8 | 2026-12-17T20:06:43+00:00 | 76 |
 | jp | [ソラリ - 青空文庫から本の世界へ](https://apps.apple.com/jp/app/id1207167864) | 18,542 | +183.5 | 2026-12-17T10:12:04+00:00 | 75 |
 | ru | [Дни Рождения + Важные Даты](https://apps.apple.com/ru/app/id1231593938) | 3,077 | — | 2026-12-18T05:26:52+00:00 | 70 |
-| ru | [Контакт - клиент для ВК](https://apps.apple.com/ru/app/id1090754155) | 7,326 | — | 2026-12-18T05:33:27+00:00 | 69 |
+| ru | [Контакт - клиент для ВК](https://apps.apple.com/ru/app/id1090754155) | 7,326 | — | 2026-12-18T05:33:27+00:00 | 68 |
 | il | [PrayWay: Western Wall Compass](https://apps.apple.com/il/app/id1141680325) | 5,714 | +85.4 | 2026-12-22T16:46:31+00:00 | 67 |
 | tw | [MARU日文五十音特訓](https://apps.apple.com/tw/app/id1208009110) | 43,849 | +341.5 | 2026-12-18T04:32:40+00:00 | 64 |
 | gb | [Gboard – the Google Keyboard](https://apps.apple.com/gb/app/id1091700242) | 7,583 | +119.5 | 2026-12-15T17:21:42+00:00 | 61 |
@@ -159,7 +159,6 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | us | [Farkle Scorekeeper](https://apps.apple.com/us/app/id1271269413) | 2,565 | +38.4 | 2026-12-03T01:22:09+00:00 | 5 |
 | tw | [全能掃描翻譯-图片转文字提取翻译器](https://apps.apple.com/tw/app/id1362989622) | 10,870 | +0.0 | 2026-11-25T09:53:26+00:00 | 5 |
 | ru | [Steam Chat](https://apps.apple.com/ru/app/id1434890245) | 505 | — | 2026-12-08T12:05:27+00:00 | 5 |
-| ru | [WireGuard](https://apps.apple.com/ru/app/id1441195209) | 1,545 | — | 2026-10-21T11:13:09+00:00 | 5 |
 | us | [WireGuard](https://apps.apple.com/us/app/id1441195209) | 1,062 | +21.3 | 2026-12-18T01:17:32+00:00 | 5 |
 | gb | [Hours Tracker: Time Calculator](https://apps.apple.com/gb/app/id1468092377) | 6,413 | +34.1 | 2026-12-17T20:37:57+00:00 | 5 |
 | jp | [ビデオマスタープロ](https://apps.apple.com/jp/app/id1500098830) | 3,178 | +15.5 | 2026-11-27T14:28:33+00:00 | 5 |
@@ -195,6 +194,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | tw | [Veee+](https://apps.apple.com/tw/app/id1325003703) | 583 | +0.0 | 2026-12-07T01:46:20+00:00 | 4 |
 | us | [Encouraging Word](https://apps.apple.com/us/app/id1339362650) | 3,253 | +0.0 | 2026-12-04T19:18:54+00:00 | 4 |
 | sa | [Hisn – حصن](https://apps.apple.com/sa/app/id1434346841) | 8,600 | +0.0 | 2026-12-19T15:35:38+00:00 | 4 |
+| ru | [WireGuard](https://apps.apple.com/ru/app/id1441195209) | 1,545 | — | 2026-10-21T11:13:09+00:00 | 4 |
 | us | [Video Teleprompter](https://apps.apple.com/us/app/id1444106389) | 6,733 | +51.2 | 2026-12-15T23:22:01+00:00 | 4 |
 | us | [Counter≜](https://apps.apple.com/us/app/id1459852771) | 2,761 | +49.3 | 2026-10-30T20:23:27+00:00 | 4 |
 | us | [Find My Phone, Friends&Family](https://apps.apple.com/us/app/id1486315142) | 1,634 | +0.0 | 2026-11-17T21:31:56+00:00 | 4 |
