@@ -26,18 +26,18 @@
 
 | Гео | Запрос | Было | Стало | Приложение |
 |---|---|---|---|---|
-| ae | تحويل الصوت إلى نص | 46 | **4** | [TurboNote - AI Note Taker](https://apps.apple.com/ae/app/id6711335948) |
-| hk | 錶面 | 47 | **6** | [MoodyWatch：手錶壓力檢測HRV情緒&自訂錶盤錶面](https://apps.apple.com/hk/app/id6739497170) |
 | ch | obd2 scanner | 47 | **6** | [Car Scanner⁮ ELM OBD2 327](https://apps.apple.com/ch/app/id6754900168) |
 | sg | road signs quiz | 45 | **5** | [UK Road Signs Quiz](https://apps.apple.com/sg/app/id1352931954) |
 | no | dagens bibelvers | 45 | **5** | [Bible Verse of the Day - KJV](https://apps.apple.com/no/app/id6772255635) |
+| il | תכנון ארוחות | 46 | **6** | [Ramadan Table: Iftar Meal Plan](https://apps.apple.com/il/app/id6844284726) |
 | ca | row counter knitting | 47 | **7** | [Row Counter: Knitting Tally](https://apps.apple.com/ca/app/id6813451045) |
-| sa | ملقن نصوص | 45 | **6** | [Recitavo: Teleprompter](https://apps.apple.com/sa/app/id6841695108) |
 | kr | 반려동물 건강 기록 | 47 | **8** | [PetMate: AI 반려동물 건강관리·급여·체중 기록](https://apps.apple.com/kr/app/id6799696225) |
 | ie | cat feeding reminder | 43 | **4** | [Catwise AI: Cat Parenting app](https://apps.apple.com/ie/app/id6758862706) |
 | sg | qibla compass | 48 | **10** | [Qibla Compass - Qibla Locator](https://apps.apple.com/sg/app/id1645688170) |
 | se | poängräknare | 48 | **10** | [ScoreFast: Poängräknare](https://apps.apple.com/se/app/id6761025098) |
 | nz | row counter knitting | 45 | **7** | [KnitRow: Knit Row Counter](https://apps.apple.com/nz/app/id6686405384) |
 | ie | invoice generator | 47 | **9** | [Invoice Maker | Estimate](https://apps.apple.com/ie/app/id6838743562) |
-| hk | 餵奶記錄 | 47 | **9** | [Feeding Tracker: Nursing Log](https://apps.apple.com/hk/app/id6759208617) |
 | at | rezept umrechnen | 42 | **4** | [FryFox: Airfryer Rezepte](https://apps.apple.com/at/app/id6843386194) |
+| ae | حاسبة البناء | 44 | **6** | [حاسبة المقاول](https://apps.apple.com/ae/app/id6839362744) |
+| sg | pet health tracker | 50 | **13** | [Pet Health](https://apps.apple.com/sg/app/id6447807502) |
+| sg | moon phase hunting | 43 | **6** | [Solunar Best Hunting Times](https://apps.apple.com/sg/app/id883164832) |
