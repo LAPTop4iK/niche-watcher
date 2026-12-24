@@ -6,10 +6,11 @@
 
 | Категория | Запрос | Lang | Лидер | Оценок | Масштаб рынка лидера | Малый счётчик топ-10 (страна, оценок, масштаб) |
 |---|---|---|---|---:|---:|---|
-| widgets_watch | lock screen widget | en | [Widgetable: BFF on Your Screen](https://apps.apple.com/us/app/id1641107226) [us] | 391,980 | 239864 | ie (97, 766) |
-| diy_home | paint calculator | en | [Color Aura: Paint by Number](https://apps.apple.com/us/app/id6451237392) [us] | 178,856 | 239864 | sg (0, 4244) |
-| auto | mileage log | en | [MileIQ: Mileage Tracker & Log](https://apps.apple.com/us/app/id578830929) [us] | 117,798 | 239864 | sg (41, 4244) |
-| fitness_calc | pace calculator | en | [Pacer Pedometer: Step Counter](https://apps.apple.com/gb/app/id600446812) [gb] | 57,901 | 28957 | au (112, 9732), ca (169, 14625) |
-| religious | rosary counter | en | [Daily Holy Rosary Prayer App](https://apps.apple.com/us/app/id1085163534) [us] | 12,690 | 239864 | sg (33, 4244) |
-| boardgames | board game companion | en | [Board Kings: Dice Board Games](https://apps.apple.com/gb/app/id1116488672) [gb] | 10,866 | 28957 | sg (41, 4244) |
-| trades_pro | electrical code calculator | en | [Electrical Code-A-Day](https://apps.apple.com/us/app/id934222651) [us] | 9,387 | 239864 | sg (2, 4244) |
+| widgets_watch | lock screen widget | en | [Widgetable: BFF on Your Screen](https://apps.apple.com/us/app/id1641107226) [us] | 392,093 | 230842 | ie (97, 766) |
+| diy_home | paint calculator | en | [Color Aura: Paint by Number](https://apps.apple.com/us/app/id6451237392) [us] | 178,856 | 230842 | sg (0, 4244) |
+| auto | mileage log | en | [MileIQ: Mileage Tracker & Log](https://apps.apple.com/us/app/id578830929) [us] | 117,823 | 230842 | sg (41, 4244) |
+| fitness_calc | pace calculator | en | [Pacer Pedometer: Step Counter](https://apps.apple.com/gb/app/id600446812) [gb] | 57,889 | 22866 | ca (169, 14309) |
+| logistics_freight | load board | en | [RXO Drive: Free Load Board](https://apps.apple.com/us/app/id1268107798) [us] | 18,299 | 230842 | au (11, 9733) |
+| religious | rosary counter | en | [Daily Holy Rosary Prayer App](https://apps.apple.com/us/app/id1085163534) [us] | 12,690 | 230842 | sg (33, 4244) |
+| boardgames | board game companion | en | [Board Kings: Dice Board Games](https://apps.apple.com/gb/app/id1116488672) [gb] | 10,868 | 22866 | sg (41, 4244) |
+| trades_pro | electrical code calculator | en | [Electrical Code-A-Day](https://apps.apple.com/us/app/id934222651) [us] | 9,389 | 230842 | sg (2, 4244) |
