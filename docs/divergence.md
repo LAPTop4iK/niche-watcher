@@ -6,21 +6,21 @@
 
 | Рост A/30д | Стояние B/30д | A→B | Приложение | Категория |
 |---|---|---|---|---|
-| +902809 | +103696 | us→gb | [ChatGPT](https://apps.apple.com/us/app/chatgpt/id6448311069?uo=4) | chart:productivity |
-| +794404 | +62313 | us→au | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
-| +744956 | +28650 | us→au | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
-| +744956 | +63526 | us→gb | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
-| +794404 | +122604 | us→gb | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
-| +744956 | +76430 | us→ca | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
-| +648480 | +65898 | us→gb | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
-| +587767 | +86768 | us→gb | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
-| +436893 | +52831 | us→gb | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
-| +235415 | +132 | us→gb | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
-| +235415 | +6250 | us→au | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
-| +140028 | +7069 | us→au | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
-| +140028 | +14688 | us→ca | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
-| +140028 | +26364 | us→gb | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
-| +103830 | +6165 | us→au | [Google Chrome](https://apps.apple.com/us/app/google-chrome/id535886823?uo=4) | chart:utilities |
+| +834838 | +44866 | us→au | [ChatGPT](https://apps.apple.com/us/app/chatgpt/id6448311069?uo=4) | chart:productivity |
+| +834838 | +99809 | us→gb | [ChatGPT](https://apps.apple.com/us/app/chatgpt/id6448311069?uo=4) | chart:productivity |
+| +745928 | +31728 | us→au | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
+| +745928 | +65260 | us→gb | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | ai_tools |
+| +502635 | +26401 | us→au | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
+| +512276 | +42912 | us→au | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
+| +502635 | +59097 | us→gb | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
+| +512276 | +78374 | us→gb | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
+| +449025 | +24369 | us→au | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
+| +449025 | +54931 | us→gb | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
+| +364276 | +29000 | us→au | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
+| +364276 | +56386 | us→gb | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
+| +260883 | +0 | us→gb | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
+| +260883 | +21658 | us→au | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
+| +226350 | +120 | us→gb | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
 
 ## Rank-дельты (ворвались в топ-20 выдачи)
 
