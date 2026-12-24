@@ -19,7 +19,7 @@ Release `data-checkpoints`. Рабочая `niches.db` скачивается и
 Для дополнительного Google Play-источника: `python3 -m pip install -r requirements-play.txt`.
 
 ```bash
-# Полный поиск: 24 страны, текущий набор seed; примерно 2 часа с лимитом Apple.
+# Полный поиск: 25 стран, текущий набор seed; примерно 2 часа с лимитом Apple.
 python3 scanner.py --all-markets --run-id my-full-scan --skip-reviews --no-alerts
 
 # Продолжить после обрыва: та же команда, ID и конфигурация.

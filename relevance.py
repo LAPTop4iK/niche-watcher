@@ -37,6 +37,9 @@ inte appen eller från efter även bara mycket någon något några kunna vara b
 också detta denna
 ikke etter også mange noen nogen noget kunne skal være bliver finnes uten uden denne dette meget
 veldig
+nie jest się ale jak tak czy już tylko przez dla oraz jestem było być może można bardzo wszystko
+kiedy gdy żeby ponieważ nawet jeszcze teraz zawsze nigdy też które który która tego tej aplikacja
+aplikacji aplikację
 mutta ollut sovellus sovellusta kanssa vain myös joka tämä kuin ennen aina ihan enää
 тоже даже после через может будет есть меня него всего этого который которые теперь сейчас просто
 вообще приложения приложении

@@ -26,6 +26,7 @@ RELEASE_TAG='data-checkpoints'
 DEFAULT_REPOSITORY='LAPTop4iK/niche-watcher'
 ASSET_LIMIT=1900*1024*1024  # GitHub rejects Release assets of 2 GiB or more.
 KEEP_ASSETS=30
+UPLOAD_ATTEMPTS=3
 POINTER_SUFFIX='.checkpoint.json'
 FILTERS=[{'id':lzma.FILTER_LZMA2,'preset':9}]  # 64 MiB window spans yesterday's scan.
 INDEXES={'idx_snap_track_time':('snapshots','track_id,scanned_at'),
@@ -77,7 +78,26 @@ def upload(path):
                '--notes','Machine-written SQLite checkpoints. niches.db.checkpoint.json in Git names the current one.')
         except subprocess.CalledProcessError:
             gh('release','view',RELEASE_TAG,'-R',repo)  # A parallel job created it first.
-    gh('release','upload',RELEASE_TAG,str(path),'-R',repo,'--clobber')
+    # On Dec 5 2026 gh answered "already exists" for a brand-new name: the first try had
+    # reached GitHub. The name holds the content hash, so a complete asset is this file.
+    for attempt in range(1,UPLOAD_ATTEMPTS+1):
+        try:
+            gh('release','upload',RELEASE_TAG,str(path),'-R',repo,'--clobber')
+            return
+        except subprocess.CalledProcessError:
+            if uploaded(path,repo):
+                return
+            if attempt==UPLOAD_ATTEMPTS:
+                raise
+            time.sleep(15*attempt)
+
+
+def uploaded(path,repo):
+    try:
+        assets=json.loads(gh('release','view',RELEASE_TAG,'-R',repo,'--json','assets'))['assets']
+    except (subprocess.CalledProcessError,ValueError,KeyError):
+        return False
+    return any(a['name']==path.name and a.get('size')==path.stat().st_size and a.get('state','uploaded')=='uploaded' for a in assets)
 
 
 def download(name,destination):

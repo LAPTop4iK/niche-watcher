@@ -9,6 +9,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 import db_store
+from db_merge import merge as merge_databases
 import scanner as sc
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -154,6 +155,39 @@ class StorageGitTests(unittest.TestCase):
             self.assertTrue(db_store.ensure(final/'niches.db'))
             with sqlite3.connect(final/'niches.db') as con:
                 self.assertEqual({r[0] for r in con.execute('SELECT track_id FROM apps')},{1,2,3})
+
+    def test_release_upload_retries_and_accepts_an_asset_that_already_arrived(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder)/'niches-abc.db.xz';path.write_bytes(b'12345')
+            def service(assets,fail):
+                calls=[]
+                def gh(*args):
+                    calls.append(args[1])
+                    if args[1]=='upload' and calls.count('upload')<=fail:
+                        raise subprocess.CalledProcessError(1,'gh')
+                    return json.dumps(dict(assets=assets))
+                return calls,gh
+            complete=dict(name=path.name,size=5,state='uploaded')
+            for assets,fail,uploads in (([complete],9,1),([],1,2),([dict(complete,size=3)],2,3)):
+                calls,gh=service(assets,fail)
+                with patch.object(db_store,'local_store',return_value=None),patch.object(db_store,'gh',side_effect=gh),patch.object(db_store.time,'sleep'):
+                    db_store.upload(path)
+                self.assertEqual(calls.count('upload'),uploads)
+            _,gh=service([],9)
+            with patch.object(db_store,'local_store',return_value=None),patch.object(db_store,'gh',side_effect=gh),patch.object(db_store.time,'sleep'):
+                with self.assertRaises(subprocess.CalledProcessError):db_store.upload(path)
+
+    def test_merge_keeps_a_resolved_review_stop_resolved(self):
+        import demand_check
+        with tempfile.TemporaryDirectory() as folder:
+            paths=[Path(folder)/name for name in ('a','b')]
+            for path,resolved in zip(paths,(None,'2026-12-24T20:00:00Z')):
+                con=sc.open_db(path);demand_check.prepare(con)
+                con.execute("INSERT INTO rss_stops VALUES ('2026-12-24T14:00:00Z','us',?)",(resolved,));con.commit();con.close()
+            for main,other in (paths,paths[::-1]):
+                merge_databases(main,other)
+                with sqlite3.connect(main) as con:
+                    self.assertEqual(con.execute('SELECT resolved_at FROM rss_stops').fetchall(),[('2026-12-24T20:00:00Z',)])
 
     def test_old_archive_without_later_columns_can_still_be_restored(self):
         with tempfile.TemporaryDirectory() as folder:

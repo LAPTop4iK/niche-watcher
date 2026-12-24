@@ -18,7 +18,7 @@ EMPTY_STATUSES=('EMPTY','EMPTY_UNCONFIRMED','EMPTY_SUSPECT')
 def rss_throttle_stops(con,now,days=7):
     """UTC days in the last `days` on which the RSS guard stopped a run.
 
-    demand_check only prints the stop, so its rule is replayed on stored answers:
+    rss_stops exists only since Dec 24 2026, so the guard's rule is replayed on stored answers:
     within one run, half of THROTTLE_WINDOW consecutive answers from apps that had
     reviews came back empty, then again after the pause. On Nov 5-22 2026 this
     finds the known throttled days Nov 11, 12 and 18 (CI logged both Nov 18 stops)
@@ -28,7 +28,7 @@ def rss_throttle_stops(con,now,days=7):
     from datetime import timedelta
     from demand_check import THROTTLE_WINDOW
     empty=dict(window_days=days,days=0,stop_days=[],
-               method='Replay of the demand_check guard on stored live RSS answers; the stop itself is only logged')
+               method='Replay of the demand_check guard on stored live RSS answers')
     if 'demand_samples' not in evidence.tables(con):
         return empty
     start=(now-timedelta(days=days-1)).strftime('%Y-%m-%dT00:00:00Z')
