@@ -2,30 +2,23 @@
   "method": "activity-v5",
   "candidate_storefronts": 1329,
   "counts": {
-    "UNKNOWN": 84,
-    "NO_RECENT_EVIDENCE": 639,
-    "WEAK": 168,
-    "ALIVE": 438
+    "WEAK": 177,
+    "NO_RECENT_EVIDENCE": 671,
+    "ALIVE": 467,
+    "UNKNOWN": 14
   },
   "transitions": {
-    "WEAK → UNKNOWN": 13,
-    "NO_RECENT_EVIDENCE → NO_RECENT_EVIDENCE": 609,
-    "WEAK → WEAK": 151,
-    "ALIVE → NO_RECENT_EVIDENCE": 21,
-    "ALIVE → ALIVE": 405,
-    "ALIVE → UNKNOWN": 11,
-    "MISSING → UNKNOWN": 29,
-    "NO_RECENT_EVIDENCE → ALIVE": 10,
-    "ALIVE → WEAK": 17,
-    "WEAK → ALIVE": 18,
-    "NO_RECENT_EVIDENCE → UNKNOWN": 27,
-    "WEAK → NO_RECENT_EVIDENCE": 9,
-    "UNKNOWN → ALIVE": 1,
-    "MISSING → ALIVE": 4,
-    "UNKNOWN → UNKNOWN": 4
+    "WEAK → WEAK": 177,
+    "NO_RECENT_EVIDENCE → NO_RECENT_EVIDENCE": 670,
+    "ALIVE → ALIVE": 467,
+    "ALIVE → NO_RECENT_EVIDENCE": 1,
+    "UNKNOWN → UNKNOWN": 8,
+    "WEAK → UNKNOWN": 2,
+    "NO_RECENT_EVIDENCE → UNKNOWN": 2,
+    "ALIVE → UNKNOWN": 2
   },
-  "apps": 85891,
-  "snapshots": 2832339,
+  "apps": 85902,
+  "snapshots": 2832466,
   "coverage": [
     {
       "country": "ae",
@@ -65,7 +58,7 @@
     },
     {
       "country": "gb",
-      "apps": 19075
+      "apps": 19084
     },
     {
       "country": "hk",
@@ -121,15 +114,15 @@
     },
     {
       "country": "us",
-      "apps": 19053
+      "apps": 19056
     }
   ],
   "history": {
     "first": "2026-10-30T16:40:07Z",
-    "last": "2026-12-26T13:48:21Z"
+    "last": "2026-12-26T14:55:30Z"
   },
-  "histories_7d": 156503,
-  "adjacent_counter_drops": 29642,
+  "histories_7d": 156519,
+  "adjacent_counter_drops": 29644,
   "research_lanes": {
     "recent_pain": 61,
     "stale": 1328
@@ -150,14 +143,14 @@
       "lost_to_stale_rss": 364
     },
     "links": {
-      "eligible": 150,
-      "rss_usable": 35,
-      "any_complaint": 21,
+      "eligible": 170,
+      "rss_usable": 37,
+      "any_complaint": 23,
       "complaint_records": 0,
       "lost_to_stale_rss": 3
     },
     "all": {
-      "eligible": 25096,
+      "eligible": 25101,
       "rss_usable": 2839,
       "any_complaint": 1428,
       "complaint_records": 61,

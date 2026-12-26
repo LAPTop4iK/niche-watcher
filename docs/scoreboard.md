@@ -4,7 +4,7 @@
 
 | Категория | Гео | n | Старые версии ≥500 оценок | Активность | Слабый сигнал | Нет свежих сигналов | Неизвестно | Рейтинг <4 при ≥1000 оценок |
 |---|---|---|---|---|---|---|---|---|
-| religious | us | 521 | 34 | 12 | 5 | 17 | 0 | 2 |
+| religious | us | 521 | 34 | 13 | 4 | 17 | 0 | 2 |
 | widgets_watch | us | 199 | 26 | 10 | 7 | 9 | 0 | 2 |
 | diy_home | us | 260 | 25 | 9 | 3 | 13 | 0 | 2 |
 | music_practice | us | 165 | 13 | 9 | 0 | 4 | 0 | 0 |
@@ -14,30 +14,31 @@
 | trades_pro | us | 269 | 14 | 7 | 1 | 6 | 0 | 0 |
 | religious | sa | 307 | 12 | 6 | 2 | 4 | 0 | 3 |
 | auto | us | 313 | 15 | 6 | 1 | 8 | 0 | 1 |
+| boardgames | us | 144 | 7 | 6 | 0 | 1 | 0 | 0 |
 | garden | us | 219 | 12 | 5 | 2 | 5 | 0 | 1 |
 | aviation_marine | us | 252 | 6 | 5 | 1 | 0 | 0 | 1 |
-| boardgames | us | 144 | 7 | 5 | 1 | 1 | 0 | 0 |
 | travel_utils | us | 235 | 9 | 5 | 1 | 3 | 0 | 0 |
 | logistics_freight | us | 236 | 9 | 5 | 0 | 4 | 0 | 0 |
 | construction | us | 255 | 12 | 4 | 3 | 5 | 0 | 0 |
 | driving_ed | us | 199 | 12 | 4 | 3 | 5 | 0 | 0 |
 | finance_tools | ca | 315 | 7 | 4 | 3 | 0 | 0 | 0 |
+| religious | ae | 306 | 12 | 4 | 2 | 6 | 0 | 0 |
 | finance_tools | gb | 312 | 8 | 4 | 1 | 3 | 0 | 0 |
-| religious | ae | 306 | 12 | 4 | 1 | 7 | 0 | 0 |
 | widgets_watch | gb | 196 | 14 | 3 | 2 | 9 | 0 | 1 |
 | music_practice | de | 111 | 8 | 3 | 1 | 4 | 0 | 1 |
 | parenting | us | 187 | 7 | 3 | 1 | 3 | 0 | 0 |
 | fitness_calc | ru | 52 | 7 | 3 | 0 | 4 | 0 | 0 |
+| hunting_fishing | us | 158 | 8 | 3 | 0 | 5 | 0 | 0 |
 | pet_care | us | 212 | 8 | 3 | 0 | 5 | 0 | 0 |
 | diy_home | ru | 99 | 12 | 2 | 4 | 6 | 0 | 2 |
 | books_media | ru | 74 | 18 | 2 | 3 | 13 | 0 | 1 |
 | ai_identifiers | us | 316 | 5 | 2 | 2 | 1 | 0 | 1 |
+| ai_tools | us | 248 | 8 | 2 | 2 | 4 | 0 | 2 |
 | needlework | us | 209 | 6 | 2 | 2 | 2 | 0 | 0 |
 | aviation_marine | au | 254 | 5 | 2 | 1 | 2 | 0 | 0 |
 | aviation_marine | nz | 243 | 4 | 2 | 1 | 1 | 0 | 0 |
 | books_media | us | 125 | 3 | 2 | 1 | 0 | 0 | 0 |
 | diy_home | gb | 272 | 11 | 2 | 1 | 8 | 0 | 2 |
-| hunting_fishing | us | 158 | 8 | 2 | 1 | 5 | 0 | 0 |
 | ai_identifiers | hk | 94 | 4 | 2 | 0 | 2 | 0 | 0 |
 | ai_tools | tw | 93 | 3 | 2 | 0 | 1 | 0 | 1 |
 | auto | jp | 181 | 2 | 2 | 0 | 0 | 0 | 3 |
@@ -55,14 +56,16 @@
 | religious | gb | 513 | 5 | 2 | 0 | 3 | 0 | 0 |
 | religious | ru | 90 | 3 | 2 | 0 | 1 | 0 | 0 |
 | widgets_watch | jp | 92 | 7 | 2 | 0 | 5 | 0 | 1 |
-| ai_tools | us | 248 | 8 | 1 | 2 | 5 | 0 | 2 |
 | aviation_marine | se | 90 | 3 | 1 | 2 | 0 | 0 | 1 |
 | finance_tools | ru | 70 | 4 | 1 | 2 | 1 | 0 | 0 |
 | fitness_calc | us | 170 | 13 | 1 | 2 | 10 | 0 | 0 |
 | music_practice | ca | 164 | 7 | 1 | 2 | 4 | 0 | 2 |
-| auto | nl | 129 | 3 | 1 | 1 | 0 | 1 | 3 |
+| auto | nl | 129 | 3 | 1 | 1 | 1 | 0 | 3 |
 | aviation_marine | gb | 257 | 3 | 1 | 1 | 1 | 0 | 0 |
+| finance_tools | sa | 184 | 6 | 1 | 1 | 4 | 0 | 0 |
+| fitness_calc | fr | 96 | 2 | 1 | 1 | 0 | 0 | 0 |
 | hunting_fishing | nz | 160 | 2 | 1 | 1 | 0 | 0 | 0 |
+| hunting_fishing | se | 121 | 3 | 1 | 1 | 1 | 0 | 0 |
 | music_practice | ru | 78 | 3 | 1 | 1 | 1 | 0 | 0 |
 | parenting | fr | 118 | 3 | 1 | 1 | 1 | 0 | 0 |
 | travel_utils | ca | 234 | 2 | 1 | 1 | 0 | 0 | 0 |
@@ -87,8 +90,6 @@
 | driving_ed | sa | 76 | 5 | 1 | 0 | 4 | 0 | 3 |
 | driving_ed | tw | 90 | 1 | 1 | 0 | 0 | 0 | 2 |
 | finance_tools | au | 316 | 2 | 1 | 0 | 1 | 0 | 1 |
-| finance_tools | sa | 184 | 6 | 1 | 0 | 5 | 0 | 0 |
-| fitness_calc | fr | 96 | 2 | 1 | 0 | 1 | 0 | 0 |
 | fitness_calc | kr | 95 | 2 | 1 | 0 | 1 | 0 | 0 |
 | hunting_fishing | ca | 161 | 1 | 1 | 0 | 0 | 0 | 0 |
 | hunting_fishing | ru | 48 | 2 | 1 | 0 | 1 | 0 | 1 |
@@ -103,4 +104,3 @@
 | parenting | kr | 121 | 2 | 1 | 0 | 1 | 0 | 0 |
 | photo_video_utils | il | 98 | 2 | 1 | 0 | 0 | 1 | 2 |
 | photo_video_utils | jp | 135 | 1 | 1 | 0 | 0 | 0 | 0 |
-| religious | de | 98 | 1 | 1 | 0 | 0 | 0 | 0 |

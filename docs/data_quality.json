@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-26T14:06:54.543774+00:00",
+  "computed_at": "2026-12-26T15:39:09.418898+00:00",
   "scope": "Current keyword-search memberships; counts before the optional title filter",
   "unit": "app×storefront, not independent users",
   "search_records": 74248,
@@ -19,17 +19,17 @@
   "freshness_days": 14,
   "review_coverage": {
     "metadata_fresh": 8983,
-    "rss_missing": 5668,
-    "rss_usable": 3183,
+    "rss_missing": 5667,
+    "rss_usable": 3187,
     "rss_recent_capped": 27,
-    "rss_with_review_versions": 3183,
-    "rss_with_review_ids": 3183,
-    "rss_stale": 119,
+    "rss_with_review_versions": 3187,
+    "rss_with_review_ids": 3187,
+    "rss_stale": 116,
     "rss_empty_unconfirmed": 6,
     "rss_empty": 7,
     "eligible": 8983,
     "metadata_not_fresh": 0,
-    "rss_not_usable": 5800,
+    "rss_not_usable": 5796,
     "rss_error": 0,
     "rss_unknown": 0
   },
@@ -70,17 +70,17 @@
       "500+|12-18mo|unknown": 1,
       "0-49|unknown|unknown": 12
     },
-    "checked_at_least_once": 4798,
-    "rss_usable_now": 3680,
+    "checked_at_least_once": 4799,
+    "rss_usable_now": 3684,
     "history": {
-      "samples": 32690,
-      "apps": 5409,
+      "samples": 34019,
+      "apps": 5427,
       "first": "2026-10-31T19:03:59Z",
-      "last": "2026-12-26T14:01:45Z",
+      "last": "2026-12-26T15:33:19Z",
       "origins": {
         "frozen-study": 5,
         "legacy-cache": 2322,
-        "live-fetch": 30363
+        "live-fetch": 31692
       }
     },
     "raw_capture": "Opt-in local archive only; complete HTTP bodies are not persisted by CI",
@@ -97,9 +97,9 @@
     "version_unknown": 0
   },
   "alive_paths": {
-    "rss": 237,
-    "rss+velocity": 112,
-    "velocity": 89
+    "rss": 266,
+    "rss+velocity": 127,
+    "velocity": 74
   },
   "queue_funnel": {
     "stale": {
@@ -111,12 +111,12 @@
       "apps": 575
     },
     "alive": {
-      "records": 219,
-      "apps": 189
+      "records": 224,
+      "apps": 194
     },
     "top10": {
-      "records": 82,
-      "apps": 68
+      "records": 83,
+      "apps": 69
     },
     "title_match": {
       "records": 37,
