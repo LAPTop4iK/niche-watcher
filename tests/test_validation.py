@@ -1,7 +1,8 @@
 import contextlib
-from datetime import datetime,timezone
+from datetime import datetime,timedelta,timezone
 import io
 import json
+import os
 from pathlib import Path
 import sqlite3
 import sys
@@ -870,6 +871,36 @@ class ReviewCollection(Fixtures):
         # The stopped run's other empty answers are not kept as measurements.
         self.assertIsNone(con.execute('SELECT 1 FROM demand WHERE track_id=200').fetchone())
         self.assertIsNotNone(con.execute('SELECT 1 FROM demand WHERE track_id=100').fetchone())
+
+    def test_a_throttled_stop_is_repeated_by_the_catch_up_until_it_completes(self):
+        import demand_check as dc
+        good=dc.DemandFetch(('2026-10-30T00:00:00Z',1,1,100,'OK'),['2026-10-30T00:00:00Z'],[5],ids=['a'],versions=['1'])
+        empty=dc.DemandFetch((None,None,None,None,'EMPTY'))
+        now=datetime(2026,11,12,tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as folder:
+            db=str(Path(folder)/'db');con=sc.open_db(db);dc.prepare(con)
+            for tid in range(1,13):self.make(con,tid,date='2026-11-11T00:00:00Z')
+            con.commit()
+            output=Path(folder)/'output'
+            def run(*argv,answer):
+                output.write_text('')
+                with patch.object(dc.sys,'argv',['demand_check.py','--db',db,'--delay','0','--refresh-queue','20',*argv]),\
+                     patch.object(sc,'now_utc',return_value=now),patch.object(dc,'fetch_demand',return_value=answer) as fetched,\
+                     patch.object(dc.time,'sleep'),patch.dict(os.environ,GITHUB_OUTPUT=str(output)):
+                    dc.main()
+                return fetched.call_count
+            # Nothing was cut short: no request, and the workflow has nothing to save.
+            self.assertEqual(run('--catch-up',answer=good),0);self.assertEqual(output.read_text(),'pending=0\n')
+            with patch.object(sc,'now_utc',return_value=now-timedelta(days=8)):
+                for tid in range(1,13):dc.store_result(con,tid,'us',good)
+            run('--countries','us',answer=empty)  # Throttled: a warning, not a failed job.
+            self.assertEqual(dc.pending_stops(con,now),{'us'})
+            self.assertEqual(dc.pending_stops(con,now+timedelta(days=7)),set())
+            with self.assertRaises(SystemExit):run('--catch-up',answer=empty)
+            self.assertEqual(dc.pending_stops(con,now),{'us'})
+            self.assertEqual(run('--catch-up',answer=good),12);self.assertEqual(output.read_text(),'pending=1\n')
+            self.assertEqual(dc.pending_stops(con,now),set())
+            con.close()
 
     def test_queue_refresh_takes_complaints_first_and_oldest_within_budget(self):
         import demand_check

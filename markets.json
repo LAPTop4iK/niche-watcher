@@ -313,6 +313,19 @@
       "vat_rate": 0.22,
       "note": "чарты прогнили (26% зомби в Books) — вход лёгкий, eCPM мизерный; только портфель-стратегия",
       "week_slot": 4
+    },
+    "pl": {
+      "lang": "pl",
+      "tier": 1,
+      "ecpm_interstitial_ios": 4.0,
+      "ecpm_rewarded_ios": 7.0,
+      "paid_affinity": 2,
+      "sub_affinity": 3,
+      "cpi_usd": 1.0,
+      "store_commission": 0.15,
+      "vat_rate": 0.23,
+      "eu": true,
+      "note": "первый рынок собственных приложений (Suwak, транспорт), поэтому tier 1; eCPM, CPI и affinity — неизмеренные допущения"
     }
   },
   "_defaults_research": {

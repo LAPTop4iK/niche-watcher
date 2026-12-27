@@ -30,6 +30,7 @@ EMPTY_CONFIRM_SECONDS=600
 REFRESH_AFTER_DAYS=6  # A tier-2 storefront is scanned weekly; the next pass would miss 14 days.
 THROTTLE_WINDOW=10  # Apps that had reviews; half of them empty means the feed is throttled.
 THROTTLE_PAUSE=300
+CATCH_UP_DAYS=6  # Later the storefront's own next pass has already covered the gap.
 
 DEMAND_SCHEMA = """
 CREATE TABLE IF NOT EXISTS demand (
@@ -43,6 +44,12 @@ CREATE TABLE IF NOT EXISTS demand (
     vel_30d     REAL,
     verdict     TEXT,
     PRIMARY KEY (track_id, country)
+);
+CREATE TABLE IF NOT EXISTS rss_stops (
+    stopped_at  TEXT NOT NULL,
+    country     TEXT NOT NULL,
+    resolved_at TEXT,
+    PRIMARY KEY (stopped_at, country)
 );
 """
 
@@ -210,6 +217,8 @@ def measure(con,keys,delay,policy=lambda key:None):
         if sum(recent)>=THROTTLE_WINDOW//2:
             if paused:
                 forget(con,empties)
+                # The empty answers before the stop belong to storefronts to repeat too.
+                record_stop(con,{country for _,country in keys[max(0,i-2*THROTTLE_WINDOW):]})
                 raise Throttled(f'RSS answered empty for {sum(recent)} of the last {len(recent)} apps that had reviews; '
                                 f'stopped after {i}/{len(keys)} checks. The empty answers stay in history only.')
             print(f'RSS: {sum(recent)} of the last {len(recent)} apps that had reviews answered empty; pausing {THROTTLE_PAUSE} s',flush=True)
@@ -217,6 +226,31 @@ def measure(con,keys,delay,policy=lambda key:None):
         if i%25==0:
             print(f'UPDATED {i}/{len(keys)}',flush=True)
         time.sleep(delay)
+
+
+def record_stop(con,countries):
+    stamp=sc.iso(sc.now_utc())
+    con.executemany('INSERT OR IGNORE INTO rss_stops(stopped_at,country) VALUES (?,?)',[(stamp,c) for c in sorted(countries)])
+    con.commit()
+
+
+def pending_stops(con,now=None):
+    """Storefronts whose review pass was cut short and not completed since."""
+    since=sc.iso((now or sc.now_utc())-timedelta(days=CATCH_UP_DAYS))
+    return {r[0] for r in con.execute('SELECT DISTINCT country FROM rss_stops WHERE resolved_at IS NULL AND stopped_at>=?',(since,))}
+
+
+def resolve_stops(con,countries):
+    con.executemany('UPDATE rss_stops SET resolved_at=? WHERE country=? AND resolved_at IS NULL',[(sc.iso(sc.now_utc()),c) for c in countries])
+    con.commit()
+
+
+def finish_throttled(error,catch_up=False):
+    """Throttling is Apple's episode, not a broken run: the first stop is a warning and
+    the evening catch-up repeats it. A catch-up that is stopped too fails the job."""
+    if catch_up:
+        raise SystemExit(str(error))
+    print(f'::warning title=RSS throttled::{error} The catch-up run repeats these storefronts.',flush=True)
 
 
 def store_result(con,tid,country,result,policy=None):
@@ -550,6 +584,7 @@ def main():
     ap.add_argument('--countries',help='страны для --explore-updated; по умолчанию все')
     ap.add_argument('--tier',type=int,choices=[1,2],help='tier из markets.json для --explore-updated')
     ap.add_argument('--slot',type=int,choices=[1,2,3,4])
+    ap.add_argument('--catch-up',action='store_true',help='только страны, где проверку отзывов прервал лимит Apple; без них сразу выйти')
     ap.add_argument("--out", default=os.path.join(HERE, "demand_report.md"))
     args = ap.parse_args()
     if min(args.explore_updated,args.explore_wide,args.refresh_queue)<0 or args.explore_updated+args.explore_wide+args.refresh_queue>200:
@@ -557,6 +592,8 @@ def main():
     batch=args.explore_updated or args.explore_wide or args.refresh_queue
     if batch and (args.follow_run or args.cached_only or args.track or args.limit):
         ap.error('explore запускается отдельно от follow/cached/track/limit')
+    if args.catch_up and (not batch or args.countries or args.tier or args.slot):
+        ap.error('--catch-up сам выбирает страны и требует бюджет explore/refresh')
     db_store.ensure(args.db)
 
     con = sqlite3.connect(__import__("pathlib").Path(args.db).resolve().as_uri()+"?mode=ro",uri=True,timeout=30) if args.cached_only else sqlite3.connect(args.db,timeout=30)
@@ -569,6 +606,15 @@ def main():
         markets=json.load(open(os.path.join(HERE,'markets.json')))['markets']
         countries=set(args.countries.split(',')) if args.countries else {geo for geo,m in markets.items()
             if (args.tier is None or m.get('tier',2)==args.tier) and (args.slot is None or m.get('week_slot')==args.slot)}
+        if args.catch_up:
+            prepare(con)
+            countries=pending_stops(con)&set(markets)
+            if os.environ.get('GITHUB_OUTPUT'):
+                with open(os.environ['GITHUB_OUTPUT'],'a') as out:out.write(f'pending={len(countries)}\n')
+            print('CATCH-UP:',', '.join(sorted(countries)) or 'nothing to repeat',flush=True)
+            if not countries:
+                con.close()
+                return
         if not countries or not countries<=set(markets):ap.error('Нужны страны из markets.json')
         with scan_state.writer_lock(args.db):
             prepare(con)
@@ -584,7 +630,9 @@ def main():
                 measure(con,keys,args.delay,policy)
             except Throttled as error:
                 con.close()
-                raise SystemExit(str(error))
+                finish_throttled(error,args.catch_up)
+                return
+            resolve_stops(con,countries)
         con.close()
         return
     prepare(con)
@@ -600,7 +648,8 @@ def main():
     except Throttled as error:
         write_cached_report(con,args.out)
         con.close()
-        raise SystemExit(str(error))
+        finish_throttled(error)
+        return
 
     write_cached_report(con, args.out)
     con.close()

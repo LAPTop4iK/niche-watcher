@@ -77,6 +77,11 @@
         "he": [
           "מחשבון בטון",
           "מחשבון בנייה"
+        ],
+        "pl": [
+          "kalkulator betonu",
+          "kalkulator budowlany",
+          "kosztorys budowlany"
         ]
       }
     },
@@ -155,6 +160,11 @@
         "he": [
           "תקלות רכב",
           "יומן דלק"
+        ],
+        "pl": [
+          "spalanie paliwa",
+          "koszty samochodu",
+          "obd2 skaner"
         ]
       }
     },
@@ -227,6 +237,11 @@
         "zh-TW": [
           "編織計數器",
           "十字繡"
+        ],
+        "pl": [
+          "licznik rzędów",
+          "wzory szydełkowe",
+          "haft krzyżykowy"
         ]
       }
     },
@@ -305,6 +320,10 @@
         "zh-TW": [
           "釣魚潮汐",
           "釣魚時間"
+        ],
+        "pl": [
+          "kalendarz brań",
+          "aplikacja wędkarska"
         ]
       }
     },
@@ -376,6 +395,11 @@
         "he": [
           "מכוון גיטרה",
           "מטרונום"
+        ],
+        "pl": [
+          "stroik do gitary",
+          "metronom",
+          "akordy gitarowe"
         ]
       }
     },
@@ -395,7 +419,10 @@
           "tasbih counter",
           "couples devotional",
           "pray together",
-          "bible charades"
+          "bible charades",
+          "quran khatm",
+          "khatmah",
+          "group khatm"
         ],
         "de": [
           "gebetszeiten",
@@ -427,7 +454,8 @@
           "الحديث اليومي",
           "ودجت القرآن",
           "ختمة القرآن",
-          "أذكار"
+          "أذكار",
+          "ختمة جماعية"
         ],
         "he": [
           "זמני תפילה",
@@ -444,7 +472,8 @@
         ],
         "fr": [
           "horaires de prière",
-          "verset biblique du jour"
+          "verset biblique du jour",
+          "khatma coran"
         ],
         "nb": [
           "dagens bibelvers",
@@ -457,6 +486,12 @@
         "sv": [
           "dagens bibelord",
           "bibeln app"
+        ],
+        "pl": [
+          "biblia",
+          "modlitwa różańcowa",
+          "czytania na dziś",
+          "godziny modlitwy"
         ]
       }
     },
@@ -539,6 +574,12 @@
           "מחשבון הלוואה",
           "חשבונית",
           "ממיר יחידות"
+        ],
+        "pl": [
+          "kalkulator kredytowy",
+          "faktury",
+          "budżet domowy",
+          "kalkulator wynagrodzeń"
         ]
       }
     },
@@ -610,6 +651,10 @@
         "zh-TW": [
           "植物澆水提醒",
           "園藝日記"
+        ],
+        "pl": [
+          "podlewanie roślin",
+          "kalendarz ogrodnika"
         ]
       }
     },
@@ -686,6 +731,11 @@
           "מעקב הנקה",
           "שינה תינוק",
           "שעון צירים"
+        ],
+        "pl": [
+          "karmienie piersią",
+          "sen dziecka",
+          "licznik skurczów"
         ]
       }
     },
@@ -754,6 +804,11 @@
         "sv": [
           "ljusmätare",
           "datumstämpel foto"
+        ],
+        "pl": [
+          "teleprompter",
+          "światłomierz",
+          "data na zdjęciu"
         ]
       }
     },
@@ -831,6 +886,11 @@
         "he": [
           "תכנון ארוחות",
           "ממיר מידות"
+        ],
+        "pl": [
+          "przelicznik kuchenny",
+          "planer posiłków",
+          "przepisy"
         ]
       }
     },
@@ -912,6 +972,11 @@
         "he": [
           "פלס",
           "מחשבון צבע"
+        ],
+        "pl": [
+          "poziomica",
+          "kalkulator farby",
+          "kalkulator płytek"
         ]
       }
     },
@@ -977,6 +1042,10 @@
         "zh-TW": [
           "卡路里計算",
           "喝水提醒"
+        ],
+        "pl": [
+          "licznik kalorii",
+          "przypomnienie o piciu wody"
         ]
       }
     },
@@ -1043,6 +1112,10 @@
         "zh-TW": [
           "語音轉文字",
           "AI修圖"
+        ],
+        "pl": [
+          "mowa na tekst",
+          "poprawianie zdjęć"
         ]
       }
     },
@@ -1108,6 +1181,10 @@
         "zh-TW": [
           "桌面小工具",
           "錶面"
+        ],
+        "pl": [
+          "widżety na ekran",
+          "tarcze zegarka"
         ]
       }
     },
@@ -1172,6 +1249,13 @@
         "zh-TW": [
           "駕照筆試",
           "交通標誌"
+        ],
+        "pl": [
+          "prawo jazdy",
+          "testy na prawo jazdy",
+          "prawo jazdy kat b",
+          "znaki drogowe",
+          "nauka jazdy"
         ]
       }
     },
@@ -1235,6 +1319,10 @@
         "zh-TW": [
           "閱讀紀錄",
           "有聲書播放器"
+        ],
+        "pl": [
+          "audiobooki",
+          "dziennik czytania"
         ]
       }
     },
@@ -1297,6 +1385,10 @@
         "zh-TW": [
           "記分板",
           "計分器"
+        ],
+        "pl": [
+          "licznik punktów",
+          "gry planszowe"
         ]
       }
     },
@@ -1364,6 +1456,10 @@
         "zh-TW": [
           "電線線徑計算",
           "水電計算"
+        ],
+        "pl": [
+          "przekrój kabla",
+          "kalkulator elektryczny"
         ]
       }
     },
@@ -1429,6 +1525,10 @@
         "zh-TW": [
           "運費計算",
           "材積計算"
+        ],
+        "pl": [
+          "czas pracy kierowcy",
+          "giełda transportowa"
         ]
       }
     },
@@ -1495,6 +1595,10 @@
         "zh-TW": [
           "潮汐表",
           "海象"
+        ],
+        "pl": [
+          "pogoda morska",
+          "żeglarstwo"
         ]
       }
     },
@@ -1559,6 +1663,10 @@
         "zh-TW": [
           "營業稅計算",
           "所得稅計算"
+        ],
+        "pl": [
+          "kalkulator vat",
+          "pit rozliczenie"
         ]
       }
     },
@@ -1626,6 +1734,11 @@
         "zh-TW": [
           "植物辨識",
           "錢幣辨識"
+        ],
+        "pl": [
+          "rozpoznawanie grzybów",
+          "rozpoznawanie roślin",
+          "rozpoznawanie ptaków"
         ]
       }
     },
@@ -1691,6 +1804,10 @@
         "zh-TW": [
           "狗狗訓練",
           "寵物健康紀錄"
+        ],
+        "pl": [
+          "szkolenie psa",
+          "książeczka zdrowia psa"
         ]
       }
     },
@@ -1756,6 +1873,12 @@
         "zh-TW": [
           "行李清單",
           "旅行記帳"
+        ],
+        "pl": [
+          "lista rzeczy do spakowania",
+          "rozkład jazdy",
+          "komunikacja miejska",
+          "bilety komunikacji miejskiej"
         ]
       }
     }
