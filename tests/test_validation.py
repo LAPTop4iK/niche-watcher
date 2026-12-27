@@ -1036,6 +1036,13 @@ class SourceAndMath(unittest.TestCase):
         english=[q for c in seed['categories'] if isinstance(c['queries'],dict) for q in c['queries'].get('en',[])]
         self.assertEqual([q for q in english if not q.isascii()],[])
 
+    def test_every_market_language_has_its_own_queries_in_every_direction(self):
+        # Without a local list the scanner silently searches that storefront in English.
+        root=Path(__file__).resolve().parents[1]
+        seed=json.loads((root/'seed_queries.json').read_text(encoding='utf-8'))
+        languages={m['lang'] for m in json.loads((root/'markets.json').read_text(encoding='utf-8'))['markets'].values()}
+        self.assertEqual([(c['id'],lang) for c in seed['categories'] for lang in sorted(languages) if not c['queries'].get(lang)],[])
+
     def test_review_window_uses_timestamp_instead_of_midnight(self):
         import demand_check
         now=datetime(2026,10,31,12,tzinfo=timezone.utc)

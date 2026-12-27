@@ -82,6 +82,14 @@
           "kalkulator betonu",
           "kalkulator budowlany",
           "kosztorys budowlany"
+        ],
+        "tr": [
+          "beton hesaplama",
+          "inşaat hesaplama"
+        ],
+        "id": [
+          "kalkulator beton",
+          "hitung bahan bangunan"
         ]
       }
     },
@@ -165,6 +173,14 @@
           "spalanie paliwa",
           "koszty samochodu",
           "obd2 skaner"
+        ],
+        "tr": [
+          "yakıt tüketimi",
+          "araç masraf takip"
+        ],
+        "id": [
+          "catatan bensin",
+          "servis kendaraan"
         ]
       }
     },
@@ -242,6 +258,14 @@
           "licznik rzędów",
           "wzory szydełkowe",
           "haft krzyżykowy"
+        ],
+        "tr": [
+          "örgü sıra sayacı",
+          "kanaviçe"
+        ],
+        "id": [
+          "pola rajut",
+          "kristik"
         ]
       }
     },
@@ -324,6 +348,14 @@
         "pl": [
           "kalendarz brań",
           "aplikacja wędkarska"
+        ],
+        "tr": [
+          "balık avı takvimi",
+          "balık tutma"
+        ],
+        "id": [
+          "waktu memancing",
+          "mancing"
         ]
       }
     },
@@ -400,6 +432,14 @@
           "stroik do gitary",
           "metronom",
           "akordy gitarowe"
+        ],
+        "tr": [
+          "gitar akort",
+          "metronom"
+        ],
+        "id": [
+          "stem gitar",
+          "metronom"
         ]
       }
     },
@@ -492,6 +532,24 @@
           "modlitwa różańcowa",
           "czytania na dziś",
           "godziny modlitwy"
+        ],
+        "tr": [
+          "namaz vakitleri",
+          "ezan vakti",
+          "zikirmatik",
+          "tesbih",
+          "kuran",
+          "hatim takip",
+          "kıble pusulası"
+        ],
+        "id": [
+          "jadwal sholat",
+          "adzan",
+          "tasbih digital",
+          "dzikir",
+          "al quran",
+          "khatam quran",
+          "arah kiblat"
         ]
       }
     },
@@ -580,6 +638,15 @@
           "faktury",
           "budżet domowy",
           "kalkulator wynagrodzeń"
+        ],
+        "tr": [
+          "kredi hesaplama",
+          "bütçe takip",
+          "fatura"
+        ],
+        "id": [
+          "kalkulator pinjaman",
+          "catatan keuangan"
         ]
       }
     },
@@ -655,6 +722,14 @@
         "pl": [
           "podlewanie roślin",
           "kalendarz ogrodnika"
+        ],
+        "tr": [
+          "bitki sulama",
+          "bitki bakımı"
+        ],
+        "id": [
+          "siram tanaman",
+          "perawatan tanaman"
         ]
       }
     },
@@ -736,6 +811,14 @@
           "karmienie piersią",
           "sen dziecka",
           "licznik skurczów"
+        ],
+        "tr": [
+          "bebek takip",
+          "kasılma sayacı"
+        ],
+        "id": [
+          "catatan bayi",
+          "jadwal imunisasi"
         ]
       }
     },
@@ -809,6 +892,14 @@
           "teleprompter",
           "światłomierz",
           "data na zdjęciu"
+        ],
+        "tr": [
+          "teleprompter",
+          "fotoğrafa tarih ekleme"
+        ],
+        "id": [
+          "teleprompter",
+          "kamera tanggal"
         ]
       }
     },
@@ -891,6 +982,14 @@
           "przelicznik kuchenny",
           "planer posiłków",
           "przepisy"
+        ],
+        "tr": [
+          "yemek tarifleri",
+          "haftalık yemek planı"
+        ],
+        "id": [
+          "resep masakan",
+          "menu mingguan"
         ]
       }
     },
@@ -977,6 +1076,14 @@
           "poziomica",
           "kalkulator farby",
           "kalkulator płytek"
+        ],
+        "tr": [
+          "su terazisi",
+          "boya hesaplama"
+        ],
+        "id": [
+          "waterpass",
+          "hitung cat"
         ]
       }
     },
@@ -1046,6 +1153,14 @@
         "pl": [
           "licznik kalorii",
           "przypomnienie o piciu wody"
+        ],
+        "tr": [
+          "kalori hesaplama",
+          "su içme hatırlatıcı"
+        ],
+        "id": [
+          "hitung kalori",
+          "pengingat minum air"
         ]
       }
     },
@@ -1116,6 +1231,14 @@
         "pl": [
           "mowa na tekst",
           "poprawianie zdjęć"
+        ],
+        "tr": [
+          "ses yazıya çevirme",
+          "fotoğraf iyileştirme"
+        ],
+        "id": [
+          "suara ke teks",
+          "perjelas foto"
         ]
       }
     },
@@ -1185,6 +1308,14 @@
         "pl": [
           "widżety na ekran",
           "tarcze zegarka"
+        ],
+        "tr": [
+          "ana ekran widget",
+          "saat kadranı"
+        ],
+        "id": [
+          "widget layar utama",
+          "widget jam"
         ]
       }
     },
@@ -1256,6 +1387,16 @@
           "prawo jazdy kat b",
           "znaki drogowe",
           "nauka jazdy"
+        ],
+        "tr": [
+          "ehliyet sınavı",
+          "ehliyet çıkmış sorular",
+          "trafik işaretleri"
+        ],
+        "id": [
+          "ujian sim",
+          "tes teori sim",
+          "rambu lalu lintas"
         ]
       }
     },
@@ -1323,6 +1464,14 @@
         "pl": [
           "audiobooki",
           "dziennik czytania"
+        ],
+        "tr": [
+          "kitap takip",
+          "sesli kitap"
+        ],
+        "id": [
+          "catatan baca buku",
+          "buku audio"
         ]
       }
     },
@@ -1389,6 +1538,14 @@
         "pl": [
           "licznik punktów",
           "gry planszowe"
+        ],
+        "tr": [
+          "skor tutma",
+          "okey skor"
+        ],
+        "id": [
+          "papan skor",
+          "pencatat skor"
         ]
       }
     },
@@ -1460,6 +1617,14 @@
         "pl": [
           "przekrój kabla",
           "kalkulator elektryczny"
+        ],
+        "tr": [
+          "kablo kesit hesaplama",
+          "elektrik hesaplama"
+        ],
+        "id": [
+          "hitung kabel listrik",
+          "kalkulator listrik"
         ]
       }
     },
@@ -1529,6 +1694,14 @@
         "pl": [
           "czas pracy kierowcy",
           "giełda transportowa"
+        ],
+        "tr": [
+          "desi hesaplama",
+          "nakliye"
+        ],
+        "id": [
+          "cek ongkir",
+          "hitung kubikasi"
         ]
       }
     },
@@ -1599,6 +1772,14 @@
         "pl": [
           "pogoda morska",
           "żeglarstwo"
+        ],
+        "tr": [
+          "deniz hava durumu",
+          "rüzgar tahmini"
+        ],
+        "id": [
+          "pasang surut",
+          "cuaca laut"
         ]
       }
     },
@@ -1667,6 +1848,14 @@
         "pl": [
           "kalkulator vat",
           "pit rozliczenie"
+        ],
+        "tr": [
+          "kdv hesaplama",
+          "maaş hesaplama"
+        ],
+        "id": [
+          "hitung pajak",
+          "kalkulator pph"
         ]
       }
     },
@@ -1739,6 +1928,14 @@
           "rozpoznawanie grzybów",
           "rozpoznawanie roślin",
           "rozpoznawanie ptaków"
+        ],
+        "tr": [
+          "bitki tanıma",
+          "mantar tanıma"
+        ],
+        "id": [
+          "identifikasi tanaman",
+          "identifikasi burung"
         ]
       }
     },
@@ -1808,6 +2005,14 @@
         "pl": [
           "szkolenie psa",
           "książeczka zdrowia psa"
+        ],
+        "tr": [
+          "köpek eğitimi",
+          "evcil hayvan aşı takip"
+        ],
+        "id": [
+          "latihan anjing",
+          "perawatan kucing"
         ]
       }
     },
@@ -1879,6 +2084,14 @@
           "rozkład jazdy",
           "komunikacja miejska",
           "bilety komunikacji miejskiej"
+        ],
+        "tr": [
+          "bavul listesi",
+          "çevrimdışı çeviri"
+        ],
+        "id": [
+          "daftar barang bawaan",
+          "catatan perjalanan"
         ]
       }
     }

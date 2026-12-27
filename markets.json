@@ -326,6 +326,32 @@
       "vat_rate": 0.23,
       "eu": true,
       "note": "первый рынок собственных приложений (Suwak, транспорт), поэтому tier 1; eCPM, CPI и affinity — неизмеренные допущения"
+    },
+    "tr": {
+      "lang": "tr",
+      "tier": 2,
+      "ecpm_interstitial_ios": 1.5,
+      "ecpm_rewarded_ios": 3.0,
+      "paid_affinity": 2,
+      "sub_affinity": 2,
+      "cpi_usd": 0.5,
+      "store_commission": 0.15,
+      "vat_rate": 0.2,
+      "note": "рынок чёток и «Хатма»: намаз, зикирматик, хатим; eCPM, CPI и affinity — неизмеренные допущения",
+      "week_slot": 4
+    },
+    "id": {
+      "lang": "id",
+      "tier": 2,
+      "ecpm_interstitial_ios": 1.5,
+      "ecpm_rewarded_ios": 3.0,
+      "paid_affinity": 2,
+      "sub_affinity": 2,
+      "cpi_usd": 0.5,
+      "store_commission": 0.15,
+      "vat_rate": 0.11,
+      "note": "рынок чёток и «Хатма»: tasbih, khatam; 11% — действующая ставка для цифровых услуг; eCPM, CPI и affinity — неизмеренные допущения",
+      "week_slot": 4
     }
   },
   "_defaults_research": {
