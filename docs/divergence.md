@@ -1,4 +1,4 @@
-# Divergence — 2026-12-26
+# Divergence — 2026-12-27
 
 Разница прироста оценок между странами — наблюдение, не доказательство свободного рынка или миграции спроса. Окна могут различаться, страны имеют разный размер. Rank — позиция в ответе iTunes API, не проверенная позиция на устройстве. Baseline одного запроса — не менее 7 дней назад.
 
@@ -26,18 +26,18 @@
 
 | Гео | Запрос | Было | Стало | Приложение |
 |---|---|---|---|---|
-| tw | 編織計數器 | 47 | **3** | [Yarncue 編織行數計數器](https://apps.apple.com/tw/app/id6794806745) |
-| au | piano tuner | 50 | **8** | [Piano Tuner(Home Edition)](https://apps.apple.com/au/app/id1209825228) |
 | ch | obd2 scanner | 47 | **6** | [Car Scanner⁮ ELM OBD2 327](https://apps.apple.com/ch/app/id6754900168) |
 | sg | road signs quiz | 45 | **5** | [UK Road Signs Quiz](https://apps.apple.com/sg/app/id1352931954) |
 | no | dagens bibelvers | 45 | **5** | [Bible Verse of the Day - KJV](https://apps.apple.com/no/app/id6772255635) |
 | il | תכנון ארוחות | 46 | **6** | [Ramadan Table: Iftar Meal Plan](https://apps.apple.com/il/app/id6844284726) |
-| ca | row counter knitting | 48 | **8** | [Row Counter: Knitting Tally](https://apps.apple.com/ca/app/id6813451045) |
 | kr | 반려동물 건강 기록 | 47 | **8** | [PetMate: AI 반려동물 건강관리·급여·체중 기록](https://apps.apple.com/kr/app/id6799696225) |
-| jp | 電線 計算 | 43 | **4** | [電線管占有率・曲げ計算ツール](https://apps.apple.com/jp/app/id6846824036) |
 | ie | cat feeding reminder | 43 | **4** | [Catwise AI: Cat Parenting app](https://apps.apple.com/ie/app/id6758862706) |
-| gb | unit converter | 48 | **9** | [Metric Unit Converter](https://apps.apple.com/gb/app/id986321328) |
+| us | trucking mileage | 39 | **1** | [TruckMileage](https://apps.apple.com/us/app/id6757289313) |
+| us | road signs quiz | 43 | **5** | [Road Signs: Meaning & Quiz](https://apps.apple.com/us/app/id6823306737) |
 | sg | qibla compass | 48 | **10** | [Qibla Compass - Qibla Locator](https://apps.apple.com/sg/app/id1645688170) |
 | se | poängräknare | 48 | **10** | [ScoreFast: Poängräknare](https://apps.apple.com/se/app/id6761025098) |
 | nz | row counter knitting | 45 | **7** | [KnitRow: Knit Row Counter](https://apps.apple.com/nz/app/id6686405384) |
-| jp | 電線 計算 | 41 | **3** | [VOLT-FLOW｜電圧降下計算・許容電流の電線選定](https://apps.apple.com/jp/app/id6846726596) |
+| jp | 電線 計算 | 44 | **6** | [電線管占有率・曲げ計算ツール](https://apps.apple.com/jp/app/id6846824036) |
+| ie | invoice generator | 47 | **9** | [Invoice Maker | Estimate](https://apps.apple.com/ie/app/id6838743562) |
+| at | rezept umrechnen | 42 | **4** | [FryFox: Airfryer Rezepte](https://apps.apple.com/at/app/id6843386194) |
+| ae | حاسبة البناء | 44 | **6** | [حاسبة المقاول](https://apps.apple.com/ae/app/id6839362744) |
