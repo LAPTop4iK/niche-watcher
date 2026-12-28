@@ -32,7 +32,6 @@
 | no | dagens bibelvers | 45 | **5** | [Bible Verse of the Day - KJV](https://apps.apple.com/no/app/id6772255635) |
 | il | תכנון ארוחות | 46 | **6** | [Ramadan Table: Iftar Meal Plan](https://apps.apple.com/il/app/id6844284726) |
 | us | transcribe voice memo | 45 | **6** | [Quick Memos: Mic Transcribe](https://apps.apple.com/us/app/id6757979564) |
-| kr | 반려동물 건강 기록 | 47 | **8** | [PetMate: AI 반려동물 건강관리·급여·체중 기록](https://apps.apple.com/kr/app/id6799696225) |
 | jp | 編み物 カウンター | 48 | **9** | [編み物カウンター -CozyYarn&RowCounter-](https://apps.apple.com/jp/app/id6844511869) |
 | ie | cat feeding reminder | 43 | **4** | [Catwise AI: Cat Parenting app](https://apps.apple.com/ie/app/id6758862706) |
 | us | sous vide timer | 46 | **8** | [Suvy - Sous Vide Voice Calc](https://apps.apple.com/us/app/id6751402051) |
@@ -41,3 +40,4 @@
 | nz | row counter knitting | 45 | **7** | [KnitRow: Knit Row Counter](https://apps.apple.com/nz/app/id6686405384) |
 | ie | invoice generator | 47 | **9** | [Invoice Maker | Estimate](https://apps.apple.com/ie/app/id6838743562) |
 | au | pet health tracker | 46 | **8** | [Finch: Self-Care Pet](https://apps.apple.com/au/app/id1528595748) |
+| at | rezept umrechnen | 42 | **4** | [FryFox: Airfryer Rezepte](https://apps.apple.com/at/app/id6843386194) |
