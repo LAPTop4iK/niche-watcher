@@ -26,7 +26,8 @@
 
 | Гео | Запрос | Было | Стало | Приложение |
 |---|---|---|---|---|
-| ch | obd2 scanner | 47 | **6** | [Car Scanner⁮ ELM OBD2 327](https://apps.apple.com/ch/app/id6754900168) |
+| fi | sähkö laskuri | 46 | **4** | [Smokoff: Quit Smoking](https://apps.apple.com/fi/app/id6791528342) |
+| at | obd2 scanner | 43 | **1** | [Car Scanner: OBD2 Diagnostic](https://apps.apple.com/at/app/id6778512273) |
 | sg | road signs quiz | 45 | **5** | [UK Road Signs Quiz](https://apps.apple.com/sg/app/id1352931954) |
 | no | dagens bibelvers | 45 | **5** | [Bible Verse of the Day - KJV](https://apps.apple.com/no/app/id6772255635) |
 | il | תכנון ארוחות | 46 | **6** | [Ramadan Table: Iftar Meal Plan](https://apps.apple.com/il/app/id6844284726) |
@@ -39,5 +40,4 @@
 | nz | row counter knitting | 45 | **7** | [KnitRow: Knit Row Counter](https://apps.apple.com/nz/app/id6686405384) |
 | ie | invoice generator | 47 | **9** | [Invoice Maker | Estimate](https://apps.apple.com/ie/app/id6838743562) |
 | gb | bird identifier | 47 | **9** | [BirdSnap: Bird identifier](https://apps.apple.com/gb/app/id6769775227) |
-| at | rezept umrechnen | 42 | **4** | [FryFox: Airfryer Rezepte](https://apps.apple.com/at/app/id6843386194) |
 | ae | حاسبة البناء | 44 | **6** | [حاسبة المقاول](https://apps.apple.com/ae/app/id6839362744) |
