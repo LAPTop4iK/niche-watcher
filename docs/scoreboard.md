@@ -41,7 +41,6 @@
 | needlework | us | 211 | 6 | 2 | 2 | 2 | 0 | 0 |
 | religious | ca | 634 | 8 | 2 | 2 | 4 | 0 | 1 |
 | aviation_marine | au | 254 | 6 | 2 | 1 | 3 | 0 | 0 |
-| aviation_marine | nz | 243 | 4 | 2 | 1 | 1 | 0 | 0 |
 | driving_ed | fr | 80 | 5 | 2 | 1 | 2 | 0 | 0 |
 | finance_tools | id | 95 | 3 | 2 | 1 | 0 | 0 | 0 |
 | hunting_fishing | au | 158 | 4 | 2 | 1 | 1 | 0 | 0 |
@@ -50,6 +49,7 @@
 | auto | jp | 184 | 2 | 2 | 0 | 0 | 0 | 3 |
 | auto | tw | 138 | 2 | 2 | 0 | 0 | 0 | 1 |
 | aviation_marine | fr | 76 | 2 | 2 | 0 | 0 | 0 | 0 |
+| aviation_marine | nz | 246 | 3 | 2 | 0 | 1 | 0 | 0 |
 | boardgames | fr | 91 | 2 | 2 | 0 | 0 | 0 | 0 |
 | boardgames | jp | 96 | 3 | 2 | 0 | 1 | 0 | 0 |
 | books_media | id | 100 | 2 | 2 | 0 | 0 | 0 | 0 |
@@ -59,10 +59,11 @@
 | fitness_calc | jp | 136 | 5 | 2 | 0 | 3 | 0 | 0 |
 | hunting_fishing | fr | 83 | 2 | 2 | 0 | 0 | 0 | 0 |
 | hunting_fishing | gb | 168 | 5 | 2 | 0 | 3 | 0 | 0 |
+| hunting_fishing | nz | 156 | 3 | 2 | 0 | 1 | 0 | 0 |
 | hunting_fishing | ru | 50 | 2 | 2 | 0 | 0 | 0 | 1 |
+| hunting_fishing | se | 124 | 3 | 2 | 0 | 1 | 0 | 0 |
 | widgets_watch | jp | 94 | 7 | 2 | 0 | 5 | 0 | 2 |
 | fitness_calc | us | 174 | 17 | 1 | 3 | 13 | 0 | 0 |
-| aviation_marine | se | 90 | 3 | 1 | 2 | 0 | 0 | 1 |
 | fitness_calc | pl | 83 | 3 | 1 | 2 | 0 | 0 | 0 |
 | music_practice | ca | 168 | 7 | 1 | 2 | 4 | 0 | 2 |
 | auto | nl | 124 | 3 | 1 | 1 | 1 | 0 | 4 |
@@ -73,8 +74,6 @@
 | finance_tools | sa | 184 | 6 | 1 | 1 | 4 | 0 | 0 |
 | fitness_calc | fr | 98 | 2 | 1 | 1 | 0 | 0 | 0 |
 | fitness_calc | tr | 81 | 3 | 1 | 1 | 1 | 0 | 0 |
-| hunting_fishing | nz | 160 | 2 | 1 | 1 | 0 | 0 | 0 |
-| hunting_fishing | se | 121 | 3 | 1 | 1 | 1 | 0 | 0 |
 | parenting | fr | 109 | 3 | 1 | 1 | 1 | 0 | 0 |
 | ai_identifiers | tw | 93 | 3 | 1 | 0 | 2 | 0 | 0 |
 | ai_tools | jp | 93 | 2 | 1 | 0 | 1 | 0 | 1 |
@@ -94,13 +93,14 @@
 | driving_ed | ae | 77 | 1 | 1 | 0 | 0 | 0 | 3 |
 | driving_ed | at | 70 | 1 | 1 | 0 | 0 | 0 | 1 |
 | driving_ed | de | 69 | 2 | 1 | 0 | 1 | 0 | 1 |
-| driving_ed | ie | 171 | 1 | 1 | 0 | 0 | 0 | 0 |
 | driving_ed | il | 73 | 4 | 1 | 0 | 3 | 0 | 1 |
 | driving_ed | sa | 76 | 5 | 1 | 0 | 4 | 0 | 3 |
 | finance_tools | au | 318 | 2 | 1 | 0 | 1 | 0 | 1 |
-| finance_tools | se | 103 | 1 | 1 | 0 | 0 | 0 | 0 |
+| finance_tools | se | 101 | 1 | 1 | 0 | 0 | 0 | 0 |
 | finance_tools | tr | 138 | 2 | 1 | 0 | 1 | 0 | 2 |
 | fitness_calc | kr | 95 | 1 | 1 | 0 | 0 | 0 | 0 |
 | garden | fr | 141 | 1 | 1 | 0 | 0 | 0 | 1 |
 | hunting_fishing | ca | 159 | 1 | 1 | 0 | 0 | 0 | 0 |
 | hunting_fishing | id | 60 | 1 | 1 | 0 | 0 | 0 | 1 |
+| logistics_freight | gb | 236 | 5 | 1 | 0 | 4 | 0 | 1 |
+| logistics_freight | jp | 69 | 1 | 1 | 0 | 0 | 0 | 0 |

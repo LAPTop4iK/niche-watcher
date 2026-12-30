@@ -28,16 +28,16 @@
 |---|---|---|---|---|
 | fi | sähkö laskuri | 46 | **4** | [Smokoff: Quit Smoking](https://apps.apple.com/fi/app/id6791528342) |
 | at | obd2 scanner | 43 | **1** | [Car Scanner: OBD2 Diagnostic](https://apps.apple.com/at/app/id6778512273) |
-| sg | road signs quiz | 45 | **5** | [UK Road Signs Quiz](https://apps.apple.com/sg/app/id1352931954) |
-| no | dagens bibelvers | 45 | **5** | [Bible Verse of the Day - KJV](https://apps.apple.com/no/app/id6772255635) |
 | il | תכנון ארוחות | 46 | **6** | [Ramadan Table: Iftar Meal Plan](https://apps.apple.com/il/app/id6844284726) |
 | gb | embroidery app | 49 | **9** | [Stitchcraft: Embroidery Studio](https://apps.apple.com/gb/app/id6763362242) |
+| no | hundetrening | 43 | **4** | [Dog Sports](https://apps.apple.com/no/app/id6802561018) |
 | jp | 編み物 カウンター | 48 | **9** | [編み物カウンター -CozyYarn&RowCounter-](https://apps.apple.com/jp/app/id6844511869) |
-| ie | cat feeding reminder | 43 | **4** | [Catwise AI: Cat Parenting app](https://apps.apple.com/ie/app/id6758862706) |
+| ie | puppy potty training | 44 | **5** | [DogsLife: Puppy House Training](https://apps.apple.com/ie/app/id6818065608) |
 | au | crochet pattern app | 46 | **7** | [Crochins - Crochet Patterns](https://apps.apple.com/au/app/id6839872683) |
-| sg | qibla compass | 48 | **10** | [Qibla Compass - Qibla Locator](https://apps.apple.com/sg/app/id1645688170) |
-| se | poängräknare | 48 | **10** | [ScoreFast: Poängräknare](https://apps.apple.com/se/app/id6761025098) |
-| nz | row counter knitting | 45 | **7** | [KnitRow: Knit Row Counter](https://apps.apple.com/nz/app/id6686405384) |
-| ie | invoice generator | 47 | **9** | [Invoice Maker | Estimate](https://apps.apple.com/ie/app/id6838743562) |
 | gb | car expenses tracker | 46 | **8** | [Driveely – Car Expense Tracker](https://apps.apple.com/gb/app/id6755087908) |
 | ae | حاسبة البناء | 44 | **6** | [حاسبة المقاول](https://apps.apple.com/ae/app/id6839362744) |
+| dk | drik vand påmindelse | 42 | **5** | [H2OK: Water Tracker & Reminder](https://apps.apple.com/dk/app/id6834816709) |
+| us | trucking mileage | 39 | **3** | [TruckMileage](https://apps.apple.com/us/app/id6757289313) |
+| tw | 記分板 | 45 | **9** | [排球計分板](https://apps.apple.com/tw/app/id6757388462) |
+| sg | rosary counter | 49 | **13** | [Counter - Counting Made Simple](https://apps.apple.com/sg/app/id6838095880) |
+| se | resebudget | 43 | **7** | [Roadtrip](https://apps.apple.com/se/app/id6805920899) |
