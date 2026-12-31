@@ -13,12 +13,11 @@
 | religious | tr | 281 | 8 | 7 | 0 | 1 | 0 | 1 |
 | photo_video_utils | us | 230 | 17 | 6 | 3 | 8 | 0 | 3 |
 | music_practice | jp | 170 | 14 | 6 | 2 | 6 | 0 | 6 |
-| religious | sa | 307 | 12 | 6 | 2 | 4 | 0 | 3 |
 | religious | gb | 621 | 10 | 6 | 1 | 3 | 0 | 2 |
+| religious | sa | 350 | 11 | 5 | 4 | 2 | 0 | 2 |
 | auto | us | 322 | 16 | 5 | 2 | 9 | 0 | 1 |
 | travel_utils | us | 236 | 9 | 5 | 2 | 2 | 0 | 0 |
 | driving_ed | us | 196 | 11 | 4 | 3 | 4 | 0 | 0 |
-| religious | ae | 306 | 12 | 4 | 2 | 6 | 0 | 0 |
 | religious | ca | 638 | 9 | 4 | 2 | 3 | 0 | 1 |
 | widgets_watch | gb | 197 | 13 | 4 | 2 | 7 | 0 | 1 |
 | hunting_fishing | us | 162 | 8 | 4 | 0 | 4 | 0 | 0 |
@@ -26,6 +25,7 @@
 | diy_home | ru | 99 | 13 | 3 | 3 | 7 | 0 | 2 |
 | trades_pro | us | 265 | 13 | 3 | 3 | 7 | 0 | 0 |
 | logistics_freight | us | 237 | 9 | 3 | 2 | 4 | 0 | 0 |
+| religious | ae | 344 | 10 | 3 | 2 | 5 | 0 | 0 |
 | aviation_marine | us | 251 | 5 | 3 | 1 | 1 | 0 | 2 |
 | music_practice | de | 113 | 8 | 3 | 1 | 4 | 0 | 1 |
 | aviation_marine | au | 250 | 5 | 3 | 0 | 2 | 0 | 0 |
@@ -71,7 +71,7 @@
 | books_media | us | 124 | 2 | 1 | 1 | 0 | 0 | 0 |
 | cooking | tw | 66 | 2 | 1 | 1 | 0 | 0 | 0 |
 | finance_tools | ru | 73 | 4 | 1 | 1 | 2 | 0 | 0 |
-| finance_tools | sa | 184 | 6 | 1 | 1 | 4 | 0 | 0 |
+| finance_tools | sa | 183 | 8 | 1 | 1 | 4 | 2 | 1 |
 | fitness_calc | fr | 98 | 2 | 1 | 1 | 0 | 0 | 0 |
 | fitness_calc | tr | 81 | 3 | 1 | 1 | 1 | 0 | 0 |
 | parenting | fr | 109 | 3 | 1 | 1 | 1 | 0 | 0 |
@@ -90,11 +90,10 @@
 | cooking | gb | 291 | 1 | 1 | 0 | 0 | 0 | 0 |
 | diy_home | jp | 118 | 2 | 1 | 0 | 1 | 0 | 2 |
 | diy_home | tr | 95 | 1 | 1 | 0 | 0 | 0 | 0 |
-| driving_ed | ae | 77 | 1 | 1 | 0 | 0 | 0 | 3 |
+| driving_ed | ae | 77 | 1 | 1 | 0 | 0 | 0 | 2 |
 | driving_ed | at | 70 | 1 | 1 | 0 | 0 | 0 | 1 |
 | driving_ed | de | 68 | 2 | 1 | 0 | 1 | 0 | 1 |
-| driving_ed | il | 73 | 4 | 1 | 0 | 3 | 0 | 1 |
-| driving_ed | sa | 76 | 5 | 1 | 0 | 4 | 0 | 3 |
+| driving_ed | sa | 82 | 5 | 1 | 0 | 4 | 0 | 4 |
 | finance_tools | au | 319 | 2 | 1 | 0 | 1 | 0 | 1 |
 | finance_tools | se | 101 | 1 | 1 | 0 | 0 | 0 | 0 |
 | finance_tools | tr | 138 | 2 | 1 | 0 | 1 | 0 | 2 |
@@ -104,3 +103,4 @@
 | hunting_fishing | id | 60 | 1 | 1 | 0 | 0 | 0 | 1 |
 | logistics_freight | gb | 237 | 4 | 1 | 0 | 3 | 0 | 1 |
 | logistics_freight | jp | 70 | 1 | 1 | 0 | 0 | 0 | 0 |
+| logistics_freight | no | 93 | 1 | 1 | 0 | 0 | 0 | 1 |

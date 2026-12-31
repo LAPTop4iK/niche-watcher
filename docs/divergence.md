@@ -29,15 +29,15 @@
 | fi | sähkö laskuri | 46 | **4** | [Smokoff: Quit Smoking](https://apps.apple.com/fi/app/id6791528342) |
 | au | sous vide timer | 45 | **3** | [Underbelly Sous Vide Calc](https://apps.apple.com/au/app/id6760197729) |
 | at | obd2 scanner | 43 | **1** | [Car Scanner: OBD2 Diagnostic](https://apps.apple.com/at/app/id6778512273) |
-| il | תכנון ארוחות | 46 | **6** | [Ramadan Table: Iftar Meal Plan](https://apps.apple.com/il/app/id6844284726) |
+| sa | كروشيه | 42 | **2** | [Crochet Pattern - Stitchmap](https://apps.apple.com/sa/app/id6839496190) |
+| ae | ختمة القرآن | 42 | **2** | [ختمة القرآن](https://apps.apple.com/ae/app/id6818943525) |
 | no | hundetrening | 43 | **4** | [Dog Sports](https://apps.apple.com/no/app/id6802561018) |
 | ie | puppy potty training | 44 | **5** | [DogsLife: Puppy House Training](https://apps.apple.com/ie/app/id6818065608) |
 | au | piano tuner | 48 | **9** | [Piano Tuner(Home Edition)](https://apps.apple.com/au/app/id1209825228) |
 | jp | 電線 計算 | 46 | **8** | [ルートカルク｜電線管S曲げ・オフセット計算](https://apps.apple.com/jp/app/id6847162828) |
+| hk | 保養紀錄 | 42 | **4** | [Motored 愛車保養·油耗·加油紀錄](https://apps.apple.com/hk/app/id6804221264) |
 | gb | score keeper | 47 | **9** | [FlipScore – Flip 7 Scorekeeper](https://apps.apple.com/gb/app/id6760599005) |
-| ae | حاسبة البناء | 44 | **6** | [حاسبة المقاول](https://apps.apple.com/ae/app/id6839362744) |
+| ae | تدريب الكلاب | 43 | **5** | [Dog Training Sounds .](https://apps.apple.com/ae/app/id6748603708) |
+| ae | أذكار | 47 | **9** | [Athkari: أذكاري](https://apps.apple.com/ae/app/id6846722211) |
+| sa | مخطط الحديقة | 41 | **4** | [Vernalo: Veg Garden Planner](https://apps.apple.com/sa/app/id6758965804) |
 | jp | 文字盤 アプリ | 44 | **7** | [ウォッチ文字盤ギャラリー: スマートウォッチフェイス壁紙](https://apps.apple.com/jp/app/id6798284634) |
-| dk | drik vand påmindelse | 42 | **5** | [H2OK: Water Tracker & Reminder](https://apps.apple.com/dk/app/id6834816709) |
-| tw | 寶寶睡眠 | 46 | **10** | [Sleepy: 白噪音·寶寶睡眠](https://apps.apple.com/tw/app/id6762544829) |
-| sg | rosary counter | 49 | **13** | [Counter - Counting Made Simple](https://apps.apple.com/sg/app/id6838095880) |
-| se | resebudget | 43 | **7** | [Roadtrip](https://apps.apple.com/se/app/id6805920899) |
