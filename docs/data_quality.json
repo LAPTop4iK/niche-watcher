@@ -1,15 +1,15 @@
 {
-  "computed_at": "2026-12-30T16:51:18.475374+00:00",
+  "computed_at": "2026-12-31T15:37:28.592529+00:00",
   "scope": "Current keyword-search memberships; counts before the optional title filter",
   "unit": "app×storefront, not independent users",
-  "search_records": 81823,
-  "search_unique_apps": 30411,
+  "search_records": 81714,
+  "search_unique_apps": 30486,
   "queries": {
     "ok": 2200,
     "fresh_ok": 2200,
     "limit_known": 2200,
-    "at_limit": 226,
-    "likely_truncated": 1929,
+    "at_limit": 223,
+    "likely_truncated": 1928,
     "expected": 2202,
     "missing": 2,
     "error": 0,
@@ -18,18 +18,18 @@
   },
   "freshness_days": 14,
   "review_coverage": {
-    "metadata_fresh": 9957,
-    "rss_missing": 6336,
-    "rss_usable": 3558,
-    "rss_recent_capped": 31,
-    "rss_with_review_versions": 3558,
-    "rss_with_review_ids": 3558,
-    "rss_stale": 51,
+    "metadata_fresh": 9966,
+    "rss_missing": 6322,
+    "rss_usable": 3551,
+    "rss_recent_capped": 32,
+    "rss_with_review_versions": 3551,
+    "rss_with_review_ids": 3551,
+    "rss_stale": 81,
     "rss_empty_unconfirmed": 4,
     "rss_empty": 8,
-    "eligible": 9957,
+    "eligible": 9966,
     "metadata_not_fresh": 0,
-    "rss_not_usable": 6399,
+    "rss_not_usable": 6415,
     "rss_error": 0,
     "rss_unknown": 0
   },
@@ -40,88 +40,89 @@
     "method": "Replay of the demand_check guard on stored live RSS answers"
   },
   "collection": {
-    "search_records": 81823,
-    "below_500_ratings": 71866,
+    "search_records": 81714,
+    "below_500_ratings": 71748,
     "strata": {
-      "500+|<12mo|free": 8616,
-      "0-49|<12mo|free": 48919,
-      "50-499|<12mo|free": 6590,
-      "50-499|<12mo|paid": 228,
-      "0-49|<12mo|paid": 2533,
-      "500+|<12mo|paid": 171,
-      "0-49|18mo+|free": 8652,
-      "50-499|18mo+|free": 1361,
-      "500+|18mo+|free": 824,
-      "0-49|18mo+|paid": 789,
-      "50-499|18mo+|paid": 126,
-      "500+|18mo+|paid": 52,
-      "50-499|12-18mo|paid": 16,
-      "0-49|12-18mo|paid": 196,
-      "0-49|12-18mo|free": 2120,
-      "50-499|12-18mo|free": 317,
-      "500+|12-18mo|free": 274,
+      "500+|<12mo|free": 8637,
+      "0-49|<12mo|free": 48846,
+      "50-499|<12mo|free": 6651,
+      "50-499|<12mo|paid": 229,
+      "0-49|<12mo|paid": 2482,
+      "500+|<12mo|paid": 172,
+      "0-49|18mo+|free": 8641,
+      "50-499|18mo+|free": 1345,
+      "500+|18mo+|free": 815,
+      "0-49|18mo+|paid": 782,
+      "50-499|18mo+|paid": 125,
+      "500+|18mo+|paid": 49,
+      "50-499|12-18mo|paid": 15,
+      "0-49|12-18mo|paid": 194,
+      "0-49|12-18mo|free": 2106,
+      "50-499|12-18mo|free": 314,
+      "500+|12-18mo|free": 273,
       "500+|12-18mo|paid": 4,
       "500+|<12mo|unknown": 15,
       "50-499|12-18mo|unknown": 1,
       "50-499|<12mo|unknown": 4,
       "500+|12-18mo|unknown": 1,
-      "0-49|unknown|unknown": 14
+      "0-49|unknown|unknown": 10,
+      "0-49|<12mo|unknown": 3
     },
-    "checked_at_least_once": 5262,
-    "rss_usable_now": 4072,
+    "checked_at_least_once": 5303,
+    "rss_usable_now": 4018,
     "history": {
-      "samples": 36578,
-      "apps": 5749,
+      "samples": 36960,
+      "apps": 5794,
       "first": "2026-10-31T19:03:59Z",
-      "last": "2026-12-30T16:45:53Z",
+      "last": "2026-12-31T15:31:41Z",
       "origins": {
         "frozen-study": 5,
         "legacy-cache": 2322,
-        "live-fetch": 34251
+        "live-fetch": 34633
       }
     },
     "raw_capture": "Opt-in local archive only; complete HTTP bodies are not persisted by CI",
     "note": "Exploration strata are not weighted estimates of the App Store population"
   },
-  "last_search_query_at": "2026-12-30T16:32:05Z",
+  "last_search_query_at": "2026-12-31T15:18:22Z",
   "recent_pain_timing": {
-    "total": 1211,
-    "after_release": 510,
-    "only_before_release": 701,
+    "total": 1230,
+    "after_release": 522,
+    "only_before_release": 708,
     "timing_unknown": 0,
-    "rss_before_release": 72,
-    "same_version_positive": 506,
+    "rss_before_release": 73,
+    "same_version_positive": 518,
     "version_unknown": 0
   },
   "alive_paths": {
-    "rss": 291,
-    "rss+velocity": 117,
-    "velocity": 79
+    "rss": 284,
+    "rss+velocity": 124,
+    "velocity": 85
   },
   "queue_funnel": {
     "stale": {
-      "records": 1414,
-      "apps": 1015
+      "records": 1405,
+      "apps": 1007
     },
     "search": {
-      "records": 876,
-      "apps": 617
+      "records": 864,
+      "apps": 607
     },
     "alive": {
-      "records": 253,
-      "apps": 211
+      "records": 259,
+      "apps": 210
     },
     "top10": {
-      "records": 99,
-      "apps": 80
+      "records": 101,
+      "apps": 82
     },
     "title_match": {
-      "records": 41,
+      "records": 42,
       "apps": 36
     }
   },
   "cross_geo_review_ids": {
-    "apps_comparable": 562,
+    "apps_comparable": 564,
     "shared_ids": 0,
     "note": "Only collected review IDs; repeated countries do not establish independent people or demand"
   },
