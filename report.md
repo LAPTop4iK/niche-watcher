@@ -1,6 +1,6 @@
 # Кандидаты для исследования
 
-Метод activity-v5. Дата 2026-12-31T19:24:41+00:00. Всего 1481 app×country. Это не список прибыльных ниш.
+Метод activity-v5. Дата 2026-12-31T20:36:51+00:00. Всего 1481 app×country. Это не список прибыльных ниш.
 
 Два направления: версии ≥18 мес и версии <18 мес, где на текущем выпуске ≥3 разных отзыва 1–2★, их доля выше базы категории×страны и повторяется тема. Это ещё не подтверждённая боль: отзывы нужно прочитать. Порядок: сигнал, лучшая позиция в поиске, превышение базы. Это не рейтинг заработка. R90 — нижняя граница выборки RSS. Платежи неизвестны.
 
@@ -114,7 +114,7 @@
 | [Währungsrechner ·](https://apps.apple.com/de/app/id628148586) | de | Версия ≥18 мес | ALIVE | 7 | reisegeld rechner | 4314 | free | 0 | 0 | 2023-11-22 |
 | [Gitarre stimmen](https://apps.apple.com/de/app/id1479575613) | de | Версия ≥18 мес | ALIVE | 7 | gitarrenstimmen | 839 | free | 0 | 0 | 2023-10-17 |
 | [ChatGPT](https://apps.apple.com/tw/app/id6448311069) | tw | Версия <18 мес + жалобы выше базы | ALIVE | 8 | load board | 900800 | free | 250 | 78 | 2026-12-17 |
-| [Creepy Neighbor: Детектор Лжи](https://apps.apple.com/ru/app/id1212159586) | ru | Версия ≥18 мес | ALIVE | 8 | детектор проводки | 9132 | free | 17 | 3 | 2024-11-05 |
+| [Creepy Neighbor: Детектор Лжи](https://apps.apple.com/ru/app/id1212159586) | ru | Версия ≥18 мес | ALIVE | 8 | детектор проводки | 9132 | free | 16 | 3 | 2024-11-05 |
 | [Hours Tracker: Time Calculator](https://apps.apple.com/au/app/id1468092377) | au | Версия ≥18 мес | ALIVE | 8 | hourly paycheck calculator | 5355 | free | 3 | 1 | 2024-09-02 |
 | [Hours Tracker: Time Calculator](https://apps.apple.com/gb/app/id1468092377) | gb | Версия ≥18 мес | ALIVE | 8 | hourly paycheck calculator | 6417 | free | 6 | 0 | 2024-09-02 |
 | [Daily Holy Rosary Prayer App](https://apps.apple.com/us/app/id1085163534) | us | Версия ≥18 мес | ALIVE | 8 | rosary counter | 12710 | free | 4 | 0 | 2025-02-12 |
@@ -210,10 +210,10 @@
 | [ドレミのおけいこ-音符や楽譜の読み方、音感をピアノで簡単練習](https://apps.apple.com/jp/app/id1537762711) | jp | Версия ≥18 мес | ALIVE | 21 | 音感 | 5566 | free | 1 | 0 | 2023-12-20 |
 | [Instagram](https://apps.apple.com/tw/app/id389801252) | tw | Версия <18 мес + жалобы выше базы | ALIVE | 22 | tide chart | 1322652 | free | 200 | 151 | 2026-12-22 |
 | [YouTube](https://apps.apple.com/jp/app/id544007664) | jp | Версия <18 мес + жалобы выше базы | ALIVE | 22 | load board | 10104035 | free | 250 | 140 | 2026-12-21 |
-| [My Love - Beziehungsrechner](https://apps.apple.com/ch/app/id409609608) | ch | Версия ≥18 мес | ALIVE | 22 | life counter | 28171 | free | 40 | 5 | 2023-05-08 |
+| [My Love - Beziehungsrechner](https://apps.apple.com/ch/app/id409609608) | ch | Версия ≥18 мес | ALIVE | 22 | life counter | 28171 | free | 39 | 5 | 2023-05-08 |
 | [AFPS Airplane Flight Pilot Sim](https://apps.apple.com/us/app/id1474069627) | us | Версия ≥18 мес | ALIVE | 22 | e6b flight computer | 14024 | free | 13 | 1 | 2024-10-01 |
 | [Farkle Scorekeeper](https://apps.apple.com/us/app/id1271269413) | us | Версия ≥18 мес | ALIVE | 22 | board game companion | 2579 | free | 7 | 3 | 2023-08-10 |
-| [AFPS Airplane Flight Pilot Sim](https://apps.apple.com/gb/app/id1474069627) | gb | Версия ≥18 мес | ALIVE | 22 | e6b flight computer | 3604 | free | 7 | 1 | 2024-10-01 |
+| [AFPS Airplane Flight Pilot Sim](https://apps.apple.com/gb/app/id1474069627) | gb | Версия ≥18 мес | ALIVE | 22 | e6b flight computer | 3604 | free | 6 | 1 | 2024-10-01 |
 | [Construction Simulator 3 Lite](https://apps.apple.com/tr/app/id1449842629) | tr | Версия ≥18 мес | ALIVE | 22 | beton hesaplama | 744 | free | 5 | 5 | 2019-07-19 |
 | [Fancy Widgets & Themes](https://apps.apple.com/us/app/id1567793831) | us | Версия ≥18 мес | ALIVE | 22 | home screen widgets | 37052 | free | 3 | 1 | 2023-09-30 |
 | [Make Money - Earn Money App](https://apps.apple.com/no/app/id1478553956) | no | Версия ≥18 мес | ALIVE | 22 | frakt | 669 | free | 2 | 1 | 2022-07-22 |
@@ -336,7 +336,7 @@
 | [NoteSnap: Banknote Identifier](https://apps.apple.com/us/app/id6448227169) | us | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 21241 | free | 10 | 6 | 2025-10-30 |
 | [Q Burger線上訂餐](https://apps.apple.com/tw/app/id6738704034) | tw | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 822 | free | 21 | 21 | 2025-11-15 |
 | [United Airlines](https://apps.apple.com/us/app/id449945214) | us | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 8583908 | free | 250 | 95 | 2026-12-18 |
-| [Flo: Period & Cycle Health](https://apps.apple.com/gb/app/id1038369065) | gb | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 307425 | free | 211 | 102 | 2026-12-19 |
+| [Flo: Period & Cycle Health](https://apps.apple.com/gb/app/id1038369065) | gb | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 307425 | free | 210 | 101 | 2026-12-19 |
 | [翻譯 - 立即翻譯: 語音翻譯、拍照翻譯、對話翻譯、翻譯軟體](https://apps.apple.com/tw/app/id1348028646) | tw | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 69433 | free | 32 | 19 | 2026-12-11 |
 | [Sports Card Scanner: Spoly](https://apps.apple.com/us/app/id6760181919) | us | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 7156 | free | 97 | 50 | 2026-11-16 |
 | [レシチャレ by クラシル レシートがお金に変わる節約アプリ](https://apps.apple.com/jp/app/id1624606445) | jp | Версия <18 мес + жалобы выше базы | ALIVE | — | — | 379934 | free | 250 | 200 | 2026-12-21 |
@@ -351,7 +351,7 @@
 | [Friendships Pro](https://apps.apple.com/tw/app/id1589787910) | tw | Версия ≥18 мес | ALIVE | — | — | 3914 | free | 82 | 18 | 2023-12-30 |
 | [Study Bunny: Focus Timer](https://apps.apple.com/gb/app/id1478345385) | gb | Версия ≥18 мес | ALIVE | — | — | 16332 | free | 75 | 24 | 2024-12-16 |
 | [ソラリ - 青空文庫から本の世界へ](https://apps.apple.com/jp/app/id1207167864) | jp | Версия ≥18 мес | ALIVE | — | — | 18584 | free | 70 | 1 | 2024-10-05 |
-| [Gboard – the Google Keyboard](https://apps.apple.com/gb/app/id1091700242) | gb | Версия ≥18 мес | ALIVE | — | — | 7583 | free | 63 | 13 | 2022-05-02 |
+| [Gboard – the Google Keyboard](https://apps.apple.com/gb/app/id1091700242) | gb | Версия ≥18 мес | ALIVE | — | — | 7583 | free | 62 | 13 | 2022-05-02 |
 | [My Love - Relationship Counter](https://apps.apple.com/au/app/id409609608) | au | Версия ≥18 мес | ALIVE | — | — | 18570 | free | 59 | 5 | 2023-05-08 |
 | [Контакт - клиент для ВК](https://apps.apple.com/ru/app/id1090754155) | ru | Версия ≥18 мес | ALIVE | — | — | 7326 | — | 59 | 40 | 2021-09-13 |
 | [発車オーライネット](https://apps.apple.com/jp/app/id1485356461) | jp | Версия ≥18 мес | ALIVE | — | — | 17189 | free | 51 | 11 | 2024-12-19 |
@@ -371,14 +371,14 @@
 | [Koora App](https://apps.apple.com/sa/app/id1143050799) | sa | Версия ≥18 мес | ALIVE | — | — | 2288 | free | 21 | 3 | 2023-12-03 |
 | [Dingtone: Phone Calls + Texts](https://apps.apple.com/us/app/id588937297) | us | Версия ≥18 мес | ALIVE | — | — | 30626 | free | 20 | 14 | 2021-10-23 |
 | [Сказки Волшебного Леса!](https://apps.apple.com/ru/app/id787132901) | ru | Версия ≥18 мес | ALIVE | — | — | 29282 | — | 20 | 5 | 2020-04-30 |
-| [ВКлючайся!](https://apps.apple.com/ru/app/id1357517067) | ru | Версия ≥18 мес | ALIVE | — | — | 698 | — | 20 | 9 | 2021-12-30 |
+| [ВКлючайся!](https://apps.apple.com/ru/app/id1357517067) | ru | Версия ≥18 мес | ALIVE | — | — | 698 | — | 19 | 9 | 2021-12-30 |
 | [еКапуста – займы на карту](https://apps.apple.com/ru/app/id1607841300) | ru | Версия ≥18 мес | ALIVE | — | — | 8238 | — | 19 | 4 | 2023-10-09 |
 | [台灣無人機術科考試模擬器](https://apps.apple.com/tw/app/id1614042036) | tw | Версия ≥18 мес | ALIVE | — | — | 547 | free | 19 | 17 | 2023-04-03 |
 | [СтарЛайн](https://apps.apple.com/ru/app/id492074737) | ru | Версия ≥18 мес | ALIVE | — | — | 29621 | — | 18 | 14 | 2024-02-26 |
 | [عدنان معلم القرآن](https://apps.apple.com/sa/app/id565905501) | sa | Версия ≥18 мес | ALIVE | — | — | 9815 | free | 18 | 3 | 2024-08-15 |
-| [Waffle House Ordering](https://apps.apple.com/us/app/id1521577174) | us | Версия ≥18 мес | ALIVE | — | — | 583 | free | 17 | 13 | 2025-05-27 |
 | [myQuran — Quran in English](https://apps.apple.com/ru/app/id879248035) | ru | Версия ≥18 мес | ALIVE | — | — | 6968 | — | 16 | 1 | 2018-02-19 |
 | [Steam Chat](https://apps.apple.com/us/app/id1434890245) | us | Версия ≥18 мес | ALIVE | — | — | 1622 | free | 16 | 14 | 2021-01-06 |
+| [Waffle House Ordering](https://apps.apple.com/us/app/id1521577174) | us | Версия ≥18 мес | ALIVE | — | — | 583 | free | 16 | 12 | 2025-05-27 |
 | [Office Word:Edit Word Document](https://apps.apple.com/us/app/id6444708069) | us | Версия ≥18 мес | ALIVE | — | — | 9966 | free | 16 | 11 | 2024-08-15 |
 | [POOLプール-写真・動画の保存シェアの鍵付きアルバムアプリ](https://apps.apple.com/jp/app/id963929502) | jp | Версия ≥18 мес | ALIVE | — | — | 53876 | free | 14 | 9 | 2022-10-09 |
 | [CityGuide GPS-навигатор](https://apps.apple.com/ru/app/id432887661) | ru | Версия ≥18 мес | ALIVE | — | — | 986 | — | 13 | 10 | 2022-10-18 |

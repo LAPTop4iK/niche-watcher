@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-31T19:27:45.232477+00:00",
+  "computed_at": "2026-12-31T20:39:09.890867+00:00",
   "scope": "Current keyword-search memberships; counts before the optional title filter",
   "unit": "app×storefront, not independent users",
   "search_records": 81791,
@@ -44,7 +44,7 @@
     "below_500_ratings": 71778,
     "strata": {
       "500+|<12mo|free": 8687,
-      "0-49|<12mo|free": 48897,
+      "0-49|<12mo|free": 48894,
       "50-499|<12mo|free": 6684,
       "50-499|<12mo|paid": 230,
       "0-49|<12mo|paid": 2481,
@@ -57,7 +57,7 @@
       "500+|18mo+|paid": 49,
       "50-499|12-18mo|paid": 14,
       "0-49|12-18mo|paid": 196,
-      "0-49|12-18mo|free": 2079,
+      "0-49|12-18mo|free": 2082,
       "50-499|12-18mo|free": 313,
       "500+|12-18mo|free": 270,
       "500+|12-18mo|paid": 4,

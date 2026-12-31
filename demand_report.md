@@ -1,6 +1,6 @@
 # Demand Report — свежая активность, не доказательство платежей
 
-Метод activity-v5. Пересчёт 2026-12-31T19:24:10Z. Кандидатов: 1409.
+Метод activity-v5. Пересчёт 2026-12-31T20:36:28Z. Кандидатов: 1409.
 
 ALIVE: 479 · WEAK: 187 · UNKNOWN: 62 · NO_RECENT_EVIDENCE: 681
 
@@ -24,8 +24,8 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | gb | [Study Bunny: Focus Timer](https://apps.apple.com/gb/app/id1478345385) | 16,332 | +328.7 | 2026-12-21T09:43:51+00:00 | 75 |
 | jp | [ソラリ - 青空文庫から本の世界へ](https://apps.apple.com/jp/app/id1207167864) | 18,584 | +179.3 | 2026-12-23T14:06:02+00:00 | 70 |
 | il | [PrayWay: Western Wall Compass](https://apps.apple.com/il/app/id1141680325) | 5,733 | +81.1 | 2026-12-29T22:59:50+00:00 | 66 |
-| gb | [Gboard – the Google Keyboard](https://apps.apple.com/gb/app/id1091700242) | 7,583 | +119.5 | 2026-12-20T09:19:01+00:00 | 63 |
 | tw | [MARU日文五十音特訓](https://apps.apple.com/tw/app/id1208009110) | 43,922 | +311.6 | 2026-12-22T17:26:17+00:00 | 63 |
+| gb | [Gboard – the Google Keyboard](https://apps.apple.com/gb/app/id1091700242) | 7,583 | +119.5 | 2026-12-20T09:19:01+00:00 | 62 |
 | au | [My Love - Relationship Counter](https://apps.apple.com/au/app/id409609608) | 18,570 | +597.7 | 2026-12-22T14:04:41+00:00 | 59 |
 | ru | [Контакт - клиент для ВК](https://apps.apple.com/ru/app/id1090754155) | 7,326 | — | 2026-12-18T05:33:27+00:00 | 59 |
 | jp | [発車オーライネット](https://apps.apple.com/jp/app/id1485356461) | 17,189 | +503.8 | 2026-12-23T07:33:56+00:00 | 51 |
@@ -34,7 +34,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | jp | [着信音 - 着信音メーカー · 着信音作成](https://apps.apple.com/jp/app/id1450585366) | 186,853 | +1848.6 | 2026-12-21T11:26:07+00:00 | 47 |
 | us | [Melodista Music Offline Player](https://apps.apple.com/us/app/id1293175325) | 40,501 | +657.5 | 2026-12-24T19:45:14+00:00 | 46 |
 | us | [Hours Tracker: Time Calculator](https://apps.apple.com/us/app/id1468092377) | 86,233 | +520.7 | 2026-12-29T01:33:05+00:00 | 44 |
-| ch | [My Love - Beziehungsrechner](https://apps.apple.com/ch/app/id409609608) | 28,171 | +298.8 | 2026-12-22T10:51:52+00:00 | 40 |
+| ch | [My Love - Beziehungsrechner](https://apps.apple.com/ch/app/id409609608) | 28,171 | +298.8 | 2026-12-22T10:51:52+00:00 | 39 |
 | us | [Bible Hub](https://apps.apple.com/us/app/id1090228108) | 122,466 | +610.4 | 2026-12-28T01:44:21+00:00 | 38 |
 | us | [La Biblia Reina Valera Español](https://apps.apple.com/us/app/id1132540381) | 178,046 | — | 2026-12-21T21:07:30+00:00 | 37 |
 | us | [Wallpapers・Dynamic Island](https://apps.apple.com/us/app/id6472042742) | 1,702 | +46.9 | 2026-12-22T13:58:49+00:00 | 36 |
@@ -60,17 +60,17 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | tr | [The Holy Quran - Learn Reading](https://apps.apple.com/tr/app/id1345955361) | 16,187 | — | 2026-12-27T09:08:00+00:00 | 21 |
 | us | [Dingtone: Phone Calls + Texts](https://apps.apple.com/us/app/id588937297) | 30,626 | +0.0 | 2026-12-06T20:10:33+00:00 | 20 |
 | ru | [Сказки Волшебного Леса!](https://apps.apple.com/ru/app/id787132901) | 29,282 | — | 2026-12-13T21:34:06+00:00 | 20 |
-| ru | [ВКлючайся!](https://apps.apple.com/ru/app/id1357517067) | 698 | — | 2026-12-24T15:15:27+00:00 | 20 |
 | tw | [油價公告](https://apps.apple.com/tw/app/id421142099) | 1,155 | +0.0 | 2026-12-13T16:55:48+00:00 | 19 |
+| ru | [ВКлючайся!](https://apps.apple.com/ru/app/id1357517067) | 698 | — | 2026-12-24T15:15:27+00:00 | 19 |
 | ru | [еКапуста – займы на карту](https://apps.apple.com/ru/app/id1607841300) | 8,238 | — | 2026-12-22T17:27:43+00:00 | 19 |
 | tw | [台灣無人機術科考試模擬器](https://apps.apple.com/tw/app/id1614042036) | 547 | +29.9 | 2026-12-25T08:18:38+00:00 | 19 |
 | ru | [СтарЛайн](https://apps.apple.com/ru/app/id492074737) | 29,621 | — | 2026-12-24T04:27:42+00:00 | 18 |
 | sa | [عدنان معلم القرآن](https://apps.apple.com/sa/app/id565905501) | 9,815 | +42.7 | 2026-12-22T10:16:28+00:00 | 18 |
 | tr | [Açık Kuran](https://apps.apple.com/tr/app/id1561649944) | 1,025 | — | 2026-12-20T20:37:41+00:00 | 18 |
-| ru | [Creepy Neighbor: Детектор Лжи](https://apps.apple.com/ru/app/id1212159586) | 9,132 | +208.6 | 2026-12-20T07:41:39+00:00 | 17 |
-| us | [Waffle House Ordering](https://apps.apple.com/us/app/id1521577174) | 583 | +0.0 | 2026-12-19T12:28:28+00:00 | 17 |
 | ru | [myQuran — Quran in English](https://apps.apple.com/ru/app/id879248035) | 6,968 | — | 2026-12-22T01:10:15+00:00 | 16 |
+| ru | [Creepy Neighbor: Детектор Лжи](https://apps.apple.com/ru/app/id1212159586) | 9,132 | +208.6 | 2026-12-20T07:41:39+00:00 | 16 |
 | us | [Steam Chat](https://apps.apple.com/us/app/id1434890245) | 1,622 | +25.6 | 2026-12-17T04:56:25+00:00 | 16 |
+| us | [Waffle House Ordering](https://apps.apple.com/us/app/id1521577174) | 583 | +0.0 | 2026-12-19T12:28:28+00:00 | 16 |
 | us | [Office Word:Edit Word Document](https://apps.apple.com/us/app/id6444708069) | 9,966 | +55.5 | 2026-12-22T03:51:56+00:00 | 16 |
 | pl | [Już jedzie](https://apps.apple.com/pl/app/id1460159535) | 701 | — | 2026-12-05T18:50:42+00:00 | 15 |
 | ru | [Work Shift Calendar (Shifter)](https://apps.apple.com/ru/app/id1523513035) | 6,172 | — | 2026-12-22T14:59:20+00:00 | 15 |
@@ -133,7 +133,6 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | au | [Tide Times Australia](https://apps.apple.com/au/app/id1122688228) | 12,883 | +196.4 | 2026-12-23T07:37:01+00:00 | 7 |
 | us | [Farkle Scorekeeper](https://apps.apple.com/us/app/id1271269413) | 2,579 | +59.7 | 2026-12-23T17:47:35+00:00 | 7 |
 | ae | [قران كريم بدون انترنت](https://apps.apple.com/ae/app/id1361573359) | 17,679 | +76.8 | 2026-11-30T14:19:45+00:00 | 7 |
-| gb | [AFPS Airplane Flight Pilot Sim](https://apps.apple.com/gb/app/id1474069627) | 3,604 | +42.7 | 2026-12-21T12:24:37+00:00 | 7 |
 | de | [Video Master Pro](https://apps.apple.com/de/app/id1500098830) | 2,668 | +12.8 | 2026-12-07T10:24:56+00:00 | 7 |
 | jp | [ゆれくるコール](https://apps.apple.com/jp/app/id1560592402) | 669 | +0.0 | 2026-12-19T05:24:02+00:00 | 7 |
 | us | [Rock ID - Stone Identifier](https://apps.apple.com/us/app/id6469999508) | 3,194 | +42.7 | 2026-12-22T21:20:24+00:00 | 7 |
@@ -159,6 +158,7 @@ RSS ограничен 5 страницами по 50 отзывов: R90 — н
 | sa | [قران كريم بدون انترنت](https://apps.apple.com/sa/app/id1361573359) | 26,409 | +0.0 | 2026-12-21T15:15:45+00:00 | 6 |
 | ca | [Hours Tracker: Time Calculator](https://apps.apple.com/ca/app/id1468092377) | 9,943 | +59.8 | 2026-11-02T21:00:14+00:00 | 6 |
 | gb | [Hours Tracker: Time Calculator](https://apps.apple.com/gb/app/id1468092377) | 6,417 | +0.0 | 2026-12-18T19:39:28+00:00 | 6 |
+| gb | [AFPS Airplane Flight Pilot Sim](https://apps.apple.com/gb/app/id1474069627) | 3,604 | +42.7 | 2026-12-21T12:24:37+00:00 | 6 |
 | jp | [ビデオマスタープロ](https://apps.apple.com/jp/app/id1500098830) | 3,183 | +21.3 | 2026-12-08T17:42:43+00:00 | 6 |
 | kr | [셀핏 - 운동기록, 운동일지](https://apps.apple.com/kr/app/id1532158186) | 1,032 | +0.0 | 2026-12-21T12:50:47+00:00 | 6 |
 | us | [Themes: Color Widgets, Icons](https://apps.apple.com/us/app/id1537362606) | 27,865 | +0.0 | 2026-12-22T15:48:57+00:00 | 6 |
