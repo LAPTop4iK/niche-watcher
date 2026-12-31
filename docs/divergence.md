@@ -6,21 +6,21 @@
 
 | Рост A/30д | Стояние B/30д | A→B | Приложение | Категория |
 |---|---|---|---|---|
-| +834838 | +99809 | us→gb | [ChatGPT](https://apps.apple.com/us/app/chatgpt/id6448311069?uo=4) | chart:productivity |
-| +502635 | +59097 | us→gb | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
-| +512276 | +78374 | us→gb | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
-| +449025 | +24369 | us→au | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
-| +449025 | +54931 | us→gb | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
-| +364276 | +29000 | us→au | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
-| +364276 | +56386 | us→gb | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
-| +260883 | +0 | us→gb | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
-| +226350 | +120 | us→gb | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
-| +226350 | +6855 | us→au | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
-| +213090 | +38045 | us→gb | [Uber - Rides, Eats, Hotels](https://apps.apple.com/us/app/uber-rides-eats-hotels/id368677368?uo=4) | chart:travel |
-| +149942 | +1056 | us→nz | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
-| +149942 | +1103 | us→ie | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
-| +149942 | +6158 | us→sg | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
-| +149942 | +8053 | us→au | [Google Gemini](https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4) | ai_tools |
+| +899306 | +33129 | us→au | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | chart:productivity |
+| +899306 | +54438 | us→gb | [Muse from Meta](https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4) | chart:productivity |
+| +875153 | +46223 | us→au | [ChatGPT](https://apps.apple.com/us/app/chatgpt/id6448311069?uo=4) | chart:productivity |
+| +875153 | +104683 | us→gb | [ChatGPT](https://apps.apple.com/us/app/chatgpt/id6448311069?uo=4) | chart:productivity |
+| +603344 | +49783 | us→au | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
+| +603344 | +95842 | us→gb | [Spotify: Music and Podcasts](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4) | chart:music |
+| +530402 | +27451 | us→au | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
+| +530402 | +59843 | us→gb | [Facebook](https://apps.apple.com/us/app/facebook/id284882215?uo=4) | chart:social networking |
+| +489113 | +24655 | us→au | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
+| +489113 | +58899 | us→gb | [YouTube](https://apps.apple.com/us/app/youtube/id544007664?uo=4) | chart:photo & video |
+| +302544 | +0 | us→gb | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
+| +302544 | +26756 | us→au | [Messenger](https://apps.apple.com/us/app/messenger/id454638411?uo=4) | chart:social networking |
+| +228221 | +162 | us→gb | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
+| +228221 | +6186 | us→au | [DoorDash: Food, Grocery, More](https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=4) | chart:food & drink |
+| +230867 | +15374 | us→au | [Microsoft Authenticator](https://apps.apple.com/us/app/microsoft-authenticator/id983156458?uo=4) | chart:productivity |
 
 ## Rank-дельты (ворвались в топ-20 выдачи)
 
